@@ -1,18 +1,18 @@
-"""Add what the conference programmes show to the VLSI-SoC programme files (only this atlas has this tool).
+"""Add what the conference programmes show to the HPDC programme files (the same tool as in the FPL, SAC and VLSI-SoC atlases).
 
 dblp lists the papers of the proceedings only. The programme of the conference also shows the sessions
 and their chairs, keynotes, invited talks, tutorials, panels and special sessions. They are read once
 from the programme of each year (the conference web site, its copy on https://web.archive.org/, or the
-printed programme) and saved as data/programme/vlsisoc<year>.json. This tool adds them to
-data/programs/vlsisoc<year>.txt, which tools/import_dblp.py has written just before.
+printed programme) and saved as data/programme/hpdc<year>.json. This tool adds them to
+data/programs/hpdc<year>.txt, which tools/import_dblp.py has written just before.
 
-data/programme/vlsisoc<year>.json:
+data/programme/hpdc<year>.json:
     {"year": 2011, "source": "<address of the programme>", "read": "<date>", "note": "...",
      "sessions": [{"title": "...", "chairs": ["Name {Main Name Dblp...}", ...],
                    "items": [{"kind": "paper|poster|keynote|invited|talk|panel", "title": "...",
                               "authors": ["Name {Main Name Dblp...}", "Name [organizer]", ...]}]}],
      "dblp": {"Dblp...": "<dblp person id>", ...}}
-A name in braces is joined to a dblp person: a VLSI-SoC author of the same or a nearby year with this
+A name in braces is joined to a dblp person: an HPDC author of the same or a nearby year with this
 name (or the same surname and first initial), else the only person with this name in another
 conference atlas, else the only dblp person with this full name. A name without braces is shown as
 printed. For a paper or poster, "title" is the line of the programme (it may hold the authors too).
@@ -21,11 +21,11 @@ How a file is written:
 - every paper of the proceedings that the programme names is moved into its session (the programme
   line starts with, or nearly equals, the title of the proceedings); the line from dblp is kept;
 - a paper of the programme that the proceedings do not have is left out (it was not published); a
-  poster or PhD Forum presentation that the proceedings do not have is added as a poster;
+  poster presentation that the proceedings do not have is added as a poster;
 - keynotes, invited talks, tutorials (written as talks) and panels are written from the programme;
   one that the proceedings print as a paper is moved there and marked as such;
 - papers of the proceedings that the programme does not name stay at the top, outside the sessions
-  (the PhD Forum papers of the proceedings stay in their own session);
+  (the posters of the proceedings stay in their own session);
 - the dblp ids of the people in braces are added to data/people.yaml.
 
 Run:  python3 tools/import_dblp.py ... && python3 tools/add_programme.py
@@ -77,10 +77,10 @@ def same_paper(prog, who, proc, line):
 def main():
     people = DATA / "people.yaml"
     pids = {}
-    for src in sorted((DATA / "programme").glob("vlsisoc*.json")):
+    for src in sorted((DATA / "programme").glob("hpdc*.json")):
         prog = json.loads(src.read_text(encoding="utf-8"))
         pids.update(prog.get("dblp", {}))
-        path = PROGRAMS / f"vlsisoc{prog['year']}.txt"
+        path = PROGRAMS / f"hpdc{prog['year']}.txt"
         lines = path.read_text(encoding="utf-8").splitlines()
         head = [l for l in lines if l.startswith("#")]
         body, phd = [], []
@@ -89,7 +89,7 @@ def main():
             if not l.strip() or l.startswith("#"):
                 continue
             if l.startswith("@session "):
-                if not l.startswith("@session PhD Forum |"):
+                if not l.startswith("@session Posters |"):
                     raise SystemExit(f"{path.name} has sessions already: run tools/import_dblp.py first")
                 in_phd = True
                 continue
@@ -132,7 +132,7 @@ def main():
             note.append(f"#   {prog['note']}")
         if moved:   # the programme gives the sessions of the papers
             head = [h for h in head if not h.startswith("# GAP: no sessions")]
-        tail = (["@session PhD Forum |"] + phd_rest) if phd_rest else []
+        tail = (["@session Posters |"] + phd_rest) if phd_rest else []
         path.write_text("\n".join(head + note + rest + out + tail) + "\n", encoding="utf-8")
         print(f"{path.name}: {moved} placed, {added} added, {len(rest) + len(phd_rest)} not in the programme,"
               f" {len(dropped)} programme papers not in the proceedings")
@@ -140,7 +140,7 @@ def main():
     text = people.read_text(encoding="utf-8")
     have = set(re.findall(r"id: (name:[a-z0-9-]+),", text))
     new = []
-    for p in sorted((DATA / "programme").glob("vlsisoc*.json")):
+    for p in sorted((DATA / "programme").glob("hpdc*.json")):
         for m in re.finditer(r"\{([^{}]+ (Dblp[a-z0-9]+))\}", p.read_text(encoding="utf-8")):
             k = name_key(m.group(1))
             if k not in have and m.group(2) in pids:

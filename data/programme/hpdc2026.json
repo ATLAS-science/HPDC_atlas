@@ -1,0 +1,440 @@
+{
+ "year": 2026,
+ "source": "https://hpdc.sci.utah.edu/2026/program.html, panels.html and kizashi.html",
+ "read": "2026-12-19",
+ "note": "The tutorials and workshops of the first day, the poster reception and the ACM Student Research Competition are named in the programme without people.",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Manish Parashar {Manish Parashar Dblppxmanishparashar}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Social Life of Distributed Systems: From Virtual Organizations to Intentional Systems",
+     "authors": [
+      "Carl Kesselman {Carl Kesselman Dblpagxeehh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1: LLM Inference: Scheduling & Serving",
+   "chairs": [
+    "Satish Puri {Satish Puri Dblpbbixffgi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "STAR: Decode-Phase Rescheduling for LLM Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PKAS: Predictive KVCache-Aware Scheduling for Faster LLM and Transformer Inferences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Omnia: Efficient RAG Serving through Speculative Scheduling",
+     "authors": []
+    },
+    {
+     "kind": "talk",
+     "title": "The Next User Never Sleeps (Kizashi talk)",
+     "authors": [
+      "Michael Papka {Michael E. Papka Dblpcbxfgcd}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Scaling Generative Inference",
+   "chairs": [
+    "Bogdan Nicolae {Bogdan Nicolae Dblpifxeffd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scaling Attention Beyond GPUs for LLM Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerating Block Low-Rank Foundation Model Inference on Memory-Constrained GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MoE-Lens: Towards the Hardware Limit of High-Throughput MoE LLM Serving Under Resource Constraints",
+     "authors": []
+    },
+    {
+     "kind": "talk",
+     "title": "Five Bets on the Physical Future of Computing (Kizashi talk)",
+     "authors": [
+      "Jeffrey Vetter {Jeffrey S. Vetter Dblpbdxfcia}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 3: MoE Systems & Distributed LLM Training",
+   "chairs": [
+    "Peter Dinda {Peter A. Dinda Dblpjfxcaea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "UniEP: Unified Expert-Parallel MegaKernel MoE for LLM Training",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ResiHP: Taming LLM Training Failures with Dynamic Hybrid Parallelism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TACO: Efficient Communication Compression of Intermediate Tensors for Scalable Tensor-Parallel LLM Training",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Programming Models, Frameworks & Compilers",
+   "chairs": [
+    "Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SYCL++: A Unified Programming Framework for Heterogeneous Supercomputers at Scale",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enabling Floating Point Virtualization With Tiny Numbers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FAME: A Framework for Accelerating Independent Multi-Agent Reinforcement Learning on Heterogeneous Platforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CARBS: Compiler Autotuning via Randomized Biased Search",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "The (Five) Most Exciting HPDC Research Opportunities for the Next Decade",
+     "authors": [
+      "Manish Parashar {Manish Parashar Dblppxmanishparashar} [moderator]",
+      "Dilma Da Silva {Dilma Da Silva Dblpadxgegd}",
+      "Peter Dinda {Peter A. Dinda Dblpjfxcaea}",
+      "Jay Lofstead {Jay F. Lofstead Dblpdexgicd}",
+      "Sarah Neuwirth {Sarah Neuwirth Dblpbgaxagda}",
+      "Douglas Thain {Douglas Thain Dblpidxbihb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Devesh Tiwari {Devesh Tiwari Dblphgxjaid}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Misconceptions in Parallel Computing",
+     "authors": [
+      "William Gropp {William Gropp Dblpgxwilliamgropp}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Scientific Applications at Scale",
+   "chairs": [
+    "Michael Papka {Michael E. Papka Dblpcbxfgcd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "POLAR-PIC: A Holistic Framework for Matrixized PIC with Co-Designed Compute, Layout, and Communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Fully GPU-Accelerated Framework for High-Performance Configuration Interaction Selection with Neural Network Quantum States",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Full-Core Fluid-Structure-Interaction Simulation of Nuclear Reactor on CPU+GPU Hybrid Clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Endeavor: Efficient PairHMM for Detection of DNA Variants in Genome-Scale Datasets",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Scientific Data Compression",
+   "chairs": [
+    "Jay Lofstead {Jay F. Lofstead Dblpdexgicd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "OPAL: On-demand Progressive Accelerated Scientific Lossy Compression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TZ: Achieving High-Ratio Scientific Data Compression on GPUs with Global Data Decomposition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "QProR: An Efficient Framework for Quantity-of-Interest Based Progressive Retrieval with Guaranteed Error Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bridging Information Theory and Practice for Scientific Lossy Compression",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Graph Processing & Community Detection",
+   "chairs": [
+    "Dilma Da Silva {Dilma Da Silva Dblpadxgegd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SAGA: State-Aware Graph Analytics for Combinatorial Optimization on Dynamic Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Tracking of Communities on Evolving Graphs with Leiden Algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "νMG-LPA and νBM-LPA: Memory Efficient GPU-based Label Propagation Algorithms (LPA) for Community Detection",
+     "authors": []
+    },
+    {
+     "kind": "talk",
+     "title": "Taking the Seatbelts Out of the Supercomputer (Kizashi talk)",
+     "authors": [
+      "Glenn Lockwood {Glenn K. Lockwood Dblpbeixbccj}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Storage & I/O for Data-Intensive Workloads",
+   "chairs": [
+    "Sarah Neuwirth {Sarah Neuwirth Dblpbgaxagda}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A High-Performance Persistent Transactional Memory System via Cooperative Concurrency Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GLANCED-IO: Taming I/O Optimization for Deep Learning at Scale",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Merkle-Tree Weight Snapshot Deduplication for Provenance-Aware Auditing of Neural Network Training",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pome: Parallelizing I/Os and Computations for Efficient LSM-tree-based Data Storage",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Data Centers: Information, Misinformation, and the Future of Large-Scale Computing",
+     "authors": [
+      "Arthur B. Maccabe {Arthur B. Maccabe Dblpmxarthurbmaccabe} [moderator]",
+      "Hariharan Devarajan {Hariharan Devarajan Dblpccaxhfaf}",
+      "Michael E. Papka {Michael E. Papka Dblpcbxfgcd}",
+      "Osamu Tatebe {Osamu Tatebe Dblpfbxdiac}",
+      "Michela Taufer {Michela Taufer Dblpfcxeade}",
+      "Karen Tomko {Karen A. Tomko Dblptxkarenatomko}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Dimitrios Nikolopoulos {Dimitrios S. Nikolopoulos Dblpfaxbcdf}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "From Scalable Systems to Quantum Computing: Navigating New Computing Frontiers",
+     "authors": [
+      "Dilma Da Silva {Dilma Da Silva Dblpadxgegd}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 9: Cloud, Serverless & Microservices",
+   "chairs": [
+    "Santonu Sarkar {Santonu Sarkar Dblpaaxbicg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Enabling High-Utilization and Low-Contention FaaS: A Request-Level Resource Provisioning Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cremes: Cost-Efficient and Reliable Microservice Execution on Spot Instances",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Krysha: Cost-Efficient Resource Orchestration for Geo-Distributed Serverless Microservices",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10: Data Systems for AI & Analytics",
+   "chairs": [
+    "Xiaoyi Lu {Xiaoyi Lu Dblpchxfggayb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SIVF: GPU-Resident IVF Index for Streaming Vector Analytics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BCCE: Block-Centric GPU Co-Design for Real-Time Range-Top-K Query at Scale",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ATLAS: Efficient Out-of-Core Inference for Billion-Scale Graph Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "talk",
+     "title": "Legal Prescriptions for AI Medical Scribes (Kizashi talk)",
+     "authors": [
+      "Sharona Hoffman"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 11: Communication, Workflows & Sustainability",
+   "chairs": [
+    "Mehmet Koyuturk {Mehmet Koyutürk Dblpaixfggh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "GICC: A High-Performance Runtime for GPU-Initiated Communication and Coordination in Modern HPC Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "When RDMA Goes Long-Haul: Characterization, Modeling, and Verbs-Level Emulation with Implications for Federated Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "JANUS: Resilient and Adaptive Data Transmission for Enabling Timely and Efficient Cross-Facility Scientific Workflows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PowerQuant: Architecture-Agnostic GPU Power Estimation via Quantile Regression",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 12: Emerging Generative & Agentic AI Workloads",
+   "chairs": [
+    "Stefan Andrei {Stefan Andrei Dblpaxstefanandrei}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DiTango: Cost-Effective Parallel Diffusion Generation with Selective Attention State Reuse",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamo-MoE: Accelerating Sparse Large Model Inference with Dynamic Parallelization",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaaxbicg": "00/1826",
+  "Dblpadxgegd": "03/6463",
+  "Dblpagxeehh": "06/4477",
+  "Dblpaixfggh": "08/5667",
+  "Dblpaxstefanandrei": "a/StefanAndrei",
+  "Dblpbbixffgi": "118/5568",
+  "Dblpbdxfcia": "13/5280",
+  "Dblpbeixbccj": "148/1229",
+  "Dblpbgaxagda": "160/0630",
+  "Dblpcbxfgcd": "21/5623",
+  "Dblpccaxhfaf": "220/7505",
+  "Dblpchxfggayb": "27/5660-1",
+  "Dblpdexgicd": "34/6823",
+  "Dblpfaxbcdf": "50/1235",
+  "Dblpfbxdiac": "51/3802",
+  "Dblpfcxeade": "52/4034",
+  "Dblpgxwilliamgropp": "g/WilliamGropp",
+  "Dblphgxjaid": "76/9083",
+  "Dblpidxbihb": "83/1871",
+  "Dblpifxeffd": "85/4553",
+  "Dblpjfxcaea": "95/2040",
+  "Dblpmxarthurbmaccabe": "m/ArthurBMaccabe",
+  "Dblppxdhabaleswarkpanda": "p/DhabaleswarKPanda",
+  "Dblppxmanishparashar": "p/ManishParashar",
+  "Dblptxkarenatomko": "t/KarenATomko"
+ }
+}

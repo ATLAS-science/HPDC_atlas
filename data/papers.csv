@@ -1150,7 +1150,7 @@ edition,year,kind,title,people,session,programme
 31,2022,paper,DAOS: Data Access-aware Operating System,Seongjae Park; Madhuparna Bhowmik; Alexandru Uta,,hpdc2022.txt
 31,2022,paper,FPVM: Towards a Floating Point Virtual Machine,Peter A. Dinda; Nick Wanninger; Jiacheng Ma; Alex Bernat; Charles Bernat; Souradip Ghosh; Christopher Kraemer; Yehya Elmasry,,hpdc2022.txt
 31,2022,paper,Lifting and Dropping VMs to Dynamically Transition Between Time- and Space-sharing for Large-Scale HPC Systems,Nicholas Gordon; John R. Lange,,hpdc2022.txt
-31,2022,paper,Access Patterns and Performance Behaviors of Multi-layer Supercomputer I/O Subsystems under Production Load,Jean Luca Bez; Ahmad Maroof Karimi; Arnab K. Paul; Bing Xie; Surendra Byna; Philip H. Carns; Sarp Oral; Feiyi Wang; Jesse Hanley,,hpdc2022.txt
+31,2022,paper,Access Patterns and Performance Behaviors of Multi-layer Supercomputer I/O Subsystems under Production Load,Jean Luca Bez; Ahmad Maroof Karimi; Arnab Kumar Paul; Bing Xie; Surendra Byna; Philip H. Carns; Sarp Oral; Feiyi Wang; Jesse Hanley,,hpdc2022.txt
 31,2022,paper,NVMe-oAF: Towards Adaptive NVMe-oF for IO-Intensive Workloads on HPC Cloud,Arjun Kashyap; Xiaoyi Lu,,hpdc2022.txt
 31,2022,paper,Capri: Compiler and Architecture Support for Whole-System Persistence,Jungi Jeong; Jianping Zeng; Changhee Jung,,hpdc2022.txt
 31,2022,paper,Understanding Memory Failures on a Petascale Arm System,Kurt B. Ferreira; Scott Levy; Joshua Hemmert; Kevin T. Pedretti,,hpdc2022.txt
@@ -1162,7 +1162,7 @@ edition,year,kind,title,people,session,programme
 31,2022,paper,Ultrafast Error-bounded Lossy Compression for Scientific Datasets,Xiaodong Yu; Sheng Di; Kai Zhao; Jiannan Tian; Dingwen Tao; Xin Liang; Franck Cappello,,hpdc2022.txt
 31,2022,paper,Optimizing the Bruck Algorithm for Non-uniform All-to-all Communication,Ke Fan; Thomas Gilray; Valerio Pascucci; Xuan Huang; Kristopher K. Micinski; Sidharth Kumar,,hpdc2022.txt
 31,2022,paper,SciStream: Architecture and Toolkit for Data Streaming between Federated Science Instruments,Joaquin Chung; Wojciech Zacherek; A. J. Wisniewski; Zhengchun Liu; Tekin Bicer; Rajkumar Kettimuthu; Ian T. Foster,,hpdc2022.txt
-31,2022,paper,Machine Learning Assisted HPC Workload Trace Generation for Leadership Scale Storage Systems,Arnab K. Paul; Jong Youl Choi; Ahmad Maroof Karimi; Feiyi Wang,,hpdc2022.txt
+31,2022,paper,Machine Learning Assisted HPC Workload Trace Generation for Leadership Scale Storage Systems,Arnab Kumar Paul; Jong Youl Choi; Ahmad Maroof Karimi; Feiyi Wang,,hpdc2022.txt
 31,2022,paper,PROV-IO: An I/O-Centric Provenance Framework for Scientific Data on HPC Systems,Runzhou Han; Surendra Byna; Houjun Tang; Bin Dong; Mai Zheng,,hpdc2022.txt
 31,2022,paper,Locality-aware Load-Balancing For Serverless Clusters,Alexander Fuerst; Prateek Sharma,,hpdc2022.txt
 31,2022,paper,Practical Efficient Microservice Autoscaling with QoS Assurance,Md Rajib Hossen; Mohammad A. Islam; Kishwar Ahmed,,hpdc2022.txt
@@ -1245,8 +1245,10 @@ edition,year,kind,title,people,session,programme
 33,2024,paper,CereSZ: Enabling and Scaling Error-bounded Lossy Compression on Cerebras CS-2,Shihui Song; Yafan Huang; Peng Jiang; Xiaodong Yu; Weijian Zheng; Sheng Di; Qinglei Cao; Yunhe Feng; Zhen Xie; Franck Cappello,,hpdc2024.txt
 33,2024,paper,SIMCoV-GPU: Accelerating an Agent-Based Model for Exascale,Kirtus G. Leyba; Steven Hofmeyr; Stephanie Forrest; Judy L. Cannon; Melanie E. Moses,,hpdc2024.txt
 33,2024,paper,Near-Optimal Wafer-Scale Reduce,Piotr Luczynski; Lukas Gianinazzi; Patrick Iff; Leighton Wilson; Daniele De Sensi; Torsten Hoefler,,hpdc2024.txt
+33,2024,talk,A Practical Introduction to Quantum Computing and Networking,Claudio Cicconetti,,hpdc2024.txt
 33,2024,talk,Tutorial on Variational Quantum Algorithms for Resource Management in Cloud/Edge Architectures,Carlo Mastroianni; Andrea Vinci,,hpdc2024.txt
-33,2024,paper,Programming Tools for High-Performance Data Analysis,Domenico Talia; Paolo Trunfio,,hpdc2024.txt
+33,2024,talk,Programming Tools for High-Performance Data Analysis,Domenico Talia; Paolo Trunfio,,hpdc2024.txt
+33,2024,talk,Network Management and Orchestration with Data Engineering: A Practical Guide,Engin Zeydan; Josep Mangues; Jorge Baranda,,hpdc2024.txt
 33,2024,paper,Constrained Approximate Query Processing with Error and Response Time-Bound Guarantees for Efficient Big Data Analytics,Sungsoo Kim; Choon Seo Park; Taewhi Lee; Kihyuk Nam,,hpdc2024.txt
 33,2024,paper,Seamless HW-accelerated AI serving in heterogeneous MEC Systems with AI@EDGE,Achilleas Tzenetopoulos; George Lentaris; Aimilios Leftheriotis; Panos Chrysomeris; Javier Palomares; Estefanía Coronado; Raman Kazhamiakin; Dimitrios Soudris,,hpdc2024.txt
 33,2024,paper,TEACHING Platform for Human-Centric Autonomous Applications: Design and Overview,Valerio De Caro; Christos Chronis; Massimo Coppola; Vincenzo Lomonaco; Claudio Gallicchio; Konstantinos Tserpes; Davide Bacciu,,hpdc2024.txt
@@ -1260,132 +1262,112 @@ edition,year,kind,title,people,session,programme
 33,2024,paper,Semantic-Aware Log Understanding and Analysis,Shaohan Huang; Zhongzhi Luan,,hpdc2024.txt
 33,2024,paper,Full-Stack Revision of Memory and Data Management in PDES on Multi-Core Machines,Federica Montesano,,hpdc2024.txt
 33,2024,session,Posters,,,hpdc2024.txt
-33,2024,poster,A Practical Introduction to Quantum Computing and Networking,Claudio Cicconetti,Posters,hpdc2024.txt
-33,2024,poster,Network Management and Orchestration with Data Engineering: A Practical Guide,Engin Zeydan; Josep Mangues; Jorge Baranda,Posters,hpdc2024.txt
 33,2024,poster,k-Dispatch: Enabling Cost-Optimized Biomedical Workflow Offloading,Marta Jaros; Jirí Jaros,Posters,hpdc2024.txt
 33,2024,poster,Techniques for Efficient Fourier Transform Computation in Ultrasound Simulations,Ondrej Olsak; Jirí Jaros,Posters,hpdc2024.txt
 33,2024,poster,K-RAF: A Kubernetes-based Resource Augmentation Framework for Edge Devices,Youngwoo Jang; Jiseob Byun; Soonbeom Kwon; Illyoung Choi; Dukyun Nam; Byungchul Tak; Gap-Joo Na; Young-Kyoon Suh,Posters,hpdc2024.txt
 33,2024,poster,Swarm Storm: An Automated Chaos Tool for Docker Swarm Applications,Travis Higgins; Devki Nandan Jha; Rajiv Ranjan,Posters,hpdc2024.txt
 33,2024,poster,Acceleration of Ultrasound Neurostimulation Using Mixed-Precision Arithmetic,Jirí Jaros; Radek Duchon,Posters,hpdc2024.txt
-34,2025,paper,Towards a Federated Approach to Complex Digital Twins,Hena Ahmed; Daniel Crawl; Ilkay Altintas,,hpdc2025.txt
-34,2025,paper,Assigning Cartesian grid area to processes,Candice Astier; Devan Sohier; Antoine Capra,,hpdc2025.txt
-34,2025,paper,High-level quantum algorithm programming using Silq,Viktorija Bezganovic; Marco Lewis; Sadegh Soudjani; Paolo Zuliani,,hpdc2025.txt
-34,2025,paper,Efficient and Cost-Effective HPC on the Cloud,Aditya Bhosale; Laxmikant V. Kalé; Sara Kokkila Schumacher,,hpdc2025.txt
-34,2025,paper,Can Large Language Models Predict Parallel Code Performance?,Gregory Bolet; Giorgis Georgakoudis; Harshitha Menon; Konstantinos Parasyris; Niranjan Hasabnis; Hayden Estes; Kirk W. Cameron; Gal Oren,,hpdc2025.txt
-34,2025,paper,On Matching in Multipartite Quantum Routers,Dagmar Bruß; Luis Gindorf; Julia Kunzelmann; Christian Laußmann; Jörg Rothe,,hpdc2025.txt
-34,2025,paper,Quantum-Based SMT Solving for String Theory,Beatrice Casey; Joanna C. S. Santos; Andrew Hennessee,,hpdc2025.txt
-34,2025,paper,BanditWare: A Contextual Bandit-based Framework for Hardware Prediction,Tainã Coleman; Hena Ahmed; Ravi Shende; Ismael Pérez; Ilkay Altintas,,hpdc2025.txt
-34,2025,paper,"Adaptive GPU Power Capping: Balancing Energy Efficiency, Thermal Control and Performance",Tanish Desai; Jainam Shah; Gargi Alavani Prabhu; Snehanshu Saha; Santonu Sarkar,,hpdc2025.txt
-34,2025,paper,ModelX : A Novel Transfer Learning Approach Across Heterogeneous Datasets,Arunavo Dey; Neil Antony; Aakash Raj Dhakal; Kowshik Thopalli; Jayaraman J. Thiagarajan; Tapasya Patki; Aniruddha Marathe; Tom Scogland; Jae-Seung Yeom; Tanzima Z. Islam,,hpdc2025.txt
-34,2025,paper,Parameterized Algorithms for Non-uniform All-to-all,Ke Fan; Jens Domke; Seydou Ba; Sidharth Kumar,,hpdc2025.txt
-34,2025,paper,Qutes: A High-Level Quantum Programming Language for Simplified Quantum Computing,Simone Faro; Francesco Pio Marino; Gabriele Messina,,hpdc2025.txt
-34,2025,paper,Scaling Grover's Search for Large Solution Spaces,Simone Faro; Francesco Pio Marino,,hpdc2025.txt
-34,2025,paper,Optimizing Data Distribution and Kernel Performance for Efficient Training of Chemistry Foundation Models: A Case Study with MACE,Jesun Sahariar Firoz; Franco Pellegrini; Mario Geiger; Darren Hsu; Jenna A. Bilbrey; Han-Yi Chou; Maximilian Stadler; Markus Höhnerbach; Tingyu Wang; Dejun Lin; Emine Küçükbenli; Henry W. Sprueill; Ilyes Batatia; Sotiris S. Xantheas; MalSoon Lee; Christopher J. Mundy; Gábor Csányi; Justin S. Smith; Ponnuswamy Sadayappan; Sutanay Choudhury,,hpdc2025.txt
-34,2025,paper,PathFence: Reducing Cross-Path Dependencies in Microservices,Xuhang Gu; Qingyang Wang,,hpdc2025.txt
-34,2025,paper,LegoIndex: A Scalable and Modular Indexing Framework for Efficient Analysis of Extreme-Scale Particle Data,Chang Guo; Ning Yan; Lipeng Wan; Zhichao Cao,,hpdc2025.txt
-34,2025,paper,FluidFaaS: A Dynamic Pipelined Solution for Serverless Computing with Strong Isolation-based GPU Sharing,Xinning Hui; Yuanchao Xu; Xipeng Shen,,hpdc2025.txt
-34,2025,paper,DPU-KV: On the Benefits of DPU Offloading for In-Memory Key-Value Stores at the Edge,Arjun Kashyap; Yuke Li; Xiaoyi Lu,,hpdc2025.txt
-34,2025,paper,Performance Evaluation of Machine Learning Applications Using WebAssembly Across Different Programming Languages,Sallar Khan; Tania Malik; Khalid Hasanov,,hpdc2025.txt
-34,2025,paper,Advancing Scientific Data Compression via Cross-Field Prediction,Youyuan Liu; Wenqi Jia; Taolue Yang; Bo Jiang; Miao Yin; Sian Jin,,hpdc2025.txt
-34,2025,paper,F3: An FPGA-accelerated FaaS Framework,Charalampos Mainas; Martin Lambeck; Bruno Scheufler; Laurent Bindschaedler; Atsushi Koshiba; Pramod Bhatotia,,hpdc2025.txt
-34,2025,paper,Factors Impacting I/O Time Proportion in AI Workloads,Zoya Masih; Radita Liem; Julian M. Kunkel,,hpdc2025.txt
-34,2025,paper,Thicket Workflow for Classifying Parallel Sorting Algorithms,Michael McKinsey; Stephanie Brink; Stephanie Lam; Dewi Yokelson; Olga Pearce,,hpdc2025.txt
-34,2025,paper,FloatGuard: Efficient Whole-Program Detection of Floating-Point Exceptions in AMD GPUs,Dolores Miao; Ignacio Laguna; Cindy Rubio-González,,hpdc2025.txt
-34,2025,paper,SAFusion: Efficient Tensor Fusion with Sparsification Ahead for High-Performance Distributed DNN Training,Zhangqiang Ming; Yuchong Hu; Xinjue Zheng; Wenxiang Zhou; Dan Feng,,hpdc2025.txt
-34,2025,paper,A Quantum Virtual Machine for Execution of Oracles,Ulrik de Muelenaere,,hpdc2025.txt
-34,2025,paper,RAPTOR: Reconfigurable Advanced Platform for Transdisciplinary Open Research,Hamed Najafi; Pratik Poudel; Kiavash Bahreini; Julio Ibarra; Fahad Saeed; Yuepeng Li; Jayantha Obeysekera; Jason Liu,,hpdc2025.txt
-34,2025,paper,HYPERF: End-to-End Autotuning Framework for High-Performance Computing,Juseong Park; Yongwon Shin; Junghyun Lee; Junseo Lee; Juyeon Kim; Oh-Kyoung Kwon; Hyojin Sung,,hpdc2025.txt
-34,2025,paper,LiteForm: Lightweight and Automatic Format Composition for Sparse Matrix-Matrix Multiplication on GPUs,Zhen Peng; Polykarpos Thomadakis; Jacques A. Pienaar; Gokcen Kestor,,hpdc2025.txt
-34,2025,paper,XPF: Agentic AI System for Business Workflow Automation,Kunal Rao; Giuseppe Coviello; Gennaro Mellone; Ciro Giuseppe De Vita; Srimat T. Chakradhar,,hpdc2025.txt
-34,2025,paper,Grudon: A System for Deploying Graph Workloads on Disaggregated Architectures with Near-Data Processing,Vishal Rao; Nikhil Ram Shashidhar; Suyeon Lee; Ada Gavrilovska,,hpdc2025.txt
-34,2025,paper,Rusty-Cracker: A Multi-core Connected Components Library in Rust,Davide Rucci; Daniele Sampietro; Emanuele Carlini; Matteo Mordacchini; Patrizio Dazzi,,hpdc2025.txt
-34,2025,paper,Building Flexible Physics-Informed Neural Networks with Fast Fourier Transform Analysis,Reem Shehayib; Jayden Parker Vap; Peter M. Kogge,,hpdc2025.txt
-34,2025,paper,AutoSSD: CXL-Enhanced Autonomous SSDs for Low Tail Latency,Mingyao Shen; Suyash Mahar; Heewoo Kim; Joseph Izraelevitz; Steven Swanson,,hpdc2025.txt
-34,2025,paper,Bringing Differential Privacy to HPC: Privacy-Preserving Transformations of HPC Traces,Ana Luisa Veroneze Solórzano; Rohan Basu Roy; Benjamin Schwaller; Sara Petra Walton; Jim M. Brandt; Devesh Tiwari,,hpdc2025.txt
-34,2025,paper,FT2: First-Token-Inspired Online Fault Tolerance on Critical Layers for Generative Large Language Models,Yu Sun; Zhu Zhu; Cherish Mulpuru; Roberto Gioiosa; Zhao Zhang; Bo Fang; Lishan Yang,,hpdc2025.txt
-34,2025,paper,Optimization of GNN Training Through Half-precision,Arnab Kanti Tarafder; Yidong Gong; Pradeep Kumar,,hpdc2025.txt
-34,2025,paper,SpeedLLM: An FPGA Co-design of Large Language Model Inference Accelerator,Peipei Wang; Wu Guan; Liping Liang; Zhijun Wang; Hanqing Luo; Zhibin Zhang,,hpdc2025.txt
 34,2025,paper,"Virtualization So Light, it Floats! Accelerating Floating Point Virtualization",Nick Wanninger; Nadharm Dhiantravan; Peter A. Dinda,,hpdc2025.txt
-34,2025,paper,Top-Down SBP: Turning Graph Clustering Upside Down,Frank Wanye; Vitaliy Gleyzer; Edward K. Kao; Wu-chun Feng,,hpdc2025.txt
+34,2025,paper,FloatGuard: Efficient Whole-Program Detection of Floating-Point Exceptions in AMD GPUs,Dolores Miao; Ignacio Laguna; Cindy Rubio-González,,hpdc2025.txt
+34,2025,paper,LiteForm: Lightweight and Automatic Format Composition for Sparse Matrix-Matrix Multiplication on GPUs,Zhen Peng; Polykarpos Thomadakis; Jacques A. Pienaar; Gokcen Kestor,,hpdc2025.txt
+34,2025,paper,Optimization of GNN Training Through Half-precision,Arnab Kanti Tarafder; Yidong Gong; Pradeep Kumar,,hpdc2025.txt
+34,2025,paper,SAFusion: Efficient Tensor Fusion with Sparsification Ahead for High-Performance Distributed DNN Training,Zhangqiang Ming; Yuchong Hu; Xinjue Zheng; Wenxiang Zhou; Dan Feng,,hpdc2025.txt
+34,2025,paper,ModelX : A Novel Transfer Learning Approach Across Heterogeneous Datasets,Arunavo Dey; Neil Antony; Aakash Raj Dhakal; Kowshik Thopalli; Jayaraman J. Thiagarajan; Tapasya Patki; Aniruddha Marathe; Tom Scogland; Jae-Seung Yeom; Tanzima Z. Islam,,hpdc2025.txt
+34,2025,paper,FT2: First-Token-Inspired Online Fault Tolerance on Critical Layers for Generative Large Language Models,Yu Sun; Zhu Zhu; Cherish Mulpuru; Roberto Gioiosa; Zhao Zhang; Bo Fang; Lishan Yang,,hpdc2025.txt
+34,2025,paper,Optimizing Data Distribution and Kernel Performance for Efficient Training of Chemistry Foundation Models: A Case Study with MACE,Jesun Sahariar Firoz; Franco Pellegrini; Mario Geiger; Darren Hsu; Jenna A. Bilbrey; Han-Yi Chou; Maximilian Stadler; Markus Höhnerbach; Tingyu Wang; Dejun Lin; Emine Küçükbenli; Henry W. Sprueill; Ilyes Batatia; Sotiris S. Xantheas; MalSoon Lee; Christopher J. Mundy; Gábor Csányi; Justin S. Smith; Ponnuswamy Sadayappan; Sutanay Choudhury,,hpdc2025.txt
 34,2025,paper,TSUE: A Two-Stage Data Update Method for an Erasure Coded Cluster File System,Zheng Wei; Jing Xing; Yida Gu; Wenjing Huang; Dong Dai; Guangming Tan; Dingwen Tao,,hpdc2025.txt
+34,2025,paper,AutoSSD: CXL-Enhanced Autonomous SSDs for Low Tail Latency,Mingyao Shen; Suyash Mahar; Heewoo Kim; Joseph Izraelevitz; Steven Swanson,,hpdc2025.txt
+34,2025,paper,DPU-KV: On the Benefits of DPU Offloading for In-Memory Key-Value Stores at the Edge,Arjun Kashyap; Yuke Li; Xiaoyi Lu,,hpdc2025.txt
 34,2025,paper,CarbonEdge: Leveraging Mesoscale Spatial Carbon-Intensity Variations for Low Carbon Edge Computing,Li Wu; Walid A. Hanafy; Abel Souza; Khai Nguyen; Jan Harkes; David E. Irwin; Mahadev Satyanarayanan; Prashant J. Shenoy,,hpdc2025.txt
-34,2025,paper,IPComp: Interpolation Based Progressive Lossy Compression for Scientific Applications,Zhuoxun Yang; Sheng Di; Longtao Zhang; Ruoyu Li; Ximiao Li; Jiajun Huang; Jinyang Liu; Franck Cappello; Kai Zhao,,hpdc2025.txt
+34,2025,paper,Advancing Scientific Data Compression via Cross-Field Prediction,Youyuan Liu; Wenqi Jia; Taolue Yang; Bo Jiang; Miao Yin; Sian Jin,,hpdc2025.txt
+34,2025,paper,Parameterized Algorithms for Non-uniform All-to-all,Ke Fan; Jens Domke; Seydou Ba; Sidharth Kumar,,hpdc2025.txt
+34,2025,paper,Top-Down SBP: Turning Graph Clustering Upside Down,Frank Wanye; Vitaliy Gleyzer; Edward K. Kao; Wu-chun Feng,,hpdc2025.txt
+34,2025,paper,F3: An FPGA-accelerated FaaS Framework,Charalampos Mainas; Martin Lambeck; Bruno Scheufler; Laurent Bindschaedler; Atsushi Koshiba; Pramod Bhatotia,,hpdc2025.txt
+34,2025,paper,PathFence: Reducing Cross-Path Dependencies in Microservices,Xuhang Gu; Qingyang Wang,,hpdc2025.txt
+34,2025,paper,FluidFaaS: A Dynamic Pipelined Solution for Serverless Computing with Strong Isolation-based GPU Sharing,Xinning Hui; Yuanchao Xu; Xipeng Shen,,hpdc2025.txt
+34,2025,paper,Grudon: A System for Deploying Graph Workloads on Disaggregated Architectures with Near-Data Processing,Vishal Rao; Nikhil Ram Shashidhar; Suyeon Lee; Ada Gavrilovska,,hpdc2025.txt
+34,2025,paper,HYPERF: End-to-End Autotuning Framework for High-Performance Computing,Juseong Park; Yongwon Shin; Junghyun Lee; Junseo Lee; Juyeon Kim; Oh-Kyoung Kwon; Hyojin Sung,,hpdc2025.txt
+34,2025,paper,Bringing Differential Privacy to HPC: Privacy-Preserving Transformations of HPC Traces,Ana Luisa Veroneze Solórzano; Rohan Basu Roy; Benjamin Schwaller; Sara Petra Walton; Jim M. Brandt; Devesh Tiwari,,hpdc2025.txt
 34,2025,paper,Weight-Sharing NAS with Architecture-Agnostic Intermediate Representation,Sixing Yu; Arya Mazaheri; Ali Jannesari,,hpdc2025.txt
 34,2025,paper,Out-of-Core Parallel Spatial Join Outperforming In-Memory Systems: A BFS-DFS Hybrid Approach,Lyuheng Yuan; Da Yan; Akhlaque Ahmad; Jiao Han; Saugat Adhikari; Yang Zhou,,hpdc2025.txt
-34,2025,paper,Understanding Error Sensitivity in Checkpointing for Linear System Solvers,Bohan Zhang; Yafan Huang; Jerry Li; Guanpeng Li,,hpdc2025.txt
+34,2025,paper,IPComp: Interpolation Based Progressive Lossy Compression for Scientific Applications,Zhuoxun Yang; Sheng Di; Longtao Zhang; Ruoyu Li; Ximiao Li; Jiajun Huang; Jinyang Liu; Franck Cappello; Kai Zhao,,hpdc2025.txt
+34,2025,paper,LegoIndex: A Scalable and Modular Indexing Framework for Efficient Analysis of Extreme-Scale Particle Data,Chang Guo; Ning Yan; Lipeng Wan; Zhichao Cao,,hpdc2025.txt
 34,2025,session,Posters,,,hpdc2025.txt
+34,2025,poster,SpeedLLM: An FPGA Co-design of Large Language Model Inference Accelerator,Peipei Wang; Wu Guan; Liping Liang; Zhijun Wang; Hanqing Luo; Zhibin Zhang,Posters,hpdc2025.txt
+34,2025,poster,On Optimizing Checkpoint Restoration for HPC Applications: Leveraging Merkle Trees and Asynchronous I/O,Zackary Malkmus; Nigel Tan; Ian Lumsden; Kevin Assogba; M. Mustafa Rafique; Bogdan Nicolae; Michela Taufer,Posters,hpdc2025.txt
+34,2025,poster,Advancing the GEOtiled Framework Through Scalable Terrain Parameter Computation,Gabriel Laboy; Paula Olaya; Jack D. Marquez; Michael Sutherlin; Rodrigo Vargas; Michela Taufer,Posters,hpdc2025.txt
+34,2025,poster,Understanding Error Sensitivity in Checkpointing for Linear System Solvers,Bohan Zhang; Yafan Huang; Jerry Li; Guanpeng Li,Posters,hpdc2025.txt
+34,2025,poster,"Adaptive GPU Power Capping: Balancing Energy Efficiency, Thermal Control and Performance",Tanish Desai; Jainam Shah; Gargi Alavani Prabhu; Snehanshu Saha; Santonu Sarkar,Posters,hpdc2025.txt
+34,2025,poster,Refactoring TEZip: Integrating Python-Based Predictive Compression into an HPC C++/LibTorch Environment,Mina Yousef; Amarjit Singh; Kento Sato,Posters,hpdc2025.txt
 34,2025,poster,Flux Emulator: First Insights into Optimizing Scheduling for Exascale HPC,W. Jay Ashworth; Ian Lumsden; Jim Garlick; Mark Grondona; Olga Pearce; Stephanie Brink; Dewi Yokelson; Daniel Milroy; Tapasya Patki; Tom Scogland; Michela Taufer,Posters,hpdc2025.txt
 34,2025,poster,Multi-Node Spot Instances Availability Score Collection System,Sungkyu Cheon; Kyumin Kim; Kyunghwan Kim; Moohyun Song; Kyungyong Lee,Posters,hpdc2025.txt
 34,2025,poster,SibylOpt: Managing Green Data Centers Using Off-Online Deep Reinforcement Learning,Ning Gu; Kuo Zhang; Thu D. Nguyen; Peijian Wang; Tania Lorido-Botran,Posters,hpdc2025.txt
-34,2025,poster,Advancing the GEOtiled Framework Through Scalable Terrain Parameter Computation,Gabriel Laboy; Paula Olaya; Jack D. Marquez; Michael Sutherlin; Rodrigo Vargas; Michela Taufer,Posters,hpdc2025.txt
-34,2025,poster,On Optimizing Checkpoint Restoration for HPC Applications: Leveraging Merkle Trees and Asynchronous I/O,Zackary Malkmus; Nigel Tan; Ian Lumsden; Kevin Assogba; M. Mustafa Rafique; Bogdan Nicolae; Michela Taufer,Posters,hpdc2025.txt
-34,2025,poster,Refactoring TEZip: Integrating Python-Based Predictive Compression into an HPC C++/LibTorch Environment,Mina Yousef; Amarjit Singh; Kento Sato,Posters,hpdc2025.txt
-35,2026,paper,"POLAR-PIC: A Holistic Framework for Matrixized PIC with Co-Designed Compute, Layout, and Communication",Yizhuo Rao; Xingjian Cui; Shangzhi Pang; Jiabin Xie; Guangnan Feng; Ziyan Zhang; Jinhui Wei; Languang Gao; Zhenyu Wang; Zhiguang Chen; Yutong Lu,,hpdc2026.txt
-35,2026,paper,Enabling High-Utilization and Low-Contention FaaS: A Request-Level Resource Provisioning Approach,Runfu Li; Zishu Yu; Yifan Wang; Xiaohui Peng; Ninghui Sun; Zhiwei Xu,,hpdc2026.txt
-35,2026,paper,SIVF: GPU-Resident IVF Index for Streaming Vector Analytics,Dongfang Zhao,,hpdc2026.txt
-35,2026,paper,GICC: A High-Performance Runtime for GPU-Initiated Communication and Coordination in Modern HPC Systems,Baodi Shan; Mauricio Araya-Polo; Barbara M. Chapman,,hpdc2026.txt
-35,2026,paper,OPAL: On-demand Progressive Accelerated Scientific Lossy Compression,Longtao Zhang; Ruoyu Li; Zhuoxun Yang; Robert Underwood; Sheng Di; Daoce Wang; Jinyang Liu; Jiajun Huang; Franck Cappello; Kai Zhao,,hpdc2026.txt
-35,2026,paper,TZ: Achieving High-Ratio Scientific Data Compression on GPUs with Global Data Decomposition,Zhuoxun Yang; Ruoyu Li; Amit N. Subrahmanya; Vishwas Rao; Sheng Di; Robert Underwood; Longtao Zhang; Jinyang Liu; Franck Cappello; Kai Zhao,,hpdc2026.txt
-35,2026,paper,SYCL++: A Unified Programming Framework for Heterogeneous Supercomputers at Scale,Zitao Shen; Yuyang Jin; Kinman Lei; Zixuan Ma; Wenqiang Wang; Yinuo Wang; Wenhao Zhou; Zhenchuan Chen; Di Wei; Qi Zhang; Fei Wang; Ying Liu; Lin Gan; Jidong Zhai,,hpdc2026.txt
-35,2026,paper,Enabling Floating Point Virtualization With Tiny Numbers,Kevin Hayes; Peter A. Dinda,,hpdc2026.txt
-35,2026,paper,QProR: An Efficient Framework for Quantity-of-Interest Based Progressive Retrieval with Guaranteed Error Control,Wenbo Li; Qian Gong; Xuan Wu; Jieyang Chen; Qing Liu; Xubin He; Norbert Podhorszki; Scott Klasky; Xin Liang,,hpdc2026.txt
-35,2026,paper,STAR: Decode-Phase Rescheduling for LLM Inference,Zhibin Wang; Zetao Hong; Xue Li; Zibo Wang; Shipeng Li; Qingkai Meng; Qing Wang; Chengying Huan; Rong Gu; Sheng Zhong; Chen Tian,,hpdc2026.txt
-35,2026,paper,Accelerating Block Low-Rank Foundation Model Inference on Memory-Constrained GPUs,Pierre Abillama; Changwoo Lee; Juechu Dong; David T. Blaauw; Dennis Sylvester; Hun-Seok Kim,,hpdc2026.txt
-35,2026,paper,DiTango: Cost-Effective Parallel Diffusion Generation with Selective Attention State Reuse,Yuyang Chen; Runxin Zhong; Zan Zong; Hengjie Li; Yuyang Jin; Jidong Zhai,,hpdc2026.txt
-35,2026,paper,Omnia: Efficient RAG Serving through Speculative Scheduling,Rongtian Fu; Shigang Li; Youxuan Xu; Tong Wu; Zhi Ma; Jinliang Shi,,hpdc2026.txt
-35,2026,paper,ResiHP: Taming LLM Training Failures with Dynamic Hybrid Parallelism,Tenghui Ma; Jihu Guo; Wei Gao; Sitian Lu; Zhisheng Ye; Hanjing Wang; Dahua Lin,,hpdc2026.txt
-35,2026,paper,"When RDMA Goes Long-Haul: Characterization, Modeling, and Verbs-Level Emulation with Implications for Federated Learning",Yuke Li; Zhonghao Chen; Xiaoyi Lu,,hpdc2026.txt
-35,2026,paper,Bridging Information Theory and Practice for Scientific Lossy Compression,Sujata Sinha; Sheng Di; Vishwas Rao; Robert Underwood; David Lenz; Zizhe Jian; Zhuoxun Yang; Kai Zhao; Lingjia Liu; Franck Cappello,,hpdc2026.txt
-35,2026,paper,A Fully GPU-Accelerated Framework for High-Performance Configuration Interaction Selection with Neural Network Quantum States,Daran Sun; Bowen Kan; Haoquan Long; Hairui Zhao; Haoxu Li; Yicheng Liu; Pengyu Zhou; Ankang Feng; Wenjing Huang; Yida Gu; Zhenyu Li; Honghui Shang; Yunquan Zhang; Dingwen Tao; Ninghui Sun; Guangming Tan,,hpdc2026.txt
-35,2026,paper,TACO: Efficient Communication Compression of Intermediate Tensors for Scalable Tensor-Parallel LLM Training,Man Liu; Xingchen Liu; Xingjian Tian; Bing Lu; Shengkai Lyu; Shengquan Yin; Wenjing Huang; Zheng Wei; Hairui Zhao; Guangming Tan; Dingwen Tao,,hpdc2026.txt
-35,2026,paper,BCCE: Block-Centric GPU Co-Design for Real-Time Range-Top-K Query at Scale,Chengying Huan; Ziheng Meng; Zhengyi Yang; Yongchao Liu; Jie Zhang; Qing Wang; Jing Wang; Shaonan Ma; Zhibin Wang; Mingxing Zhang; Rong Gu; Baokun Wang; Guihai Chen; Chen Tian,,hpdc2026.txt
-35,2026,paper,A High-Performance Persistent Transactional Memory System via Cooperative Concurrency Control,Hao Hu; Xinrui Zheng; Yizou Chen; Xiangyu Zou; Erci Xu; Hongpeng Wang; Wen Xia,,hpdc2026.txt
-35,2026,paper,Merkle-Tree Weight Snapshot Deduplication for Provenance-Aware Auditing of Neural Network Training,Kin Wai Ng; Francesco Antici; Nigel Tan; Befikir Bogale; Caleb Han; Florence Tama; Osamu Miyashita; Bogdan Nicolae; Michela Taufer,,hpdc2026.txt
-35,2026,paper,Cremes: Cost-Efficient and Reliable Microservice Execution on Spot Instances,Liao Chen; Chenyu Lin; Junlin Chen; Shutian Luo; Huanle Xu; Cheng-Zhong Xu,,hpdc2026.txt
-35,2026,paper,GLANCED-IO: Taming I/O Optimization for Deep Learning at Scale,Ray A. O. Sinurat; William Nixon; Philip H. Carns; Huihuo Zheng; Sandeep Madireddy; Sam Foreman; Troy Arcomano; Robert B. Ross; Haryadi S. Gunawi; Hariharan Devarajan,,hpdc2026.txt
-35,2026,paper,Krysha: Cost-Efficient Resource Orchestration for Geo-Distributed Serverless Microservices,Yuqiu Zhang; Hans-Arno Jacobsen,,hpdc2026.txt
-35,2026,paper,JANUS: Resilient and Adaptive Data Transmission for Enabling Timely and Efficient Cross-Facility Scientific Workflows,Vladislav Esaulov; Jieyang Chen; Norbert Podhorszki; Fred Suter; Scott Klasky; Anu G. Bourgeois; Lipeng Wan,,hpdc2026.txt
-35,2026,paper,PowerQuant: Architecture-Agnostic GPU Power Estimation via Quantile Regression,Aditya Challa; Tanish Desai; Gargi Alavani Prabhu; Snehanshu Saha; Santonu Sarkar,,hpdc2026.txt
-35,2026,paper,CARBS: Compiler Autotuning via Randomized Biased Search,Wei Li; Bin Gao; Weng-Fai Wong,,hpdc2026.txt
-35,2026,paper,Endeavor: Efficient PairHMM for Detection of DNA Variants in Genome-Scale Datasets,Miguel Graça; Aleksandar Ilic,,hpdc2026.txt
-35,2026,paper,UniEP: Unified Expert-Parallel MegaKernel MoE for LLM Training,Size Zheng; Xuegui Zheng; Li-Wen Chang; Jidong Zhai,,hpdc2026.txt
-35,2026,paper,PKAS: Predictive KVCache-Aware Scheduling for Faster LLM and Transformer Inferences,Jie Ye; Avinash Maurya; Krishna Teja Chitty-Venkata; Bogdan Nicolae; Anthony Kougkas; Xian-He Sun,,hpdc2026.txt
-35,2026,paper,MoE-Lens: Towards the Hardware Limit of High-Throughput MoE LLM Serving Under Resource Constraints,Yichao Yuan; Lin Ma; Nishil Talati,,hpdc2026.txt
-35,2026,paper,SAGA: State-Aware Graph Analytics for Combinatorial Optimization on Dynamic Graphs,Rohit Prajapati; Prajjwal Nijhara; Dip Sankar Banerjee,,hpdc2026.txt
-35,2026,paper,Scaling Attention Beyond GPUs for LLM Inference,Weishu Deng; Yujie Yang; Peiran Du; Lingfeng Xiang; Zhen Lin; Chen Zhong; Faraz Ahmed; Lianjie Cao; Puneet Sharma; Song Jiang; Hui Lu; Jia Rao,,hpdc2026.txt
-35,2026,paper,ATLAS: Efficient Out-of-Core Inference for Billion-Scale Graph Neural Networks,Pranjal Naman; Yogesh Simmhan,,hpdc2026.txt
-35,2026,paper,FAME: A Framework for Accelerating Independent Multi-Agent Reinforcement Learning on Heterogeneous Platforms,Samuel Wiggins; Nikunj Gupta; Grace Zgheib; Mahesh A. Iyer; Viktor K. Prasanna,,hpdc2026.txt
-35,2026,paper,Full-Core Fluid-Structure-Interaction Simulation of Nuclear Reactor on CPU+GPU Hybrid Clusters,Xue Miao; Jue Wang; Qida Lin; Shufei Zhang; Rongqiang Cao; Chunbao Zhou; Ningming Nie; He Bai; Yangang Wang,,hpdc2026.txt
-35,2026,paper,Efficient Tracking of Communities on Evolving Graphs with Leiden Algorithm,Subhajit Sahu,,hpdc2026.txt
-35,2026,paper,νMG-LPA and νBM-LPA: Memory Efficient GPU-based Label Propagation Algorithms (LPA) for Community Detection,Subhajit Sahu,,hpdc2026.txt
-35,2026,paper,Pome: Parallelizing I/Os and Computations for Efficient LSM-tree-based Data Storage,Yanpeng Hu; Li Zhu; Lei Jia; Chundong Wang,,hpdc2026.txt
-35,2026,paper,Dynamo-MoE: Accelerating Sparse Large Model Inference with Dynamic Parallelization,Jiahao Chen; Shigang Li; Rongtian Fu; Tong Wu; Zhi Ma; Jingkun Dong,,hpdc2026.txt
-35,2026,paper,Performance Analysis of Conveyors: Memory Dominates?,Shubhendra Pal Singhal; Aaron Welch; Oscar R. Hernandez; Stephen Poole; Akihiro Hayashi; Vivek Sarkar,,hpdc2026.txt
-35,2026,paper,A Lock-Free Work-Stealing Algorithm for Bulk Operations,Raja Sai Nandhan Yadav Kataru; Danial Davarnia; Ali Jannesari,,hpdc2026.txt
-35,2026,paper,Accelerating high-accuracy runtime estimation in adaptive sample selection for parallel scalability analysis with reiforcement learning,Pedro Rici; Elisa Gabriela Lucena; Samuel Xavier-de-Souza,,hpdc2026.txt
-35,2026,paper,Scalable Quantum Circuit Simulation via Circuit Cutting and FPGA Acceleration,Xiaokun Yang; Xinpeng Li; Jeremy W. Turner; Cameron D. DiSomma; Yunhe Feng; Xuechen Zhang; Vipin Chaudhary; Shuai Xu,,hpdc2026.txt
-35,2026,paper,Extracting Quantum-Ready Cores in Discrete Tomography,Simone Faro; Arianna Pavone; Cesare Valenti,,hpdc2026.txt
-35,2026,paper,"Expressibility, Noise, and Error Mitigation in VQE Ansatz Selection",Peter Annis; Abe Kassem; Evan Coleman,,hpdc2026.txt
-35,2026,paper,Evaluating QAOA and Quantum Annealing for Minimum Vertex Cover on NISQ Devices,Simone Faro; Gabriele Messina; Damiano Muzzicato; Caterina Viola,,hpdc2026.txt
-35,2026,paper,The Energy Cost of Post-Quantum Transition: Benchmarking PQC Algorithms on Commodity Hardware,Krish Jindal; Tyler Earl Judd; Suleyman Uludag,,hpdc2026.txt
-35,2026,paper,Delta-Based Rare Pattern Discovery with Quantum Speedup,Simone Faro; Farida Farsian; Francesco Pio Marino; Gabriele Messina; Francesco Schillirò; Eva Sciacca; Fabio Vitello,,hpdc2026.txt
-35,2026,paper,"Quantum LCS in Practice: Circuits, Optimizations, and Evaluation",Riccardo Cantone; Giuseppe Falci; Simone Faro; Luigi Giannelli; Arianna Pavone; Damiano Trovato; Caterina Viola,,hpdc2026.txt
-35,2026,paper,Structural Parallelism in Quantum Programs,Simone Faro; Francesco Pio Marino; Gabriele Messina,,hpdc2026.txt
-35,2026,paper,Stabilizing Grover Search via Density-Aware Phase Control,Simone Faro; Gianmarco La Rosa; Arianna Pavone,,hpdc2026.txt
-35,2026,paper,Scalability Bottlenecks in Quantum-Resilient Distributed Ledgers: A Comparative Analysis of Post-Quantum Blockchain Implementations,Tyler Earl Judd; Krish Jindal; Suleyman Uludag,,hpdc2026.txt
-35,2026,paper,Quantum Bit-Parallel Swap Matching,Simone Faro; Francesco Pio Marino; Arianna Pavone; Simone Spina; Caterina Viola,,hpdc2026.txt
-35,2026,paper,HAT-MPI: Hierarchical Auto Tuning of MPI Inter-Node Communication on InfiniBand Clusters,Sungjae Lee; Sam Tilford; Dhabaleswar K. Panda,,hpdc2026.txt
-35,2026,paper,Fault Tolerance of Accelerated Asynchronous Fixed-Point Iterations on Flexible Computing Infrastructure,Evan Coleman; Masha Sosonkina,,hpdc2026.txt
-35,2026,paper,Beyond Fixed Budgets: Characterizing the Inelasticity and Limitations of Tree-of-Thought Reasoning Strategies,Atkia Mahila; Avinash Maurya; M. Mustafa Rafique; Bogdan Nicolae,,hpdc2026.txt
-35,2026,paper,Momentum-Buffered Local SGD for Zero-Payload Drift Correction in Federated Learning,Aizierjiang Aiersilan,,hpdc2026.txt
-35,2026,paper,Towards Transparent Checkpointing with AI-driven Code Generation,Hai Duc Nguyen; Tekin Bicer; Kyle Chard; Ian T. Foster; Bogdan Nicolae,,hpdc2026.txt
-35,2026,paper,Robust I/O Characterization of Machine Learning Workloads Across Performance Analysis Tools,Zoya Masih; Radita Liem; Julian M. Kunkel,,hpdc2026.txt
-35,2026,paper,Analysis of I/O Subsystem Utilization on the Theta Supercomputer,Hari Teja Jajula; Purushotham V. Bangalore,,hpdc2026.txt
-35,2026,paper,I/O Optimisation at the Compiler Level: IOOpt,Adrian Jackson,,hpdc2026.txt
-35,2026,paper,Lustre Query: Periodic Offline Metadata Monitoring from MDT Backups,Sohei Koyama; Osamu Tatebe,,hpdc2026.txt
-35,2026,paper,Eliminating Python Overhead in Predictive Neural Compression: A Native C++/LibTorch Implementation of TEZip,Mina Yousef; Amarjit Singh; Kento Sato,,hpdc2026.txt
-35,2026,paper,CoDL: A Framework for Studying Cross-Component Interference in Deep Learning Training Pipelines,Druva Dhakshinamoorthy; Ray A. O. Sinurat; Nikoli Dryden; Arnab K. Paul; Hariharan Devarajan,,hpdc2026.txt
-35,2026,paper,Metis: Agentic Knowledge Synthesis for Explainable I/O Performance in HPC Systems,Karim Youssef; Sarah Neuwirth; Neeraj Rajesh; Hariharan Devarajan,,hpdc2026.txt
+35,2026,session,Keynote,Manish Parashar,,hpdc2026.txt
+35,2026,keynote,The Social Life of Distributed Systems: From Virtual Organizations to Intentional Systems,Carl Kesselman,Keynote,hpdc2026.txt
+35,2026,session,Session 1: LLM Inference: Scheduling & Serving,Satish Puri,,hpdc2026.txt
+35,2026,paper,STAR: Decode-Phase Rescheduling for LLM Inference,Zhibin Wang; Zetao Hong; Xue Li; Zibo Wang; Shipeng Li; Qingkai Meng; Qing Wang; Chengying Huan; Rong Gu; Sheng Zhong; Chen Tian,Session 1: LLM Inference: Scheduling & Serving,hpdc2026.txt
+35,2026,paper,PKAS: Predictive KVCache-Aware Scheduling for Faster LLM and Transformer Inferences,Jie Ye; Avinash Maurya; Krishna Teja Chitty-Venkata; Bogdan Nicolae; Anthony Kougkas; Xian-He Sun,Session 1: LLM Inference: Scheduling & Serving,hpdc2026.txt
+35,2026,paper,Omnia: Efficient RAG Serving through Speculative Scheduling,Rongtian Fu; Shigang Li; Youxuan Xu; Tong Wu; Zhi Ma; Jinliang Shi,Session 1: LLM Inference: Scheduling & Serving,hpdc2026.txt
+35,2026,talk,The Next User Never Sleeps (Kizashi talk),Michael E. Papka,Session 1: LLM Inference: Scheduling & Serving,hpdc2026.txt
+35,2026,session,Session 2: Scaling Generative Inference,Bogdan Nicolae,,hpdc2026.txt
+35,2026,paper,Scaling Attention Beyond GPUs for LLM Inference,Weishu Deng; Yujie Yang; Peiran Du; Lingfeng Xiang; Zhen Lin; Chen Zhong; Faraz Ahmed; Lianjie Cao; Puneet Sharma; Song Jiang; Hui Lu; Jia Rao,Session 2: Scaling Generative Inference,hpdc2026.txt
+35,2026,paper,Accelerating Block Low-Rank Foundation Model Inference on Memory-Constrained GPUs,Pierre Abillama; Changwoo Lee; Juechu Dong; David T. Blaauw; Dennis Sylvester; Hun-Seok Kim,Session 2: Scaling Generative Inference,hpdc2026.txt
+35,2026,paper,MoE-Lens: Towards the Hardware Limit of High-Throughput MoE LLM Serving Under Resource Constraints,Yichao Yuan; Lin Ma; Nishil Talati,Session 2: Scaling Generative Inference,hpdc2026.txt
+35,2026,talk,Five Bets on the Physical Future of Computing (Kizashi talk),Jeffrey S. Vetter,Session 2: Scaling Generative Inference,hpdc2026.txt
+35,2026,session,Session 3: MoE Systems & Distributed LLM Training,Peter A. Dinda,,hpdc2026.txt
+35,2026,paper,UniEP: Unified Expert-Parallel MegaKernel MoE for LLM Training,Size Zheng; Xuegui Zheng; Li-Wen Chang; Jidong Zhai,Session 3: MoE Systems & Distributed LLM Training,hpdc2026.txt
+35,2026,paper,ResiHP: Taming LLM Training Failures with Dynamic Hybrid Parallelism,Tenghui Ma; Jihu Guo; Wei Gao; Sitian Lu; Zhisheng Ye; Hanjing Wang; Dahua Lin,Session 3: MoE Systems & Distributed LLM Training,hpdc2026.txt
+35,2026,paper,TACO: Efficient Communication Compression of Intermediate Tensors for Scalable Tensor-Parallel LLM Training,Man Liu; Xingchen Liu; Xingjian Tian; Bing Lu; Shengkai Lyu; Shengquan Yin; Wenjing Huang; Zheng Wei; Hairui Zhao; Guangming Tan; Dingwen Tao,Session 3: MoE Systems & Distributed LLM Training,hpdc2026.txt
+35,2026,session,"Session 4: Programming Models, Frameworks & Compilers",Dhabaleswar K. Panda,,hpdc2026.txt
+35,2026,paper,SYCL++: A Unified Programming Framework for Heterogeneous Supercomputers at Scale,Zitao Shen; Yuyang Jin; Kinman Lei; Zixuan Ma; Wenqiang Wang; Yinuo Wang; Wenhao Zhou; Zhenchuan Chen; Di Wei; Qi Zhang; Fei Wang; Ying Liu; Lin Gan; Jidong Zhai,"Session 4: Programming Models, Frameworks & Compilers",hpdc2026.txt
+35,2026,paper,Enabling Floating Point Virtualization With Tiny Numbers,Kevin Hayes; Peter A. Dinda,"Session 4: Programming Models, Frameworks & Compilers",hpdc2026.txt
+35,2026,paper,FAME: A Framework for Accelerating Independent Multi-Agent Reinforcement Learning on Heterogeneous Platforms,Samuel Wiggins; Nikunj Gupta; Grace Zgheib; Mahesh A. Iyer; Viktor K. Prasanna,"Session 4: Programming Models, Frameworks & Compilers",hpdc2026.txt
+35,2026,paper,CARBS: Compiler Autotuning via Randomized Biased Search,Wei Li; Bin Gao; Weng-Fai Wong,"Session 4: Programming Models, Frameworks & Compilers",hpdc2026.txt
+35,2026,session,Panel,,,hpdc2026.txt
+35,2026,panel,The (Five) Most Exciting HPDC Research Opportunities for the Next Decade,Manish Parashar (moderator); Dilma Da Silva; Peter A. Dinda; Jay F. Lofstead; Sarah Neuwirth; Douglas Thain,Panel,hpdc2026.txt
+35,2026,session,Keynote,Devesh Tiwari,,hpdc2026.txt
+35,2026,keynote,Misconceptions in Parallel Computing,William Gropp,Keynote,hpdc2026.txt
+35,2026,session,Session 5: Scientific Applications at Scale,Michael E. Papka,,hpdc2026.txt
+35,2026,paper,"POLAR-PIC: A Holistic Framework for Matrixized PIC with Co-Designed Compute, Layout, and Communication",Yizhuo Rao; Xingjian Cui; Shangzhi Pang; Jiabin Xie; Guangnan Feng; Ziyan Zhang; Jinhui Wei; Languang Gao; Zhenyu Wang; Zhiguang Chen; Yutong Lu,Session 5: Scientific Applications at Scale,hpdc2026.txt
+35,2026,paper,A Fully GPU-Accelerated Framework for High-Performance Configuration Interaction Selection with Neural Network Quantum States,Daran Sun; Bowen Kan; Haoquan Long; Hairui Zhao; Haoxu Li; Yicheng Liu; Pengyu Zhou; Ankang Feng; Wenjing Huang; Yida Gu; Zhenyu Li; Honghui Shang; Yunquan Zhang; Dingwen Tao; Ninghui Sun; Guangming Tan,Session 5: Scientific Applications at Scale,hpdc2026.txt
+35,2026,paper,Full-Core Fluid-Structure-Interaction Simulation of Nuclear Reactor on CPU+GPU Hybrid Clusters,Xue Miao; Jue Wang; Qida Lin; Shufei Zhang; Rongqiang Cao; Chunbao Zhou; Ningming Nie; He Bai; Yangang Wang,Session 5: Scientific Applications at Scale,hpdc2026.txt
+35,2026,paper,Endeavor: Efficient PairHMM for Detection of DNA Variants in Genome-Scale Datasets,Miguel Graça; Aleksandar Ilic,Session 5: Scientific Applications at Scale,hpdc2026.txt
+35,2026,session,Session 6: Scientific Data Compression,Jay F. Lofstead,,hpdc2026.txt
+35,2026,paper,OPAL: On-demand Progressive Accelerated Scientific Lossy Compression,Longtao Zhang; Ruoyu Li; Zhuoxun Yang; Robert Underwood; Sheng Di; Daoce Wang; Jinyang Liu; Jiajun Huang; Franck Cappello; Kai Zhao,Session 6: Scientific Data Compression,hpdc2026.txt
+35,2026,paper,TZ: Achieving High-Ratio Scientific Data Compression on GPUs with Global Data Decomposition,Zhuoxun Yang; Ruoyu Li; Amit N. Subrahmanya; Vishwas Rao; Sheng Di; Robert Underwood; Longtao Zhang; Jinyang Liu; Franck Cappello; Kai Zhao,Session 6: Scientific Data Compression,hpdc2026.txt
+35,2026,paper,QProR: An Efficient Framework for Quantity-of-Interest Based Progressive Retrieval with Guaranteed Error Control,Wenbo Li; Qian Gong; Xuan Wu; Jieyang Chen; Qing Liu; Xubin He; Norbert Podhorszki; Scott Klasky; Xin Liang,Session 6: Scientific Data Compression,hpdc2026.txt
+35,2026,paper,Bridging Information Theory and Practice for Scientific Lossy Compression,Sujata Sinha; Sheng Di; Vishwas Rao; Robert Underwood; David Lenz; Zizhe Jian; Zhuoxun Yang; Kai Zhao; Lingjia Liu; Franck Cappello,Session 6: Scientific Data Compression,hpdc2026.txt
+35,2026,session,Session 7: Graph Processing & Community Detection,Dilma Da Silva,,hpdc2026.txt
+35,2026,paper,SAGA: State-Aware Graph Analytics for Combinatorial Optimization on Dynamic Graphs,Rohit Prajapati; Prajjwal Nijhara; Dip Sankar Banerjee,Session 7: Graph Processing & Community Detection,hpdc2026.txt
+35,2026,paper,Efficient Tracking of Communities on Evolving Graphs with Leiden Algorithm,Subhajit Sahu,Session 7: Graph Processing & Community Detection,hpdc2026.txt
+35,2026,paper,νMG-LPA and νBM-LPA: Memory Efficient GPU-based Label Propagation Algorithms (LPA) for Community Detection,Subhajit Sahu,Session 7: Graph Processing & Community Detection,hpdc2026.txt
+35,2026,talk,Taking the Seatbelts Out of the Supercomputer (Kizashi talk),Glenn K. Lockwood,Session 7: Graph Processing & Community Detection,hpdc2026.txt
+35,2026,session,Session 8: Storage & I/O for Data-Intensive Workloads,Sarah Neuwirth,,hpdc2026.txt
+35,2026,paper,A High-Performance Persistent Transactional Memory System via Cooperative Concurrency Control,Hao Hu; Xinrui Zheng; Yizou Chen; Xiangyu Zou; Erci Xu; Hongpeng Wang; Wen Xia,Session 8: Storage & I/O for Data-Intensive Workloads,hpdc2026.txt
+35,2026,paper,GLANCED-IO: Taming I/O Optimization for Deep Learning at Scale,Ray A. O. Sinurat; William Nixon; Philip H. Carns; Huihuo Zheng; Sandeep Madireddy; Sam Foreman; Troy Arcomano; Robert B. Ross; Haryadi S. Gunawi; Hariharan Devarajan,Session 8: Storage & I/O for Data-Intensive Workloads,hpdc2026.txt
+35,2026,paper,Merkle-Tree Weight Snapshot Deduplication for Provenance-Aware Auditing of Neural Network Training,Kin Wai Ng; Francesco Antici; Nigel Tan; Befikir Bogale; Caleb Han; Florence Tama; Osamu Miyashita; Bogdan Nicolae; Michela Taufer,Session 8: Storage & I/O for Data-Intensive Workloads,hpdc2026.txt
+35,2026,paper,Pome: Parallelizing I/Os and Computations for Efficient LSM-tree-based Data Storage,Yanpeng Hu; Li Zhu; Lei Jia; Chundong Wang,Session 8: Storage & I/O for Data-Intensive Workloads,hpdc2026.txt
+35,2026,session,Panel,,,hpdc2026.txt
+35,2026,panel,"Data Centers: Information, Misinformation, and the Future of Large-Scale Computing",Arthur B. Maccabe (moderator); Hariharan Devarajan; Michael E. Papka; Osamu Tatebe; Michela Taufer; Karen Tomko,Panel,hpdc2026.txt
+35,2026,session,Keynote,Dimitrios S. Nikolopoulos,,hpdc2026.txt
+35,2026,keynote,From Scalable Systems to Quantum Computing: Navigating New Computing Frontiers,Dilma Da Silva,Keynote,hpdc2026.txt
+35,2026,session,"Session 9: Cloud, Serverless & Microservices",Santonu Sarkar,,hpdc2026.txt
+35,2026,paper,Enabling High-Utilization and Low-Contention FaaS: A Request-Level Resource Provisioning Approach,Runfu Li; Zishu Yu; Yifan Wang; Xiaohui Peng; Ninghui Sun; Zhiwei Xu,"Session 9: Cloud, Serverless & Microservices",hpdc2026.txt
+35,2026,paper,Cremes: Cost-Efficient and Reliable Microservice Execution on Spot Instances,Liao Chen; Chenyu Lin; Junlin Chen; Shutian Luo; Huanle Xu; Cheng-Zhong Xu,"Session 9: Cloud, Serverless & Microservices",hpdc2026.txt
+35,2026,paper,Krysha: Cost-Efficient Resource Orchestration for Geo-Distributed Serverless Microservices,Yuqiu Zhang; Hans-Arno Jacobsen,"Session 9: Cloud, Serverless & Microservices",hpdc2026.txt
+35,2026,session,Session 10: Data Systems for AI & Analytics,Xiaoyi Lu,,hpdc2026.txt
+35,2026,paper,SIVF: GPU-Resident IVF Index for Streaming Vector Analytics,Dongfang Zhao,Session 10: Data Systems for AI & Analytics,hpdc2026.txt
+35,2026,paper,BCCE: Block-Centric GPU Co-Design for Real-Time Range-Top-K Query at Scale,Chengying Huan; Ziheng Meng; Zhengyi Yang; Yongchao Liu; Jie Zhang; Qing Wang; Jing Wang; Shaonan Ma; Zhibin Wang; Mingxing Zhang; Rong Gu; Baokun Wang; Guihai Chen; Chen Tian,Session 10: Data Systems for AI & Analytics,hpdc2026.txt
+35,2026,paper,ATLAS: Efficient Out-of-Core Inference for Billion-Scale Graph Neural Networks,Pranjal Naman; Yogesh Simmhan,Session 10: Data Systems for AI & Analytics,hpdc2026.txt
+35,2026,talk,Legal Prescriptions for AI Medical Scribes (Kizashi talk),Sharona Hoffman,Session 10: Data Systems for AI & Analytics,hpdc2026.txt
+35,2026,session,"Session 11: Communication, Workflows & Sustainability",Mehmet Koyuturk,,hpdc2026.txt
+35,2026,paper,GICC: A High-Performance Runtime for GPU-Initiated Communication and Coordination in Modern HPC Systems,Baodi Shan; Mauricio Araya-Polo; Barbara M. Chapman,"Session 11: Communication, Workflows & Sustainability",hpdc2026.txt
+35,2026,paper,"When RDMA Goes Long-Haul: Characterization, Modeling, and Verbs-Level Emulation with Implications for Federated Learning",Yuke Li; Zhonghao Chen; Xiaoyi Lu,"Session 11: Communication, Workflows & Sustainability",hpdc2026.txt
+35,2026,paper,JANUS: Resilient and Adaptive Data Transmission for Enabling Timely and Efficient Cross-Facility Scientific Workflows,Vladislav Esaulov; Jieyang Chen; Norbert Podhorszki; Fred Suter; Scott Klasky; Anu G. Bourgeois; Lipeng Wan,"Session 11: Communication, Workflows & Sustainability",hpdc2026.txt
+35,2026,paper,PowerQuant: Architecture-Agnostic GPU Power Estimation via Quantile Regression,Aditya Challa; Tanish Desai; Gargi Alavani Prabhu; Snehanshu Saha; Santonu Sarkar,"Session 11: Communication, Workflows & Sustainability",hpdc2026.txt
+35,2026,session,Session 12: Emerging Generative & Agentic AI Workloads,Stefan Andrei,,hpdc2026.txt
+35,2026,paper,DiTango: Cost-Effective Parallel Diffusion Generation with Selective Attention State Reuse,Yuyang Chen; Runxin Zhong; Zan Zong; Hengjie Li; Yuyang Jin; Jidong Zhai,Session 12: Emerging Generative & Agentic AI Workloads,hpdc2026.txt
+35,2026,paper,Dynamo-MoE: Accelerating Sparse Large Model Inference with Dynamic Parallelization,Jiahao Chen; Shigang Li; Rongtian Fu; Tong Wu; Zhi Ma; Jingkun Dong,Session 12: Emerging Generative & Agentic AI Workloads,hpdc2026.txt
 35,2026,session,Posters,,,hpdc2026.txt
 35,2026,poster,SRAP: Sender-side Receiver-Aware Port Selection for Deterministic Flow-to-Core Mapping in Hash-Based Flow Steering,Shingo Hattori; Osamu Tatebe,Posters,hpdc2026.txt
 35,2026,poster,Hardware-based Kernel-Bypass Exceptions to Accelerate Floating Point Tracing and Virtualization,Karl Hallsby; Liam Strand; Peter A. Dinda,Posters,hpdc2026.txt

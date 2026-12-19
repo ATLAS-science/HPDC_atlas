@@ -16,8 +16,10 @@ Input file (made once from the dblp XML dump https://dblp.org/xml/; it is not ke
              Records of conf/hpdc/ (https://dblp.org/db/conf/hpdc/).
 dblp keeps the workshops held with HPDC under the same name (conf/hpdc/2013sciencecloud ...); they are
 left out here: only the books conf/hpdc/<year> (and conf/hpdc/2018p, the posters of 2018) are HPDC itself.
-In 2010 one book holds the symposium and its workshops: the symposium is pages 1-366, the workshops
-(ScienceCloud, MapReduce, ECMLS, DIDC, LSAP, ...) are pages 367-863 and are left out here.
+In 2010, 2025 and 2026 one book holds the symposium and papers of its workshops; the workshop part is
+left out here: 2010 pages 367-863 (ScienceCloud, MapReduce, ECMLS, DIDC, LSAP, ...), 2025 articles 35-52,
+2026 pages 620-826. In 2024 the book also holds the EU projects track of HPDC (pages 373-420, kept) and
+the short texts of the tutorials (pages 348-357, written as talks).
 
 Run:  python3 tools/import_dblp.py --dblp dblp-hpdc-all.tsv
 It writes data/programs/hpdc<year>.txt and the dblp ids of all people at the end of data/people.yaml
@@ -33,7 +35,7 @@ one-page abstract without a page range (ACM, from 2007) is a keynote, and the on
 1992-1997 are invited talks (overviews by invited speakers; there were no poster sessions). Posters: the two-page abstracts
 (and the "POSTER:" papers of 2018, and the poster book of 2018) are written under "@session Posters" and so
 counted as posters; also the four-page posters of 2010 (pages 280-366) and the three-page posters of 2024
-(pages 358-372) and 2026 (pages 549-619).
+(pages 358-372), 2025 (articles 26-34) and 2026 (pages 549-619).
 """
 import argparse
 import collections
@@ -48,8 +50,10 @@ CONF = config()["id"]
 SHORT = config()["short"]
 SUFFIX = re.compile(r"\s+\d{4}$")          # dblp homonym number: "Gang Li 0015"
 BOOK = re.compile(r"^conf/hpdc/(\d{4})(p?)$")
-WORKSHOPS_FROM = {2010: 367}               # first page of the workshops in the book of that year
-POSTER_PAGES = {2010: (280, 366), 2024: (358, 372), 2026: (549, 619)}
+# first page (ACM article number in 2025) of the workshops in the book of that year
+WORKSHOPS_FROM = {2010: 367, 2025: 35, 2026: 620}
+POSTER_PAGES = {2010: (280, 366), 2024: (358, 372), 2025: (26, 34), 2026: (549, 619)}
+TUTORIAL_PAGES = {2024: (348, 357)}        # the short texts of the tutorials of 2024
 FRONT = re.compile(r"^(foreword|preface|front matter|message from|session details|keynote$|"
                    r"organizing committee|program committee|author index)", re.I)
 KEYNOTE = re.compile(r"^keynote( address| talk)?\s*\d*\s*[:-]?\s*", re.I)
@@ -85,8 +89,12 @@ def clean_title(t):
 
 
 def pages_of(pages):
-    """(first page, number of pages); pages may be "12-15", "49:1-49:5", "127-" or "3"."""
+    """(first page, number of pages); pages may be "12-15", "127-" or "3"; for ACM article numbers
+    ("49:1-49:5") the first "page" is the article number (49)."""
     p = (pages or "").strip()
+    m = re.match(r"(\d+):(\d+)\s*-\s*\d+:(\d+)$", p)
+    if m:
+        return int(m.group(1)), int(m.group(3)) - int(m.group(2)) + 1
     m = re.match(r"(?:\d+:)?(\d+)\s*-\s*(?:\d+:)?(\d+)$", p)
     if m:
         a, b = int(m.group(1)), int(m.group(2))
@@ -101,6 +109,9 @@ def read_tsv(path):
 
 def kind_of(title, pages, year, poster_book):
     """(kind prefix, title without its label, poster?)"""
+    tp = TUTORIAL_PAGES.get(year)
+    if tp and tp[0] <= pages_of(pages)[0] <= tp[1]:
+        return "@talk ", title, False
     if TUTORIAL.search(title):
         t = TUTORIAL.sub("", title).strip(" -:") if not title.lower().startswith("tutorial on") else title
         return "@talk ", t or title, False
