@@ -1,0 +1,35 @@
+# HPDC 1992 (HPDC-1)
+# source: https://dblp.org/db/conf/hpdc/ (conf/hpdc/1992)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-19)
+# checked 2026-12-19 against OpenAlex and Crossref (the records of the IEEE and ACM proceedings): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Issues in Networking and Data Management of Distributed Multimedia Systems | P. Bruce Berra {P. Bruce Berra Dblphgxgghh}; C. Y. Roger Chen {C. Y. Roger Chen Dblpidxdgcj}; Arif Ghafoor {Arif Ghafoor Dblpibxbhba}; Thomas D. C. Little {Thomas D. C. Little Dblplxtdclittle}
+Distributing a Climate Model across Gigabit Networks | Carlos R. Mechoso {Carlos R. Mechoso Dblpjhxccdi}; Chung-Chun Ma {Chung-Chun Ma Dblpegxfae}; John D. Farrara {John D. Farrara Dblpjixfcei}; Joseph A. Spahr {Joseph A. Spahr Dblpbixcdd}; Reagan W. Moore {Reagan W. Moore Dblpmxreaganmoore}; William P. Dannevik {William P. Dannevik Dblphhxdfdh}; Michael F. Wehner {Michael F. Wehner Dblpicxfjdg}; Peter G. Eltgroth {Peter G. Eltgroth Dblpbjxeibj}; Arthur A. Mirin {Arthur A. Mirin Dblpbexfhii}
+Data-Parallel Programming on a Network of Heterogeneous Workstations | Nenad Nedeljkovic {Nenad Nedeljkovic Dblpaaxfeii}; Michael J. Quinn {Michael J. Quinn Dblpccxgbea}
+MOVIE Model for Open Systems Based High Performance Distributed Computing | Chris Faigle {Chris Faigle Dblpcbxfjgc}; Wojtek Furmanski {Wojtek Furmanski Dblpafxcjb}; Tomasz Haupt {Tomasz Haupt Dblphbxebfg}; Janusz Niemiec {Janusz Niemiec Dblpccxghgh}; Marek Podgorny {Marek Podgorny Dblpaixdcab}; Diglio A. Simoni {Diglio A. Simoni Dblphfxhacb}
+No Pain and Gain - Experiences with Mentat on a Biological Application | Andrew S. Grimshaw {Andrew S. Grimshaw Dblpgxandrewsgrimshaw}; Emily A. West {Emily A. West Dblpgixhbd}; William R. Pearson {William R. Pearson Dblphixcddb}
+Experiences in High Performance Computing with Pleiades and ESP | Linda F. Wilson {Linda F. Wilson Dblpafxcega}; Mario J. Gonzalez {Mario J. Gonzalez Dblpifxgfjf}; Michael W. Cruess {Michael W. Cruess Dblpbcxchgj}
+Parallel Networking and Visualization on the Connection Machine CM-5 | Gary Oberbrunner {Gary Oberbrunner Dblpabxbffg}
+A Scalable Packet Switch for Distributed Computing | Aloke Guha {Aloke Guha Dblpddxfhaj}; Mukul Agrawal {Mukul Agrawal Dblpiixgifa}
+Performance Comparison of Reservation and Preallocation Protocols for Star-Coupled WDM Photonic Networks | Kalyani Bogineni {Kalyani Bogineni Dblphfxfijh}; Patrick W. Dowd {Patrick W. Dowd Dblpdixhgh}
+Determining Update Latency Bounds in Galactica Net | S. Clayton {S. Clayton Dblphfxfiig}; R. James Duckworth {R. James Duckworth Dblpebxcjda}; William R. Michalson {William R. Michalson Dblpgdxegdi}; A. Wilson {A. Wilson Dblpaaxdhjh}
+Harmonizing a Distributed Operating System with Parallel and Distributed Applications | Yasushi Shinjo {Yasushi Shinjo Dblpsxyasushishinjo}; Yasushi Kiyoki {Yasushi Kiyoki Dblpfjxeghf}
+A Radiative Heat Transfer Simulation on a SPARCStation Farm | Ronald G. Minnich {Ronald G. Minnich Dblpmxronaldminnich}; Daniel V. Pryor {Daniel V. Pryor Dblpdbxeccg}
+Particle Simulation on Heterogeneous Distributed Supercomputers | Jeffrey C. Becker {Jeffrey C. Becker Dblpiixfdhe}; Leonardo Dagum {Leonardo Dagum Dblpbcxbjci}
+A Requirement Analysis for High Performance Distributed Computing over LANs | Manish Parashar {Manish Parashar Dblppxmanishparashar}; Salim Hariri {Salim Hariri Dblpdixccic}; A. Gaber Mohamed {A. Gaber Mohamed Dblpibxdijc}; Geoffrey C. Fox {Geoffrey C. Fox Dblpfxgeoffreyfox}
+High Performance Computing on a Cluster of Workstations | Alex L. Cheung {Alex L. Cheung Dblpdbxfcgh}; Anthony P. Reeves {Anthony P. Reeves Dblprxapreeves}
+High Performance PDU Processing for Application Layer | Murat Bilgic {Murat Bilgic Dblphaxdjeg}; Behçet Sarikaya {Behçet Sarikaya Dblpfixgdbj}
+ADAPTIVE: A Flexible and Adaptive Transport System Architecture to Support Lightweight Protocols for Multimedia Applications on High-Speed Networks | Douglas C. Schmidt {Douglas C. Schmidt Dblpsxdouglascschmidt}; Donald F. Box {Donald F. Box Dblpchxcbce}; Tatsuya Suda {Tatsuya Suda Dblphexgjdf}
+FDDI Support for Multimedia Traffic | Marc Willebeek-LeMair {Marc Willebeek-LeMair Dblpadxccjb}; Frank Schaffa {Frank Schaffa Dblpcaxbhg}; Baiju V. Patel {Baiju V. Patel Dblpfixbijd}
+On Flow Control in Multimedia Networks | Pramod K. Varshney {Pramod K. Varshney Dblpvxpkvarshney}; Surajit Dey {Surajit Dey Dblpadxdah}
+Physical-Level Synthetic Workload Generation for Load-Balancing Experiments | Pankaj Mehra {Pankaj Mehra Dblpjbxbfgg}; Benjamin W. Wah {Benjamin W. Wah Dblpwxbenjaminwwah}
+Performance Comparison of Active-Sender and Active-Receiver Policies for Distributed Caching | Calton Pu {Calton Pu Dblppxcaltonpu}; Danilo Florissi {Danilo Florissi Dblpgcxiib}; Patricia Soares {Patricia Soares Dblphcxcgdd}; Kun-Lung Wu {Kun-Lung Wu Dblpifxdfgg}; Philip S. Yu {Philip S. Yu Dblpyxphilipsyu}
+Allocation of Computations with Dynamic Structures on Hypercube Based Distributed Systems | Ishfaq Ahmad {Ishfaq Ahmad Dblpfbxgbabyb}; Arif Ghafoor {Arif Ghafoor Dblpibxbhba}; Geoffrey C. Fox {Geoffrey C. Fox Dblpfxgeoffreyfox}
+Lattice Boltzmann Method on a Cluster of IBM RISC System/6000 Workstations | G. Betello {G. Betello Dblpeexcih}; Giorgio Richelli {Giorgio Richelli Dblpbcxfhjj}; Sauro Succi {Sauro Succi Dblphfxffhg}; F. Ruello {F. Ruello Dblpjgxchdb}
+Computing Radiosity Solution on a High Performance Workstation LAN | Gautam B. Singh {Gautam B. Singh Dblpdexbjaa}; Santosh G. Abraham {Santosh G. Abraham Dblpabxgaeg}; Franklin H. Westervelt {Franklin H. Westervelt Dblpijxdgjc}
+Maintaining Good Performance In Disk Arrays During Failure via Uniform Parity Group Distribution | Spencer W. Ng {Spencer W. Ng Dblpcjxfhej}; Richard L. Mattson {Richard L. Mattson Dblpccxcggj}
+A Distributed Scheduling Simulation | David Baker {David Baker Dblpdihxciia}; Russell F. Haddleton {Russell F. Haddleton Dblphfxhjh}; Kevin G. Wika {Kevin G. Wika Dblpbjxegbj}
+@talk Paradigms and Tools for Heterogeneous Network Computing | Vaidy S. Sunderam {Vaidy S. Sunderam Dblpsxvaidyssunderam}
+@talk Multimedia Information Systems | P. Bruce Berra {P. Bruce Berra Dblphgxgghh}
+@talk Distributed Shared Memory Systems | Larry D. Wittie {Larry D. Wittie Dblpdhxbbbi}

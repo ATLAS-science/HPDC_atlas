@@ -1,0 +1,43 @@
+# HPDC 1997 (HPDC-6)
+# source: https://dblp.org/db/conf/hpdc/ (conf/hpdc/1997)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-19)
+# checked 2026-12-19 against OpenAlex and Crossref (the records of the IEEE and ACM proceedings): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Parallel FFT on ATM-based Networks of Workstations | Suresh Chalasani {Suresh Chalasani Dblpbjxfcbi}; Parameswaran Ramanathan {Parameswaran Ramanathan Dblprxpramanathan}
+Parallel Hierarchical Global Illumination | Quinn Snell {Quinn Snell Dblpjexgdbf}; John L. Gustafson {John L. Gustafson Dblpeexegag}
+Distributed Polyphonic Music Synthesis | John Williams {John Williams Dblpdaxfcii}; Mark J. Clement {Mark J. Clement Dblpihxgjbi}
+PARDIS: A Parallel Approach to CORBA | Katarzyna Keahey {Katarzyna Keahey Dblpkxkatarzynakeahey}; Dennis Gannon {Dennis Gannon Dblpgxdennisgannon}
+The Software Architecture of a Virtual Distributed Computing Environment | Haluk Topcuoglu {Haluk Topcuoglu Dblptxhaluktopcuoglu}; Salim Hariri {Salim Hariri Dblpdixccic}; Wojtek Furmanski {Wojtek Furmanski Dblpafxcjb}; Jon Valente {Jon Valente Dblpbbxdajj}; Ilkyeun Ra {Ilkyeun Ra Dblprxilkyeunra}; Dongmin Kim {Dongmin Kim Dblpbixejif}; Yoonhee Kim {Yoonhee Kim Dblpdbxgbhh}; Xue Bing {Xue Bing Dblpjdxbgad}; Baoqing Ye {Baoqing Ye Dblpicxfifh}
+Frame-Based Components for Generalized Particle Methods | Robert C. Armstrong {Robert C. Armstrong Dblpcgxjhb}; Pete Wyckoff {Pete Wyckoff Dblpbfjxbeid}; Clement Yam {Clement Yam Dblpcejxagae}; Mary Bui-Pham {Mary Bui-Pham Dblpcejxafid}; Nancy Brown {Nancy Brown Dblpdfxdebf}
+InVerse: Designing an Interactive Universe Architecture for Scalability and Extensibility | Sandeep K. Singhal {Sandeep K. Singhal Dblpsxsandeepksinghal}; Binh Q. Nguyen {Binh Q. Nguyen Dblpejxffcj}; Richard Redpath {Richard Redpath Dblpddxdgdd}; Jimmy Nguyen {Jimmy Nguyen Dblpbfxdjbh}; Michael Fraenkel {Michael Fraenkel Dblphgxeigi}
+The Argonne Voyager Multimedia Server | Terry Disz {Terry Disz Dblpdxterrydisz}; Ivan R. Judson {Ivan R. Judson Dblpdjxbjga}; Robert Olson {Robert Olson Dblpoxrobertolson}; Rick L. Stevens {Rick L. Stevens Dblpsxricklstevens}
+Load-balanced Routing for Collaborative Multimedia Communication | Robert Simon {Robert Simon Dblpgjxbbch}; Arun K. Sood {Arun K. Sood Dblpbbxggdi}
+Predicting Slowdown for Networked Workstations | Silvia M. Figueira {Silvia M. Figueira Dblpdjxcgfg}; Francine Berman {Francine Berman Dblpbxfberman}
+Speed Up Your Database Client with Adaptable Multithreaded Prefetching | Nils Knafla {Nils Knafla Dblpgcxbgfa}
+A Parallel Workload Model and its Implications for Processor Allocation | Allen B. Downey {Allen B. Downey Dblpgcxghdf}
+A Secure Communications Infrastructure for High-Performance Distributed Computing | Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Nicholas T. Karonis {Nicholas T. Karonis Dblpjhxfjcj}; Carl Kesselman {Carl Kesselman Dblpagxeehh}; Gregory A. Koenig {Gregory A. Koenig Dblpddxfdcb}; Steven Tuecke {Steven Tuecke Dblpgdxfgaf}
+Replaying Distributed Programs without Message Logging | Robert H. B. Netzer {Robert H. B. Netzer Dblpabxbaja}; Yikang Xu {Yikang Xu Dblpdhxdhcj}
+Collective Buffering: Improving Parallel I/O Performance | Bill Nitzberg {Bill Nitzberg Dblpdjxfefc}; Virginia Mary Lo {Virginia Mary Lo Dblplxvmlo}
+Supporting Parallel Applications on Clusters of Workstations: The Intelligent Network Interface Approach | Marcel-Catalin Rosu {Marcel-Catalin Rosu Dblprxmarcelcatalinrosu}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}; Richard Fujimoto {Richard Fujimoto Dblpfxrichardmfujimoto}
+Optimizing Layered Communication Protocols | Mark Hayden {Mark Hayden Dblpiixcfjj}; Robbert van Renesse {Robbert van Renesse Dblprxrvrenesse}
+@invited ASCI Applications | Charles McMillan {Charles McMillan Dblpbaxcfed}
+Kaleido: An Environment for Composing Networked Multimedia Applications | Abhaya Asthana {Abhaya Asthana Dblpiixifj}; James Sienicki {James Sienicki Dblpcexghgg}; Mani B. Srivastava {Mani B. Srivastava Dblpsxmanibsrivastava}
+Distributed Service Paradigm for Remote Video Retrieval Request | Youjip Won {Youjip Won Dblpijxfadj}; Jaideep Srivastava {Jaideep Srivastava Dblpsxjaideepsrivastava}
+Flexible General Purpose Communication Primitives for Distributed Systems | Roberto Baldoni {Roberto Baldoni Dblpbxrbaldoni}; Roberto Beraldi {Roberto Beraldi Dblpcixdjjb}; Ravi Prakash {Ravi Prakash Dblppxraviprakash}
+A Bus-Efficient Low-Latency Network Interface for the PDSS Multicomputer | Craig S. Steele {Craig S. Steele Dblpdexgfa}; Jeffrey T. Draper {Jeffrey T. Draper Dblpihxdide}; Jeff Koller {Jeff Koller Dblphaxfgaf}; C. LaCour {C. LaCour Dblpjdxecfg}
+Performance Aspects of Switched SCI Systems | Manfred Liebhart {Manfred Liebhart Dblpcdxefii}
+Packing Messages as a Tool for Boosting the Performance of Total Ordering Protocols | Roy Friedman {Roy Friedman Dblpfxroyfriedman}; Robbert van Renesse {Robbert van Renesse Dblprxrvrenesse}
+Cut-Through Delivery in Trapeze: An Exercise in Low-Latency Messaging | Ken Yocum {Ken Yocum Dblpabxfd}; Jeffrey S. Chase {Jeffrey S. Chase Dblpcxjschase}; Andrew J. Gallatin {Andrew J. Gallatin Dblphjxfiag}; Alvin R. Lebeck {Alvin R. Lebeck Dblplxarlebeck}
+Cellular Mobile Networks | Sajal K. Das {Sajal K. Das Dblpdxsajalkdas}; Sanjoy K. Sen {Sanjoy K. Sen Dblpcdxcahh}; Rajeev Jayaram {Rajeev Jayaram Dblpjbxghah}; Prathima Agrawal {Prathima Agrawal Dblpgfxgabi}
+Adaptive Cache Invalidation Methods in Mobile Environments | Qinglong Hu {Qinglong Hu Dblpagxdhjg}; Dik Lun Lee {Dik Lun Lee Dblplxdiklunlee}
+Channel Allocation Methods for Data Dissemination in Mobile Computing Environments | Wang-Chien Lee {Wang-Chien Lee Dblpbexhbg}; Qinglong Hu {Qinglong Hu Dblpagxdhjg}; Dik Lun Lee {Dik Lun Lee Dblplxdiklunlee}
+Design Issues in Building Web-Based Programming Environments | Kivanc Dincer {Kivanc Dincer Dblpdxkivancdincer}; Geoffrey C. Fox {Geoffrey C. Fox Dblpfxgeoffreyfox}
+Design Patterns for Parallel Computing using a Network of Processors | Stephen Siu {Stephen Siu Dblpbaxdddf}; Ajit Singh {Ajit Singh Dblpbfxcccj}
+Lilith: Scalable Execution of User Code for Distributed Computing | David A. Evensky {David A. Evensky Dblpafxjab}; Ann C. Gentile {Ann C. Gentile Dblpfjxdjjd}; L. Jean Camp {L. Jean Camp Dblphcxeehg}; Robert C. Armstrong {Robert C. Armstrong Dblpcgxjhb}
+Forecasting Network Performance to Support Dynamic Scheduling using the Network Weather Service | Richard Wolski {Richard Wolski Dblpwxrichardwolski}
+Parallel Programming in Multi-Paradigm Clusters | Johann Leichtl {Johann Leichtl Dblphfxbdjd}; Phyllis Crandall {Phyllis Crandall Dblpcdxgbei}; Mark J. Clement {Mark J. Clement Dblpihxgjbi}
+Utilizing Heterogeneous Networks in Distributed Parallel Computing Systems | JunSeong Kim {JunSeong Kim Dblpfgxcedb}; David J. Lilja {David J. Lilja Dblpdixfgjc}
+Run-time Support for Scheduling Parallel Applications in Heterogeneous NOWs | Jon B. Weissman {Jon B. Weissman Dblpfcxeccf}; Xin Zhao {Xin Zhao Dblpgixchgg}
+Distributed-Thread Scheduling Methods for Reducing Page-Thrashing | Yoshiaki Sudo {Yoshiaki Sudo Dblphhxgbgf}; Shigeo Suzuki {Shigeo Suzuki Dblpcbxbcd}; Shigeki Shibayama {Shigeki Shibayama Dblpghxdchc}
+A Directory Service for Configuring High-Performance Distributed Computations | Steven Fitzgerald {Steven Fitzgerald Dblpfexfdad}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Carl Kesselman {Carl Kesselman Dblpagxeehh}; Gregor von Laszewski {Gregor von Laszewski Dblpcfxbbia}; Warren Smith {Warren Smith Dblpbbxfaic}; Steven Tuecke {Steven Tuecke Dblpgdxfgaf}

@@ -1,0 +1,31 @@
+# HPDC 2003 (HPDC-12)
+# source: https://dblp.org/db/conf/hpdc/ (conf/hpdc/2003)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-19)
+# checked 2026-12-19 against OpenAlex and Crossref (the records of the IEEE and ACM proceedings): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Zero-Copy for CORBA - Efficient Communication for Distributed Object Middleware | Christian Kurmann {Christian Kurmann Dblpgbxfjjc}; Thomas Stricker {Thomas Stricker Dblphcxcifj}
+Optimizing GridFTP through Dynamic Right-Sizing | Sunil Thulasidasan {Sunil Thulasidasan Dblpajxdfah}; Wu-chun Feng {Wu-chun Feng Dblpicxgifd}; Mark K. Gardner {Mark K. Gardner Dblpdbxecca}
+Impact of High Performance Sockets on Data Intensive Applications | Pavan Balaji {Pavan Balaji Dblphaxcejb}; Jiesheng Wu {Jiesheng Wu Dblpgexcbeg}; Tahsin M. Kurç {Tahsin M. Kurç Dblpcgxgaii}; Ümit V. Çatalyürek {Ümit V. Çatalyürek Dblpcxumitvcatalyurek}; Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}; Joel H. Saltz {Joel H. Saltz Dblpsxjoelhsaltz}
+Performance Analysis of Scheduling and Replication Algorithms on Grid Datafarm Architecture for High-Energy Physics Applications | Atsuko Takefusa {Atsuko Takefusa Dblphixdffe}; Osamu Tatebe {Osamu Tatebe Dblpfbxdiac}; Satoshi Matsuoka {Satoshi Matsuoka Dblpfhxeege}; Youhei Morita {Youhei Morita Dblpibxdjfj}
+Security for Grid Services | Von Welch {Von Welch Dblpcbxddb}; Frank Siebenlist {Frank Siebenlist Dblpahxbige}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; John Bresnahan {John Bresnahan Dblpbfxfaea}; Karl Czajkowski {Karl Czajkowski Dblpgcxfjbc}; Jarek Gawor {Jarek Gawor Dblpeexgdda}; Carl Kesselman {Carl Kesselman Dblpagxeehh}; Sam Meder {Sam Meder Dblpjdxcaff}; Laura Pearlman {Laura Pearlman Dblphdxicb}; Steven Tuecke {Steven Tuecke Dblpgdxfgaf}
+Distributed Pagerank for P2P Systems | Karthikeyan Sankaralingam {Karthikeyan Sankaralingam Dblpccxifi}; Simha Sethumadhavan {Simha Sethumadhavan Dblpegxgfc}; James C. Browne {James C. Browne Dblpbdxbacc}
+Trace-Based Simulations of Processor Co-Allocation Policies in Multiclusters | Anca I. D. Bucur {Anca I. D. Bucur Dblpicxjfb}; Dick H. J. Epema {Dick H. J. Epema Dblpexdickhjepema}
+Policy Driven Heterogeneous Resource Co-Allocation with Gangmatching | Rajesh Raman {Rajesh Raman Dblpadxghae}; Miron Livny {Miron Livny Dblplxmironlivny}; Marvin H. Solomon {Marvin H. Solomon Dblpsxmarvinhsolomon}
+Dynamic Virtual Clusters in a Grid Site Manager | Jeffrey S. Chase {Jeffrey S. Chase Dblpcxjschase}; David E. Irwin {David E. Irwin Dblpcixhgayb}; Laura E. Grit {Laura E. Grit Dblphhxbdib}; Justin D. Moore {Justin D. Moore Dblpchxbfhj}; Sara Sprenkle {Sara Sprenkle Dblpjcxbdie}
+Policies for Swapping MPI Processes | Otto Sievert {Otto Sievert Dblpdgxbffh}; Henri Casanova {Henri Casanova Dblpcfxggag}
+RUMR: Robust Scheduling for Divisible Workloads | Yang Yang {Yang Yang Dblpeixefa}; Henri Casanova {Henri Casanova Dblpcfxggag}
+GridWorkflow: A Flexible Failure Handling Framework for the Grid | Soonwook Hwang {Soonwook Hwang Dblpifxjii}; Carl Kesselman {Carl Kesselman Dblpagxeehh}
+The Ethernet Approach to Grid Computing | Douglas Thain {Douglas Thain Dblpidxbihb}; Miron Livny {Miron Livny Dblplxmironlivny}
+Pipeline and Batch Sharing in Grid Workloads | Douglas Thain {Douglas Thain Dblpidxbihb}; John Bent {John Bent Dblphhxehdd}; Andrea C. Arpaci-Dusseau {Andrea C. Arpaci-Dusseau Dblpaxandreacarpacidusseau}; Remzi H. Arpaci-Dusseau {Remzi H. Arpaci-Dusseau Dblpaxremziharpacidusseau}; Miron Livny {Miron Livny Dblplxmironlivny}
+Quelling Queue Storms | Stephen D. Kleban {Stephen D. Kleban Dblpfbxfbcg}; Scott H. Clearwater {Scott H. Clearwater Dblpddxgaff}
+SODA: A Service-On-Demand Architecture for Application Service Hosting Utility Platforms | Xuxian Jiang {Xuxian Jiang Dblpiaxgjii}; Dongyan Xu {Dongyan Xu Dblpfjxffdj}
+An Environment for Enabling Interactive Grids | Vanish Talwar {Vanish Talwar Dblpfjxdfba}; Sujoy Basu {Sujoy Basu Dblpfbxgbch}; Raj Kumar {Raj Kumar Dblpbdxeeed}
+Using Views for Customizing Reusable Components in Component-Based Frameworks | Anca-Andreea Ivan {Anca-Andreea Ivan Dblpaixefhd}; Vijay Karamcheti {Vijay Karamcheti Dblplxvijaykaramcheti}
+QoS-Aware Middleware for Cluster-Based Servers to support Interactive and Resource-Adaptive Applications | S. Senapathi {S. Senapathi Dblpdcxbbbg}; B. Chandrasekaran {B. Chandrasekaran Dblpcxbchandrasekaran}; Don Stredney {Don Stredney Dblpbaxgdfi}; Han-Wei Shen {Han-Wei Shen Dblpgbxgicj}; Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}
+XenoSearch: Distributed Resource Discovery in the XenoServer Open Platform | David Spence {David Spence Dblpdjxgii}; Tim Harris {Tim Harris Dblpgbxdide}
+Flexible Information Discovery in Decentralized Distributed Systems | Cristina Schmidt {Cristina Schmidt Dblpibxdecc}; Manish Parashar {Manish Parashar Dblppxmanishparashar}
+PlanetP: Using Gossiping to Build Content Addressable Peer-to-Peer Information Sharing Communities | Francisco Matias Cuenca-Acuna {Francisco Matias Cuenca-Acuna Dblphhxffbc}; Christopher Peery {Christopher Peery Dblpfcxgdeg}; Richard P. Martin {Richard P. Martin Dblpffxdjec}; Thu D. Nguyen {Thu D. Nguyen Dblpnxthudnguyen}
+Resource-Aware Stream Management with the Customizable dproc Distributed Monitoring Mechanisms | Sandip Agarwala {Sandip Agarwala Dblpihxfjj}; Christian Poellabauer {Christian Poellabauer Dblpeixcdjj}; Jiantao Kong {Jiantao Kong Dblpddxdag}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}; Matthew Wolf {Matthew Wolf Dblpbfxede}
+Adaptive Polling of Grid Resource Monitors Using a Slacker Coherence Model | Radhakrishnan Sundaresan {Radhakrishnan Sundaresan Dblpeexdejb}; Mario Lauria {Mario Lauria Dblplxmariolauria}; Tahsin M. Kurç {Tahsin M. Kurç Dblpcgxgaii}; Srinivasan Parthasarathy {Srinivasan Parthasarathy Dblppxsparathasarathy}; Joel H. Saltz {Joel H. Saltz Dblpsxjoelhsaltz}
+A Performance Study of Monitoring and Information Services for Distributed Systems | Xuehai Zhang {Xuehai Zhang Dblpaexbggc}; Jeffrey L. Freschl {Jeffrey L. Freschl Dblpbaxfdba}; Jennifer M. Schopf {Jennifer M. Schopf Dblpabxgadi}

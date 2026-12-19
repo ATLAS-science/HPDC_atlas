@@ -1,0 +1,52 @@
+# All HPDC meetings: the International Symposium on High-Performance Parallel and Distributed Computing.
+# It began in 1992 in Syracuse as the "International Symposium on High Performance Distributed Computing",
+# an IEEE meeting (IEEE Computer Society proceedings 1992-2006). From 2007 the proceedings are published by ACM,
+# and from 2012 the name is "High-Performance PARALLEL and Distributed Computing". The short name HPDC and the
+# count stay the same: HPDC-1 = 1992, HPDC-15 = 2006, HPDC-35 = 2026 (n = year - 1991).
+# The old name is written in brackets after the place (until 2011).
+# Dates and places: the dblp records of the proceedings (https://dblp.org/db/conf/hpdc/) and the list of past
+#          meetings on the HPDC site (https://hpdc.sci.utah.edu/).
+#
+# n        number of the symposium (HPDC-n)
+# year     year it took place
+# dates    dates of the symposium
+# place    city and country (old name in brackets)
+# web      the dblp page of the proceedings
+# program  the file in data/programs/ with its papers ("" when no paper list is known yet)
+# checked  true when dates and place were read on the proceedings' record
+
+- {n: 1, year: 1992, dates: "September 9-11, 1992", place: "Syracuse, New York, USA (as IEEE HPDC: High Performance Distributed Computing)", web: "https://dblp.org/db/conf/hpdc/hpdc1992.html", program: "hpdc1992.txt", checked: true}
+- {n: 2, year: 1993, dates: "July 20-23, 1993", place: "Spokane, Washington, USA (as IEEE HPDC: High Performance Distributed Computing)", web: "https://dblp.org/db/conf/hpdc/hpdc1993.html", program: "hpdc1993.txt", checked: true}
+- {n: 3, year: 1994, dates: "April 2-5, 1994", place: "San Francisco, California, USA (as IEEE HPDC: High Performance Distributed Computing)", web: "https://dblp.org/db/conf/hpdc/hpdc1994.html", program: "hpdc1994.txt", checked: true}
+- {n: 4, year: 1995, dates: "August 2-4, 1995", place: "Pentagon City (Washington, DC), Virginia, USA (as IEEE HPDC: High Performance Distributed Computing)", web: "https://dblp.org/db/conf/hpdc/hpdc1995.html", program: "hpdc1995.txt", checked: true}
+- {n: 5, year: 1996, dates: "August 6-9, 1996", place: "Syracuse, New York, USA (as IEEE HPDC: High Performance Distributed Computing)", web: "https://dblp.org/db/conf/hpdc/hpdc1996.html", program: "hpdc1996.txt", checked: true}
+- {n: 6, year: 1997, dates: "August 5-8, 1997", place: "Portland, Oregon, USA (as IEEE HPDC: High Performance Distributed Computing)", web: "https://dblp.org/db/conf/hpdc/hpdc1997.html", program: "hpdc1997.txt", checked: true}
+- {n: 7, year: 1998, dates: "July 28-31, 1998", place: "Chicago, Illinois, USA (as IEEE HPDC: High Performance Distributed Computing)", web: "https://dblp.org/db/conf/hpdc/hpdc1998.html", program: "hpdc1998.txt", checked: true}
+- {n: 8, year: 1999, dates: "August 3-6, 1999", place: "Redondo Beach, California, USA (as IEEE HPDC: High Performance Distributed Computing)", web: "https://dblp.org/db/conf/hpdc/hpdc1999.html", program: "hpdc1999.txt", checked: true}
+- {n: 9, year: 2000, dates: "August 1-4, 2000", place: "Pittsburgh, Pennsylvania, USA (as IEEE HPDC: High Performance Distributed Computing)", web: "https://dblp.org/db/conf/hpdc/hpdc2000.html", program: "hpdc2000.txt", checked: true}
+- {n: 10, year: 2001, dates: "August 7-9, 2001", place: "San Francisco, California, USA (as IEEE HPDC: High Performance Distributed Computing)", web: "https://dblp.org/db/conf/hpdc/hpdc2001.html", program: "hpdc2001.txt", checked: true}
+- {n: 11, year: 2002, dates: "July 23-26, 2002", place: "Edinburgh, Scotland, UK (as IEEE HPDC: High Performance Distributed Computing)", web: "https://dblp.org/db/conf/hpdc/hpdc2002.html", program: "hpdc2002.txt", checked: true}
+- {n: 12, year: 2003, dates: "June 22-24, 2003", place: "Seattle, Washington, USA (as IEEE HPDC: High Performance Distributed Computing)", web: "https://dblp.org/db/conf/hpdc/hpdc2003.html", program: "hpdc2003.txt", checked: true}
+- {n: 13, year: 2004, dates: "June 4-6, 2004", place: "Honolulu, Hawaii, USA (as IEEE HPDC: High Performance Distributed Computing)", web: "https://dblp.org/db/conf/hpdc/hpdc2004.html", program: "hpdc2004.txt", checked: true}
+- {n: 14, year: 2005, dates: "July 24-27, 2005", place: "Research Triangle Park, North Carolina, USA (as IEEE HPDC: High Performance Distributed Computing)", web: "https://dblp.org/db/conf/hpdc/hpdc2005.html", program: "hpdc2005.txt", checked: true}
+- {n: 15, year: 2006, dates: "June 19-23, 2006", place: "Paris, France (as IEEE HPDC: High Performance Distributed Computing)", web: "https://dblp.org/db/conf/hpdc/hpdc2006.html", program: "hpdc2006.txt", checked: true}
+- {n: 16, year: 2007, dates: "June 25-29, 2007", place: "Monterey, California, USA (as ACM HPDC: High Performance Distributed Computing)", web: "https://dblp.org/db/conf/hpdc/hpdc2007.html", program: "hpdc2007.txt", checked: true}
+- {n: 17, year: 2008, dates: "June 23-27, 2008", place: "Boston, Massachusetts, USA (as ACM HPDC: High Performance Distributed Computing)", web: "https://dblp.org/db/conf/hpdc/hpdc2008.html", program: "hpdc2008.txt", checked: true}
+- {n: 18, year: 2009, dates: "June 11-13, 2009", place: "Garching (Munich), Germany (as ACM HPDC: High Performance Distributed Computing)", web: "https://dblp.org/db/conf/hpdc/hpdc2009.html", program: "hpdc2009.txt", checked: true}
+- {n: 19, year: 2010, dates: "June 21-25, 2010", place: "Chicago, Illinois, USA (as ACM HPDC: High Performance Distributed Computing)", web: "https://dblp.org/db/conf/hpdc/hpdc2010.html", program: "hpdc2010.txt", checked: true}
+- {n: 20, year: 2011, dates: "June 8-11, 2011", place: "San Jose, California, USA (as ACM HPDC: High Performance Distributed Computing)", web: "https://dblp.org/db/conf/hpdc/hpdc2011.html", program: "hpdc2011.txt", checked: true}
+- {n: 21, year: 2012, dates: "June 18-22, 2012", place: "Delft, the Netherlands", web: "https://dblp.org/db/conf/hpdc/hpdc2012.html", program: "hpdc2012.txt", checked: true}
+- {n: 22, year: 2013, dates: "June 17-21, 2013", place: "New York, New York, USA", web: "https://dblp.org/db/conf/hpdc/hpdc2013.html", program: "hpdc2013.txt", checked: true}
+- {n: 23, year: 2014, dates: "June 23-27, 2014", place: "Vancouver, Canada", web: "https://dblp.org/db/conf/hpdc/hpdc2014.html", program: "hpdc2014.txt", checked: true}
+- {n: 24, year: 2015, dates: "June 15-19, 2015", place: "Portland, Oregon, USA", web: "https://dblp.org/db/conf/hpdc/hpdc2015.html", program: "hpdc2015.txt", checked: true}
+- {n: 25, year: 2016, dates: "May 31 - June 4, 2016", place: "Kyoto, Japan", web: "https://dblp.org/db/conf/hpdc/hpdc2016.html", program: "hpdc2016.txt", checked: true}
+- {n: 26, year: 2017, dates: "June 26-30, 2017", place: "Washington, DC, USA", web: "https://dblp.org/db/conf/hpdc/hpdc2017.html", program: "hpdc2017.txt", checked: true}
+- {n: 27, year: 2018, dates: "June 11-15, 2018", place: "Tempe, Arizona, USA", web: "https://dblp.org/db/conf/hpdc/hpdc2018.html", program: "hpdc2018.txt", checked: true}
+- {n: 28, year: 2019, dates: "June 22-29, 2019", place: "Phoenix, Arizona, USA", web: "https://dblp.org/db/conf/hpdc/hpdc2019.html", program: "hpdc2019.txt", checked: true}
+- {n: 29, year: 2020, dates: "June 23-26, 2020", place: "Stockholm, Sweden (online)", web: "https://dblp.org/db/conf/hpdc/hpdc2020.html", program: "hpdc2020.txt", checked: true}
+- {n: 30, year: 2021, dates: "June 21-25, 2021", place: "Stockholm, Sweden (online)", web: "https://dblp.org/db/conf/hpdc/hpdc2021.html", program: "hpdc2021.txt", checked: true}
+- {n: 31, year: 2022, dates: "June 27 - July 1, 2022", place: "Minneapolis, Minnesota, USA", web: "https://dblp.org/db/conf/hpdc/hpdc2022.html", program: "hpdc2022.txt", checked: true}
+- {n: 32, year: 2023, dates: "June 16-23, 2023", place: "Orlando, Florida, USA", web: "https://dblp.org/db/conf/hpdc/hpdc2023.html", program: "hpdc2023.txt", checked: true}
+- {n: 33, year: 2024, dates: "June 3-7, 2024", place: "Pisa, Italy", web: "https://dblp.org/db/conf/hpdc/hpdc2024.html", program: "hpdc2024.txt", checked: true}
+- {n: 34, year: 2025, dates: "July 20-23, 2025", place: "Notre Dame, Indiana, USA", web: "https://dblp.org/db/conf/hpdc/hpdc2025.html", program: "hpdc2025.txt", checked: true}
+- {n: 35, year: 2026, dates: "July 13-16, 2026", place: "Cleveland, Ohio, USA", web: "https://dblp.org/db/conf/hpdc/hpdc2026.html", program: "hpdc2026.txt", checked: true}

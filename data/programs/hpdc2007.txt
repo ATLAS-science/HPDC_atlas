@@ -1,0 +1,45 @@
+# HPDC 2007 (HPDC-16)
+# source: https://dblp.org/db/conf/hpdc/ (conf/hpdc/2007)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-19)
+# checked 2026-12-19 against OpenAlex and Crossref (the records of the IEEE and ACM proceedings): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Smartsockets: solving the connectivity problems in grid computing | Jason Maassen {Jason Maassen Dblpeixcbgf}; Henri E. Bal {Henri E. Bal Dblpbxhenriebal}
+A fast topology inference: a building block for network-aware parallel processing | Tatsuya Shirai {Tatsuya Shirai Dblpdhxgdda}; Hideo Saito {Hideo Saito Dblpbcxgcbhyc}; Kenjiro Taura {Kenjiro Taura Dblpecxbhig}
+Transparent network services via a virtual traffic layer for virtual machines | John R. Lange {John R. Lange Dblpgfxdhea}; Peter A. Dinda {Peter A. Dinda Dblpjfxcaea}
+Failure-aware checkpointing in fine-grained cycle sharing systems | Xiaojuan Ren {Xiaojuan Ren Dblpgaxdijh}; Rudolf Eigenmann {Rudolf Eigenmann Dblpexrudolfeigenmann}; Saurabh Bagchi {Saurabh Bagchi Dblpfhxjf}
+Using queue structures to improve job reliability | Thomas J. Hacker {Thomas J. Hacker Dblpicxfdcb}; Zdzislaw Meglicki {Zdzislaw Meglicki Dblpiaxggdi}
+Ridge: combining reliability and performance in open grid platforms | Krishnaveni Budati {Krishnaveni Budati Dblpfexbdij}; Jason D. Sonnek {Jason D. Sonnek Dblpccxfbci}; Abhishek Chandra {Abhishek Chandra Dblpjhxdgci}; Jon B. Weissman {Jon B. Weissman Dblpfcxeccf}
+Cooperative secondary authorization recycling | Qiang Wei {Qiang Wei Dblpfaxfbja}; Matei Ripeanu {Matei Ripeanu Dblpjdxce}; Konstantin Beznosov {Konstantin Beznosov Dblpehxgfbh}
+Charisma: orchestrating migratable parallel objects | Chao Huang {Chao Huang Dblpbixeaihycj}; Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}
+A statistical approach to risk mitigation in computational markets | Thomas Sandholm {Thomas Sandholm Dblpbixbgib}; Kevin Lai {Kevin Lai Dblpidxhbd}
+Feedback-directed thread scheduling with memory considerations | Fengguang Song {Fengguang Song Dblpjfxgjei}; Shirley Moore {Shirley Moore Dblpcbxeggb}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
+Precise and realistic utility functions for user-centric performance analysis of schedulers | Cynthia Bailey Lee {Cynthia Bailey Lee Dblpbfxbegc}; Allan Snavely {Allan Snavely Dblpffxbbde}
+A provisioning model and its comparison with best-effort for performance-cost optimization in grids | Gurmeet Singh {Gurmeet Singh Dblpedxdd}; Carl Kesselman {Carl Kesselman Dblpagxeehh}; Ewa Deelman {Ewa Deelman Dblpdxewadeelman}
+Data driven workflow planning in cluster management systems | Srinath Shankar {Srinath Shankar Dblpehxdafc}; David J. DeWitt {David J. DeWitt Dblpdxdjdewitt}
+Partial content distribution on high performance networks | Eric Weigle {Eric Weigle Dblpedxcaie}; Andrew A. Chien {Andrew A. Chien Dblpcxaachien}
+ARRG: real-world gossiping | Niels Drost {Niels Drost Dblpfaxgeje}; Elth Ogston {Elth Ogston Dblpefxiih}; Rob van Nieuwpoort {Rob van Nieuwpoort Dblpnxrvnieuwpoort}; Henri E. Bal {Henri E. Bal Dblpbxhenriebal}
+MOB: zero-configuration high-throughput multicasting for grid applications | Mathijs den Burger {Mathijs den Burger Dblpbexgjae}; Thilo Kielmann {Thilo Kielmann Dblpkxthilokielmann}
+An efficient MPI_allgather for grids | Rakhi Gupta {Rakhi Gupta Dblpjhxeihb}; Sathish S. Vadhiyar {Sathish S. Vadhiyar Dblpvxsathishsvadhiyar}
+High performance and scalable I/O virtualization via self-virtualized devices | Himanshu Raj {Himanshu Raj Dblpicxfchi}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+Using content-addressable networks for load balancing in desktop grids | Jik-Soo Kim {Jik-Soo Kim Dblpbhxchcf}; Peter J. Keleher {Peter J. Keleher Dblpkxpeterjkeleher}; Michael A. Marsh {Michael A. Marsh Dblpiexdij}; Bobby Bhattacharjee {Bobby Bhattacharjee Dblpbxbobbybhattacharjee}; Alan Sussman {Alan Sussman Dblpsxalansussman}
+Direct-pNFS: scalable, transparent, and versatile access to parallel file systems | Dean Hildebrand {Dean Hildebrand Dblpfgxdaai}; Peter Honeyman {Peter Honeyman Dblphxpeterhoneyman}
+@session Posters |
+Environmentally responsible middleware: : an altruistic behavior model for distributed middleware components | Joe Meehean {Joe Meehean Dblpjixggij}; Miron Livny {Miron Livny Dblplxmironlivny}
+Peer-to-peer checkpointing arrangement for mobile grid computing systems | Paul J. Darby III {Paul J. Darby III Dblpfjxjfa}; Nian-Feng Tzeng {Nian-Feng Tzeng Dblpicxeich}
+CCALoop: scalable design of a distributed component framework | Kostadin Damevski {Kostadin Damevski Dblpdxkostadindamevski}; Ashwin Deepak Swaminathan {Ashwin Deepak Swaminathan Dblpfcxfchf}; Steven G. Parker {Steven G. Parker Dblphgxfigj}
+Evaluating the impacts of network information models on applications and network service providers | Nut Taesombut {Nut Taesombut Dblpjfxdbbg}; Andrew A. Chien {Andrew A. Chien Dblpcxaachien}
+Towards adaptive, scalable, and reliable resource provisioning for wsrf-compliant applications | Eun-Kyu Byun {Eun-Kyu Byun Dblpidxcffe}; Jae-Wan Jang {Jae-Wan Jang Dblpihxgcde}; Jin-Soo Kim {Jin-Soo Kim Dblpefxbdbfyb}
+Scaling multiplayer online games using proxy-server replication: a case study of Quake 2 | Jens Müller {Jens Müller Dblpbexejfj}; Sergei Gorlatch {Sergei Gorlatch Dblpiexfccd}; Tobias Schröter {Tobias Schröter Dblpedxgedj}; Stefan Fischer {Stefan Fischer Dblpfxstefanfischer}
+PeerStripe: a p2p-based large-file storage for desktop grids | Chreston A. Miller {Chreston A. Miller Dblpcexigjd}; Patrick Butler {Patrick Butler Dblpffxgggj}; Ankur Shah {Ankur Shah Dblpbixchgi}; Ali Raza Butt {Ali Raza Butt Dblpbxalirazabutt}
+IDEA: : an infrastructure for detection-based adaptive consistency control in replicated services | Yijun Lu {Yijun Lu Dblpedxfcea}; Ying Lu {Ying Lu Dblpcaxgghj}; Hong Jiang {Hong Jiang Dblpbgxdgdbyb}
+Concepts and components of full-system simulation of distributed memory parallel computers | Francisco Javier Ridruejo Perez {Francisco Javier Ridruejo Perez Dblpdbxiai}; José Miguel-Alonso {José Miguel-Alonso Dblpfdxgifh}; Javier Navaridas {Javier Navaridas Dblpggxfgga}
+LIVE: : a light-weight data workspace for computational science | Hasan Abbasi {Hasan Abbasi Dblphjxecgb}; Matthew Wolf {Matthew Wolf Dblpbfxede}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+A computational infrastructure for grid-based asynchronous parallel applications | Zhen Li {Zhen Li Dblphexcdjhyba}; Manish Parashar {Manish Parashar Dblppxmanishparashar}
+Security and dynamics in customer controlled virtual workspace organisation | Yuri Demchenko {Yuri Demchenko Dblpjfxcaba}; Frank Siebenlist {Frank Siebenlist Dblpahxbige}; Leon Gommans {Leon Gommans Dblpgexfai}; Cees T. A. M. de Laat {Cees T. A. M. de Laat Dblpdxceestamdelaat}; David L. Groep {David L. Groep Dblpgxdavidlgroep}; Oscar Koeroo {Oscar Koeroo Dblpacxehag}
+Generating grid resource requirement specifications | Richard Y. Huang {Richard Y. Huang Dblpcbxcggf}; Andrew A. Chien {Andrew A. Chien Dblpcxaachien}; Henri Casanova {Henri Casanova Dblpcfxggag}
+Scalable, fault-tolerant management in a service oriented architecture | Harshawardhan Gadgil {Harshawardhan Gadgil Dblpbjxcjdh}; Geoffrey C. Fox {Geoffrey C. Fox Dblpfxgeoffreyfox}; Shrideep Pallickara {Shrideep Pallickara Dblppxshrideeppallickara}; Marlon E. Pierce {Marlon E. Pierce Dblphcxiid}
+A proxy-based uncoordinated checkpointing scheme with pessimistic message logging for mobile grid systems | Nomica Imran {Nomica Imran Dblpfcxghf}; Imran Rao {Imran Rao Dblphfxbagc}; Young-Koo Lee {Young-Koo Lee Dblpfdxbdbi}; Sungyoung Lee {Sungyoung Lee Dblpaixfhdgyb}
+Fault-tolerant scheduling for differentiated classes of tasks with low replication cost in computational grids | Qin Zheng {Qin Zheng Dblpfexdcgcyc}; Bharadwaj Veeravalli {Bharadwaj Veeravalli Dblpfixdfeb}; Chen-Khong Tham {Chen-Khong Tham Dblpaixef}
+Measurement of a large-scale overlay for multimedia streaming | Long H. Vu {Long H. Vu Dblpbexgd}; Indranil Gupta {Indranil Gupta Dblpacxgbdf}; Jin Liang {Jin Liang Dblpdexdbh}; Klara Nahrstedt {Klara Nahrstedt Dblpefxdcce}
+Task-specific restricted delegation | Ian D. Alderman {Ian D. Alderman Dblpedxcijb}; Miron Livny {Miron Livny Dblplxmironlivny}

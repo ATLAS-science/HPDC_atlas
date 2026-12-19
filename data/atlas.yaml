@@ -1,0 +1,27 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: hpdc                       # short id, lower case; ids of papers start with it ("hpdc2025:004")
+short: HPDC
+name: "ACM International Symposium on High-Performance Parallel and Distributed Computing (IEEE High Performance Distributed Computing until 2006)"
+edition_word: symposium        # "workshop" or "symposium" or "conference"
+repo: https://github.com/ZeboZebo702/HPDC_atlas
+site: https://zebozebo702.github.io/HPDC_atlas/
+intro: >-
+  Every circle is a person who wrote at least one paper at HPDC, the International Symposium on
+  High-Performance Parallel and Distributed Computing: the meeting on computing with many processors and
+  many computers together (clusters, grids, clouds, supercomputers). It began in 1992 in Syracuse as the
+  IEEE "International Symposium on High Performance Distributed Computing"; from 2007 it is an ACM meeting,
+  and from 2012 its name says "Parallel and Distributed". The count runs on: HPDC-1 was in 1992, HPDC-35 in 2026.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are authors who wrote alone at HPDC.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every
+  author an id of their own, so two people with the same name stay two circles.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, keynotes, tutorials, panels) are being added.
+talks_note: >-
+  The keynotes, invited talks, tutorials and panels printed in the proceedings are shown with a label and
+  counted apart from the papers; turn them off with the box “talks, panels and session chairs”.
+  The short abstracts of the poster sessions are counted as posters.

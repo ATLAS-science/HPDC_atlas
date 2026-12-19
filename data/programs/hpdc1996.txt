@@ -1,0 +1,73 @@
+# HPDC 1996 (HPDC-5)
+# source: https://dblp.org/db/conf/hpdc/ (conf/hpdc/1996)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-19)
+# checked 2026-12-19 against OpenAlex and Crossref (the records of the IEEE and ACM proceedings): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+The Network Video Terminal | Dorgham Sisalem {Dorgham Sisalem Dblpedxidd}; Henning Schulzrinne {Henning Schulzrinne Dblpsxhenningschulzrinne}; C. Sieckmeyer {C. Sieckmeyer Dblpjgxfiie}
+A World-Wide Distributed System Using Java and the Internet | K. Mani Chandy {K. Mani Chandy Dblpcxkmanichandy}; Adam Rifkin {Adam Rifkin Dblphaxbde}; Paolo A. G. Sivilotti {Paolo A. G. Sivilotti Dblpdgxfce}; Jacob Mandelson {Jacob Mandelson Dblpcdfxjijh}; Matthew Richardson {Matthew Richardson Dblpgaxcdde}; Wesley Tanaka {Wesley Tanaka Dblpcdgxaaag}; Luke Weisman {Luke Weisman Dblpdgxfagh}
+Virtual Collaborative Simulation Environment for Integrated Product and Process Development | Jay P. Harrison {Jay P. Harrison Dblpcehxcacf}; Brian Christensen {Brian Christensen Dblpcehxcbeg}; Michael Gulli {Michael Gulli Dblpcehxcbbh}; Joseph Bianco {Joseph Bianco Dblpcehxcade}
+Tools for Distributed Collaborative Environments: A Research Agenda | Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Michael E. Papka {Michael E. Papka Dblpcbxfgcd}; Rick L. Stevens {Rick L. Stevens Dblpsxricklstevens}
+Runtime Support for Parallelization of Data-Parallel Applications on Adaptive and Nonuniform Computational Environments | Maher Kaddoura {Maher Kaddoura Dblpafxegjd}; Sanjay Ranka {Sanjay Ranka Dblprxsanjayranka}
+A Massively Parallel Fast Multipole Algorithm in Three Dimensions | Eric Jui-Lin Lu {Eric Jui-Lin Lu Dblphfxdiif}; Daniel I. Okunbor {Daniel I. Okunbor Dblpghxcdbd}
+I/O Requirements of Scientific Applications: An Evolutionary View E. Smirni | Ruth A. Aydt {Ruth A. Aydt Dblpjaxdeb}; Andrew A. Chien {Andrew A. Chien Dblpcxaachien}; Daniel A. Reed {Daniel A. Reed Dblpihxcbab}
+A Task Migration Implementation of the Message-Passing Interface | Jonathan Robinson {Jonathan Robinson Dblphexgbg}; Samuel H. Russ {Samuel H. Russ Dblpdixdjja}; Brian K. Flachs {Brian K. Flachs Dblpecxdidb}; Bjørn Heckel {Bjørn Heckel Dblpbfxggbe}
+High-Performance Fortran and Possible Extensions to Support Conjugate Gradient Algorithms | Kivanc Dincer {Kivanc Dincer Dblpdxkivancdincer}; Geoffrey C. Fox {Geoffrey C. Fox Dblpfxgeoffreyfox}; Kenneth A. Hawick {Kenneth A. Hawick Dblpabxffh}
+A Source-Level Transformation Framework for RPC-Based Distributed Programs | Tae-Hyung Kim {Tae-Hyung Kim Dblpcaxgada}; James M. Purtilo {James M. Purtilo Dblppxjamesmpurtilo}
+Legion - A View from 50, 000 Feet | Andrew S. Grimshaw {Andrew S. Grimshaw Dblpgxandrewsgrimshaw}; William A. Wulf {William A. Wulf Dblpwxwilliamawulf}
+Scheduling from the Perspective of the Application | Francine Berman {Francine Berman Dblpbxfberman}; Richard Wolski {Richard Wolski Dblpwxrichardwolski}
+Enabling Technologies for Web-Based Ubiquitious Supercomputing | Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Steven Tuecke {Steven Tuecke Dblpgdxfgaf}
+"Media-on-Demand" Multimedia Electronic Mail: A Tool for Collaboration on the Web | K. N. Tsoi {K. N. Tsoi Dblpiexfdgb}; S. M. Rahman {S. M. Rahman Dblphcxedg}
+A Light-Weight Application Sharing Infrastructure for Graphics Intensive Applications | M. C. Hao {M. C. Hao Dblphixgjid}; D. Lee {D. Lee Dblpfgxgijg}; Joseph S. Sventek {Joseph S. Sventek Dblpsxjssventek}
+A Broadband Multimedia TeleLearning System | Ruiping Wang {Ruiping Wang Dblpgaxbfcjyd}; Ahmed Karmouch {Ahmed Karmouch Dblpdexeije}
+TOP-C: A Task-Oriented Parallel C Interface | Gene Cooperman {Gene Cooperman Dblpcxgenecooperman}
+CNI: A High-Performance Network Interface for Workstation Clusters | Prasenjit Sarkar {Prasenjit Sarkar Dblpadxcigg}; Mary L. Bailey {Mary L. Bailey Dblpbxmarylbailey}
+Parallel User Interfaces for Parallel Applications | Mark T. Vandevoorde {Mark T. Vandevoorde Dblpcaxchfc}; Deepak Kapur {Deepak Kapur Dblpkxdeepakkapur}
+Distributed Supercomputing Using ACTS | Manu Konchady {Manu Konchady Dblpgjxdjgg}
+Mobile Processing in Open Systems | Peter Sapaty {Peter Sapaty Dblpjbxbcda}
+Employing Logic-Enhanced Memory for High-Performance ATM Network Interfaces | Henky Agusleo {Henky Agusleo Dblpcaxgcdi}; Nandit Soparkar {Nandit Soparkar Dblpsxnanditsoparkar}
+Multimedia Multiparty Services to Native ATM Desktops | Hamza Ouibrahim {Hamza Ouibrahim Dblpbddxdagc}; Just A. van den Broecke {Just A. van den Broecke Dblpfgxddgh}
+Collecting and Modeling the Join/Leave Behavior of Multicast Group Members in the MBone | Kevin C. Almeroth {Kevin C. Almeroth Dblpafxfbic}; Mostafa H. Ammar {Mostafa H. Ammar Dblpaxmhammar}
+Programmability and Service Creation for Multimedia Networks | Aurel A. Lazar {Aurel A. Lazar Dblplxaurelalazar}; Koon-Seng Lim {Koon-Seng Lim Dblpicxeccj}
+On-Demand Hypermedia/Multimedia Service over Broadband Networks | Christos Bouras {Christos Bouras Dblpbxchristosbouras}; Vaggelis Kapoulas {Vaggelis Kapoulas Dblpjfxdebg}; Dimitris Miras {Dimitris Miras Dblpcgjxjgfa}; Vaggelis Ouzounis {Vaggelis Ouzounis Dblpdixfich}; Paul G. Spirakis {Paul G. Spirakis Dblpsxpaulgspirakis}; Antonis Tatakis {Antonis Tatakis Dblpcgjxjfbi}
+Engineering Parallel Algorithms | Niandong Fang {Niandong Fang Dblpjgxdaae}
+Skil: An Imperative Language with Algorithmic Skeletons for Efficient Distributed Programming | George Horatiu Botorog {George Horatiu Botorog Dblphfxcgjf}; Herbert Kuchen {Herbert Kuchen Dblpkxherbertkuchen}
+Robust and Distributed Genetic Algorithm for Ordering Problems | Anup Kumar {Anup Kumar Dblpdfxgecb}; Alok Srivastava {Alok Srivastava Dblpbfxefc}; Aditi Singru {Aditi Singru Dblpdbxgbha}; R. K. Ghosh {R. K. Ghosh Dblpddxfjic}
+Run-Time Statistical Estimation of Task Execution Times for Heterogeneous Distributed Computing | Michael A. Iverson {Michael A. Iverson Dblpicxbeie}; Füsun Özgüner {Füsun Özgüner Dblpiixhfj}; Gregory J. Follen {Gregory J. Follen Dblpjjxfbc}
+Performance Comparison of Desktop Multiprocessing and Workstation Cluster Computing | Phyllis Crandall {Phyllis Crandall Dblpcdxgbei}; Eranti V. Sumithasri {Eranti V. Sumithasri Dblphbxfjbb}; Mark J. Clement {Mark J. Clement Dblpihxgjbi}
+Customized Dynamic Load Balancing for a Network of Workstations | Mohammed Javeed Zaki {Mohammed Javeed Zaki Dblpzxmohammedjaveedzaki}; Wei Li {Wei Li Dblpgexgacfybf}; Srinivasan Parthasarathy {Srinivasan Parthasarathy Dblppxsparathasarathy}
+Commodity Clusters: Performance Comparison Between PC's and Workstations | Russell Carter {Russell Carter Dblpeixdjcc}; John Laroco {John Laroco Dblpjjxfcc}; Robert Armstrong {Robert Armstrong Dblpeixfcji}
+@invited UbiWorld: An Environment Integrating Virtual Reality, Supercomputing and Design | Michael E. Papka {Michael E. Papka Dblpcbxfgcd}; Rick L. Stevens {Rick L. Stevens Dblpsxricklstevens}
+Towards Web/Java-Based High Performance Distributed Computing-an Evolving Virtual Machine | Geoffrey C. Fox {Geoffrey C. Fox Dblpfxgeoffreyfox}; Wojtek Furmanski {Wojtek Furmanski Dblpafxcjb}
+Designing Directories in Distributed Systems: A Systematic Framework | K. Mani Chandy {K. Mani Chandy Dblpcxkmanichandy}; Eve M. Schooler {Eve M. Schooler Dblphcxcbgd}
+A Quality of Service Negotiation Procedure for Distributed Multimedia Presentational Applications | Abdelhakim Hafid {Abdelhakim Hafid Dblphdxccif}; Gregor von Bochmann {Gregor von Bochmann Dblpbxgvbochmann}; Brigitte Kerhervé {Brigitte Kerhervé Dblpddxdfjc}
+Controlling QoS in a Collaborative Multimedia Environment | Marco Alfano {Marco Alfano Dblpcaxdjgh}; Rolf Sigle {Rolf Sigle Dblpecxcbec}
+Meeting QoS Guarantees by End-to-End QoS Monitoring and Adaptation | Jean-François Huard {Jean-François Huard Dblpiaxbadi}; Ichiro Inoue {Ichiro Inoue Dblpdexcbdj}; Aurel A. Lazar {Aurel A. Lazar Dblplxaurelalazar}; Hideaki Yamanaka {Hideaki Yamanaka Dblphjxbeii}
+Bandwidth Control for Replicated-Stream Multicast Video Distribution | Xue Li {Xue Li Dblpbibxchba}; Mostafa H. Ammar {Mostafa H. Ammar Dblpaxmhammar}
+Task Partitionings for Parallel Triangular Solver on an MIMD Computer | Junming Qin {Junming Qin Dblpjdxgifd}; Tony Kai Yun Chan {Tony Kai Yun Chan Dblpeaxcdje}
+Prototyping Network Architectures on a Supercomputer | Mun Choon Chan {Mun Choon Chan Dblpcixgdcj}; Giovanni Pacifici {Giovanni Pacifici Dblpchxfbdf}; Rolf Stadler {Rolf Stadler Dblpsxrolfstadler}
+An Efficient Clustered Adaptive-Risk Technique for Distributed Simulation | Hussam M. Soliman {Hussam M. Soliman Dblpdexjbf}; Adel Said Elmaghraby {Adel Said Elmaghraby Dblpexadelsaidelmaghraby}
+Modeling the Effects of Contention on the Performance of Heterogeneous Applications | Silvia M. Figueira {Silvia M. Figueira Dblpdjxcgfg}; Francine Berman {Francine Berman Dblpbxfberman}
+Dynamically Controlling False Sharing in Distributed Shared Memory | Vincent W. Freeh {Vincent W. Freeh Dblpjaxicj}; Gregory R. Andrews {Gregory R. Andrews Dblpaxgregoryrandrews}
+Multitarget Tracking Algorithm Parallelization for Distributed-Memory Computing Systems | Robert L. Popp {Robert L. Popp Dblpdexgbdc}; Krishna R. Pattipati {Krishna R. Pattipati Dblpdhxdibf}; Yaakov Bar-Shalom {Yaakov Bar-Shalom Dblphgxdffe}; Richard R. Gassner {Richard R. Gassner Dblphexeehd}
+Portable Transparent Checkpointing for Distributed Shared Memory | Luís Moura Silva {Luís Moura Silva Dblpjexehde}; João Gabriel Silva {João Gabriel Silva Dblpbcxecd}; Simon Chapple {Simon Chapple Dblpjgxfead}
+Shared Memory NUMA Programming on I-WAY | Jarek Nieplocha {Jarek Nieplocha Dblpfdxbibc}; Robert J. Harrison {Robert J. Harrison Dblphaxdgeg}
+A Study of Caching Proxy Mechanisms Realized on Wide Area Distributed Networks | Masato Oguchi {Masato Oguchi Dblphaxcijf}; Kinji Ono {Kinji Ono Dblpcbxcgbb}
+ALFred, a Protocol Compiler for the Automated Implementation of Distributed Applications | Torsten Braun {Torsten Braun Dblpbxtorstenbraun}; Isabelle Chrisment {Isabelle Chrisment Dblpggxcege}; Christophe Diot {Christophe Diot Dblpjixhdj}; François Gagnon {François Gagnon Dblpebxcgdc}; Laurent Gautier {Laurent Gautier Dblpbexcedh}
+NYNET Communication System (NCS): A Multithreaded Message Passing Tool over ATM Network | Sung-Yong Park {Sung-Yong Park Dblpdixbjjb}; Salim Hariri {Salim Hariri Dblpdixccic}; Yoonhee Kim {Yoonhee Kim Dblpdbxgbhh}; J. Stuart Harris {J. Stuart Harris Dblpaixdagb}; Rajesh Yadav {Rajesh Yadav Dblpgcxffae}
+Implementation and Performance of a Parallel File System for High Performance Distributed Applications | Walter B. Ligon III {Walter B. Ligon III Dblpbbxcdci}; Robert B. Ross {Robert B. Ross Dblprxrbross}
+Automatic Management of CPU and I/O Bottlenecks in Distributed Applications on ATM Networks | Marc A. Nurmi {Marc A. Nurmi Dblpgcxdfjc}; William E. Bejcek {William E. Bejcek Dblpaaxcgjj}; Rod N. Gregoire {Rod N. Gregoire Dblpacxbfab}; K. C. Liu {K. C. Liu Dblpigxhdh}; Mark D. Pohl {Mark D. Pohl Dblpgbxdjjf}
+Impact of Delays in Parallel I/O System: An Empirical Study | C. R. Venugopal {C. R. Venugopal Dblpiexeehb}; S. S. S. P. Rao {S. S. S. P. Rao Dblpcjxehhc}
+Approaches for a Reliable High-Performance Distributed-Parallel Storage System | Qutaibah M. Malluhi {Qutaibah M. Malluhi Dblpjjxfchf}; William E. Johnston {William E. Johnston Dblpeexbahe}
+A Process Migration Subsystem for a Workstation-Based Distributed System | Khalid M. Al-Tawil {Khalid M. Al-Tawil Dblpcbxcfia}; Muslim Bozyigit {Muslim Bozyigit Dblpfbxgijj}; Syed Khwaja Naseer {Syed Khwaja Naseer Dblpgcxcgg}
+A Parallel Solution to the Cutting Stock Problem for a Cluster of Workstations | Lisa D. Nicklas {Lisa D. Nicklas Dblphhxbbi}; Robert W. Atkins {Robert W. Atkins Dblpbgxfaeb}; Sanjeev Setia {Sanjeev Setia Dblpbaxcghg}; Pearl Y. Wang {Pearl Y. Wang Dblphbxfhha}
+Migration Impact on Load Balancing - An Experience on Amoeba | Weiping Zhu {Weiping Zhu Dblpahxegjbyb}; Piotr Socko {Piotr Socko Dblpgjxbdfg}
+A Federated Model for Scheduling in Wide-Area Systems | Jon B. Weissman {Jon B. Weissman Dblpfcxeccf}; Andrew S. Grimshaw {Andrew S. Grimshaw Dblpgxandrewsgrimshaw}
+The Core Legion Object Model | Michael J. Lewis {Michael J. Lewis Dblpbbxdcje}; Andrew S. Grimshaw {Andrew S. Grimshaw Dblpgxandrewsgrimshaw}
+Software Infrastructure for the I-WAY Performance Distributed Computing Experiment | Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Jonathan Geisler {Jonathan Geisler Dblpfjxgade}; Bill Nickless {Bill Nickless Dblpbhxbcca}; Warren Smith {Warren Smith Dblpbbxfaic}; Steven Tuecke {Steven Tuecke Dblpgdxfgaf}
+Design of Multicast Packet Swithches for High - speed Multi - Service Networks | K. Ravindran {K. Ravindran Dblpjexcjif}
+QUANTA: Quality of Service Architecture for Native TCP/IP over ATM Networks | Sudheer Dharanikota {Sudheer Dharanikota Dblpedxefgg}; Kurt Maly {Kurt Maly Dblpmxkurtmaly}
+Supporting HPDC Application over ATM Networks with Cell-Based Transport Mechanisms | Joan Vila-Sallent {Joan Vila-Sallent Dblpdgxbajb}; Josep Solé-Pareta {Josep Solé-Pareta Dblpejxdhgh}
+Distributed Job Scheduling in SCI Local - Area Multiprocessors | Saravanan Agasaveeran {Saravanan Agasaveeran Dblphixdjij}; Qiang Li {Qiang Li Dblphcxihc}
+Automatic Exploitation of Dual Level Parallelism on a Network of Multiprocessors | Santhosh Kumaran {Santhosh Kumaran Dblpbgxdac}; Michael J. Quinn {Michael J. Quinn Dblpccxgbea}
+A Design Study of Alternative Network Topologies for the Beowulf Parallel Workstation | Chance Reschke {Chance Reschke Dblpifxbcah}; Thomas L. Sterling {Thomas L. Sterling Dblpdexcgdf}; Daniel Ridge {Daniel Ridge Dblpcexbidf}; Daniel Savarese {Daniel Savarese Dblpbbxgcg}; Donald J. Becker {Donald J. Becker Dblpjgxbffg}; Phillip Merkey {Phillip Merkey Dblpegxfhff}
