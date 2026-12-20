@@ -1,0 +1,18 @@
+# All P-RECS workshops, held together with HPDC (the ACM International Symposium on High-Performance
+# Parallel and Distributed Computing), at the same place, on the days before it.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the programme file
+# year     year it took place
+# dates    dates of the workshop (from the dblp record of its proceedings; "" = not known yet)
+# place    city and country: the place of HPDC that year
+# web      the dblp page of the proceedings
+# program  the file in data/programs/ with its papers ("" = not in yet)
+# checked  true when the dates were read on the record of the proceedings
+# host     the conference it was held together with: always HPDC, so in the joint atlas its galaxy
+#          lies inside the HPDC galaxy
+
+- {n: 1, year: 2018, dates: "June 11, 2018", place: "Tempe, Arizona, USA", web: "https://doi.org/10.1145/3214239", program: "precs2018.txt", checked: true, host: hpdc}   # 1st P-RECS
+- {n: 2, year: 2019, dates: "June 24, 2019", place: "Phoenix, Arizona, USA", web: "https://dblp.org/db/conf/hpdc/precs2019.html", program: "precs2019.txt", checked: true, host: hpdc}   # 2nd P-RECS
+- {n: 3, year: 2020, dates: "June 23, 2020", place: "Stockholm, Sweden (online)", web: "https://dblp.org/db/conf/hpdc/precs2020.html", program: "precs2020.txt", checked: true, host: hpdc}   # 3rd P-RECS
+- {n: 4, year: 2021, dates: "", place: "Stockholm, Sweden (online)", web: "", program: "", checked: false, host: hpdc}   # 4th P-RECS
+- {n: 5, year: 2022, dates: "June 27, 2022", place: "Minneapolis, Minnesota, USA", web: "https://doi.org/10.1145/3526062", program: "precs2022.txt", checked: true, host: hpdc}   # 5th P-RECS

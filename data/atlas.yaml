@@ -20,7 +20,7 @@ intro: >-
 # the page shows it only when the button "Suggestions & corrections" is pressed
 contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
 gaps: >-
-  Programmes (sessions, session chairs, keynotes, tutorials, panels) are in for the years whose programme was found; still missing: 1992, 1993, 1998-2001, 2004, 2006, 2010, 2011, 2016 and 2021-2023. Workshops held with HPDC are being added.
+  Programmes (sessions, session chairs, keynotes, tutorials, panels) are in for the years whose programme was found; still missing: 1992, 1993, 1998-2001, 2004, 2006, 2010, 2011, 2016 and 2021-2023. The workshops held with HPDC are atlases of their own (see the README of the repository).
 talks_note: >-
   The keynotes, invited talks, tutorials and panels printed in the proceedings are shown with a label and
   counted apart from the papers; turn them off with the box “talks, panels and session chairs”.

@@ -1,0 +1,8 @@
+# PERMAVOST 2025 (workshop no. 5), held with HPDC 2025
+# source: https://dblp.org/ (conf/hpdc/2025; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# The papers are printed in the HPDC 2025 book; the workshop part was found by its pages, read against the workshop programme (see tools/import_workshops.py).
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Assigning Cartesian grid area to processes | Candice Astier {Candice Astier Dblpebfxibhd}; Devan Sohier {Devan Sohier Dblpsxdevansohier}; Antoine Capra {Antoine Capra Dblpbicxdjea}
+Performance Evaluation of Machine Learning Applications Using WebAssembly Across Different Programming Languages | Sallar Khan {Sallar Khan Dblpdjjxegeg}; Tania Malik {Tania Malik Dblpbffxfeih}; Khalid Hasanov {Khalid Hasanov Dblpbdbxghbi}
+Factors Impacting I/O Time Proportion in AI Workloads | Zoya Masih {Zoya Masih Dblpcigxifhb}; Radita Liem {Radita Liem Dblpdajxfdib}; Julian M. Kunkel {Julian M. Kunkel Dblpgbxbeai}
+Thicket Workflow for Classifying Parallel Sorting Algorithms | Michael McKinsey {Michael McKinsey Dblpdfexfbcj}; Stephanie Brink {Stephanie Brink Dblpcfcxegaf}; Stephanie Lam {Stephanie Lam Dblpdajxijgg}; Dewi Yokelson {Dewi Yokelson Dblpchbxeedh}; Olga Pearce {Olga Pearce Dblpdaxicba}

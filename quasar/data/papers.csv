@@ -1,0 +1,22 @@
+edition,year,kind,title,people,session,programme
+1,2024,paper,Speeding up Answer Set Programming by Quantum Computing,Riccardo Romanello; Davide Della Giustina; Stefano Pessotto; Carla Piazza,,quasar2024.txt
+1,2024,paper,Multi-Class Quantum Convolutional Neural Networks,Marco Mordacci; Davide Ferrari; Michele Amoretti,,quasar2024.txt
+1,2024,paper,Practical Implementation of a Quantum String Matching Algorithm,Francesco Pio Marino; Simone Faro; Antonio Scardace,,quasar2024.txt
+1,2024,paper,Quantum Transfer Learning for Sentiment Analysis: an experiment on an Italian corpus,Giuseppe Buonaiuto; Raffaele Guarasci; Massimo Esposito,,quasar2024.txt
+2,2025,paper,On Matching in Multipartite Quantum Routers,Dagmar Bruß; Luis Gindorf; Julia Kunzelmann; Christian Laußmann; Jörg Rothe,,quasar2025.txt
+2,2025,paper,Scaling Grover's Search for Large Solution Spaces,Simone Faro; Francesco Pio Marino,,quasar2025.txt
+2,2025,paper,A Quantum Virtual Machine for Execution of Oracles,Ulrik de Muelenaere,,quasar2025.txt
+2,2025,paper,Quantum-Based SMT Solving for String Theory,Beatrice Casey; Joanna C. S. Santos; Andrew Hennessee,,quasar2025.txt
+2,2025,paper,High-level quantum algorithm programming using Silq,Viktorija Bezganovic; Marco Lewis; Sadegh Soudjani; Paolo Zuliani,,quasar2025.txt
+2,2025,paper,Qutes: A High-Level Quantum Programming Language for Simplified Quantum Computing,Simone Faro; Francesco Pio Marino; Gabriele Messina,,quasar2025.txt
+3,2026,paper,Scalable Quantum Circuit Simulation via Circuit Cutting and FPGA Acceleration,Xiaokun Yang; Xinpeng Li; Jeremy W. Turner; Cameron D. DiSomma; Yunhe Feng; Xuechen Zhang; Vipin Chaudhary; Shuai Xu,,quasar2026.txt
+3,2026,paper,Extracting Quantum-Ready Cores in Discrete Tomography,Simone Faro; Arianna Pavone; Cesare Valenti,,quasar2026.txt
+3,2026,paper,"Expressibility, Noise, and Error Mitigation in VQE Ansatz Selection",Peter Annis; Abe Kassem; Evan Coleman,,quasar2026.txt
+3,2026,paper,Evaluating QAOA and Quantum Annealing for Minimum Vertex Cover on NISQ Devices,Simone Faro; Gabriele Messina; Damiano Muzzicato; Caterina Viola,,quasar2026.txt
+3,2026,paper,The Energy Cost of Post-Quantum Transition: Benchmarking PQC Algorithms on Commodity Hardware,Krish Jindal; Tyler Earl Judd; Suleyman Uludag,,quasar2026.txt
+3,2026,paper,Delta-Based Rare Pattern Discovery with Quantum Speedup,Simone Faro; Farida Farsian; Francesco Pio Marino; Gabriele Messina; Francesco Schillirò; Eva Sciacca; Fabio Vitello,,quasar2026.txt
+3,2026,paper,"Quantum LCS in Practice: Circuits, Optimizations, and Evaluation",Riccardo Cantone; Giuseppe Falci; Simone Faro; Luigi Giannelli; Arianna Pavone; Damiano Trovato; Caterina Viola,,quasar2026.txt
+3,2026,paper,Structural Parallelism in Quantum Programs,Simone Faro; Francesco Pio Marino; Gabriele Messina,,quasar2026.txt
+3,2026,paper,Stabilizing Grover Search via Density-Aware Phase Control,Simone Faro; Gianmarco La Rosa; Arianna Pavone,,quasar2026.txt
+3,2026,paper,Scalability Bottlenecks in Quantum-Resilient Distributed Ledgers: A Comparative Analysis of Post-Quantum Blockchain Implementations,Tyler Earl Judd; Krish Jindal; Suleyman Uludag,,quasar2026.txt
+3,2026,paper,Quantum Bit-Parallel Swap Matching,Simone Faro; Francesco Pio Marino; Arianna Pavone; Simone Spina; Caterina Viola,,quasar2026.txt

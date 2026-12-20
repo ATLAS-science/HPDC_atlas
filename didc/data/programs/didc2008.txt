@@ -1,0 +1,11 @@
+# DIDC 2008 (workshop no. 1), held with HPDC 2008
+# source: https://api.crossref.org/works (the ACM records of the proceedings, DOI 10.1145/1383519; read 2026-12-20). dblp does not list this book.
+# Authors are joined to dblp by their full name where dblp has exactly one person of that name; the others are written by name only.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+FREERIDE-G: enabling distributed processing of large datasets | Leonid Glimcher {Leonid Glimcher Dblpeaxecei}; Gagan Agrawal {Gagan Agrawal Dblpaxgagrawal}
+Accelerating large-scale data exploration through data diffusion | Ioan Raicu {Ioan Raicu Dblpjexdcfe}; Yong Zhao; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Alex Szalay {Alex Szalay Dblpsxalexandersszalay}
+DIMM: a distributed metadata management for data-intensive HPC environments | Brandon Szeliga {Brandon Szeliga Dblpdfxibjd}; John Cavicchio {John Cavicchio Dblpbggxhafj}; Weisong Shi {Weisong Shi Dblpsxweisongshi}
+Data transfers in the grid: workload analysis of globus GridFTP | Nicolas Kourtellis {Nicolas Kourtellis Dblpjgxihhj}; Lydia Prieto; Adriana Iamnitchi {Adriana Iamnitchi Dblpddxfjbg}; Gustavo Zarrate; Dan Fraser {Dan Fraser Dblpacxjffj}
+Dynamically tuning level of parallelism in wide area data transfers | Esma Yildirim {Esma Yildirim Dblpjdxghgi}; Mehmet Balman {Mehmet Balman Dblpebxghfd}; Tevfik Kosar {Tevfik Kosar Dblpcjxdadg}
+A generalized replica placement strategy to optimize latency in a wide area distributed storage system | John A. Chandy {John A. Chandy Dblpcxjohnachandy}
+Amazon S3 for science grids: a viable solution? | Mayur R. Palankar; Adriana Iamnitchi {Adriana Iamnitchi Dblpddxfjbg}; Matei Ripeanu {Matei Ripeanu Dblpjdxce}; Simson Garfinkel

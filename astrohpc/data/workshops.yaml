@@ -1,0 +1,14 @@
+# All Astro-HPC workshops, held together with HPDC (the ACM International Symposium on High-Performance
+# Parallel and Distributed Computing), at the same place, on the days before it.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the programme file
+# year     year it took place
+# dates    dates of the workshop (from the dblp record of its proceedings; "" = not known yet)
+# place    city and country: the place of HPDC that year
+# web      the dblp page of the proceedings
+# program  the file in data/programs/ with its papers ("" = not in yet)
+# checked  true when the dates were read on the record of the proceedings
+# host     the conference it was held together with: always HPDC, so in the joint atlas its galaxy
+#          lies inside the HPDC galaxy
+
+- {n: 1, year: 2012, dates: "June 18, 2012", place: "Delft, the Netherlands", web: "https://doi.org/10.1145/2286976", program: "astrohpc2012.txt", checked: true, host: hpdc}   # 1st Astro-HPC

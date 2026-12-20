@@ -1,0 +1,358 @@
+person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:ian-t-foster-dblpfxiantfoster,Ian T. Foster,Ian Foster,7,0,0,0,2010,2026,2010 2013 2017 2018 2019 2022 2026,21,0,high,one spelling of the name
+name:bogdan-nicolae-dblpifxeffd,Bogdan Nicolae,,5,0,0,1,2022,2026,2022 2023 2024 2026,14,0,high,one spelling of the name
+name:kyle-chard-dblpbaxgggb,Kyle Chard,,5,0,0,0,2017,2026,2017 2018 2019 2026,17,0,high,one spelling of the name
+name:kate-keahey-dblpkxkatarzynakeahey,Kate Keahey,,4,0,0,0,2011,2015,2011 2013 2014 2015,17,2,high,one spelling of the name
+name:lavanya-ramakrishnan-dblpiaxbgja,Lavanya Ramakrishnan,,4,0,0,0,2010,2013,2010 2011 2013,17,1,high,one spelling of the name
+name:avinash-maurya-dblpchgxbaae,Avinash Maurya,,3,0,0,0,2023,2026,2023 2024 2026,6,0,high,one spelling of the name
+name:dmitry-duplyakin-dblpbfbxffba,Dmitry Duplyakin,,3,0,0,0,2013,2017,2013 2015 2017,7,2,high,one spelling of the name
+name:m-mustafa-rafique-dblpdcxfeae,M. Mustafa Rafique,,3,0,0,0,2023,2026,2023 2024 2026,6,0,high,one spelling of the name
+name:alexander-s-szalay-dblpsxalexandersszalay,Alexander S. Szalay,,2,0,0,0,2010,2010,2010,6,15,high,one spelling of the name
+name:alexandru-costan-dblpibxcjbg,Alexandru Costan,,2,0,0,0,2016,2024,2016 2024,7,1,high,one spelling of the name
+name:andre-charbonneau-dblpcjxdcie,Andre Charbonneau,,2,0,0,0,2013,2014,2013 2014,10,4,high,one spelling of the name
+name:arkaitz-ruiz-alvarez-dblpffxiae,Arkaitz Ruiz-Alvarez,,2,0,0,0,2010,2011,2010 2011,4,28,high,one spelling of the name
+name:beth-plale-dblpfexgedh,Beth Plale,,2,0,0,0,2012,2014,2012 2014,8,5,high,one spelling of the name
+name:christian-haas-dblpcfdxggea,Christian Haas,,2,0,0,0,2018,2019,2018 2019,6,0,high,one spelling of the name
+name:colin-leavett-brown-dblpccxidbi,Colin Leavett-Brown,,2,0,0,0,2013,2014,2013 2014,10,4,high,one spelling of the name
+name:dan-li-dblpeixebifyb,Dan Li,,2,0,0,0,2019,2019,2019,2,42,high,one spelling of the name
+name:dheeraj-chahal-dblpfgxidfd,Dheeraj Chahal,,2,0,0,0,2022,2023,2022 2023,6,13,high,one spelling of the name
+name:dongfang-zhao-dblpcfxfadayb,Dongfang Zhao,,2,0,0,0,2015,2015,2015,8,2,high,one spelling of the name
+name:douglas-thain-dblpidxbihb,Douglas Thain,,2,0,0,0,2018,2018,2018,1,49,high,one spelling of the name
+name:gabriel-antoniu-dblpaxgabrielantoniu,Gabriel Antoniu,,2,0,0,0,2012,2016,2012 2016,7,1,high,one spelling of the name
+name:henry-m-tufo-dblptxhenrymtufo,Henry M. Tufo,,2,0,0,0,2013,2015,2013 2015,5,2,high,one spelling of the name
+name:ian-gable-dblpjhxji,Ian Gable,,2,0,0,0,2013,2014,2013 2014,10,4,high,one spelling of the name
+name:ioan-raicu-dblpjexdcfe,Ioan Raicu,,2,0,0,0,2015,2015,2015,8,2,high,one spelling of the name
+name:jinkun-geng-dblpbhbxbabd,Jinkun Geng,,2,0,0,0,2019,2019,2019,2,42,high,one spelling of the name
+name:justin-m-wozniak-dblpadxehie,Justin M. Wozniak,,2,0,0,0,2014,2022,2014 2022,12,0,high,one spelling of the name
+name:kyle-m-d-sweeney-dblpbijxibda,Kyle M. D. Sweeney,,2,0,0,0,2018,2018,2018,1,49,high,one spelling of the name
+name:manish-parashar-dblppxmanishparashar,Manish Parashar,,2,0,0,0,2010,2019,2010 2019,9,3,high,one spelling of the name
+name:marty-humphrey-dblphxmartyhumphrey,Marty Humphrey,,2,0,0,0,2010,2011,2010 2011,4,28,high,one spelling of the name
+name:matt-baughman-dblpccaxjchd,Matt Baughman,,2,0,0,0,2018,2019,2018 2019,6,0,high,one spelling of the name
+name:michael-paterson-dblpgcxbaif,Michael Paterson,,2,0,0,0,2013,2014,2013 2014,10,4,high,one spelling of the name
+name:randall-j-sobie-dblphixjgb,Randall J. Sobie,,2,0,0,0,2013,2014,2013 2014,10,4,high,one spelling of the name
+name:ravi-k-madduri-dblpacxbchc,Ravi K. Madduri,Ravi Madduri,2,0,0,0,2013,2017,2013 2017,7,0,high,one spelling of the name
+name:rich-wolski-dblpwxrichardwolski,Rich Wolski,,2,0,0,0,2018,2019,2018 2019,6,0,high,one spelling of the name
+name:ryan-paul-taylor-dblpccixifbe,Ryan Paul Taylor,,2,0,0,0,2013,2014,2013 2014,10,4,high,one spelling of the name
+name:shane-canon-dblphhxbhge,Shane Richard Canon,Shane Canon,2,0,0,0,2012,2013,2012 2013,7,1,high,one spelling of the name
+name:shantenu-jha-dblpfcxeeah,Shantenu Jha,,2,0,0,0,2010,2024,2010 2024,5,3,high,one spelling of the name
+name:shuai-wang-dblpecxbfadyci,Shuai Wang,,2,0,0,0,2019,2019,2019,2,42,high,one spelling of the name
+name:tekin-bicer-dblpdaxjaid,Tekin Bicer,,2,0,0,0,2022,2026,2022 2026,8,0,high,one spelling of the name
+name:yanfeng-zhang-dblpggxceeeyb,Yanfeng Zhang,,2,0,0,0,2012,2014,2012 2014,6,12,high,one spelling of the name
+name:yogesh-l-simmhan-dblpsxyogeshsimmhan,Yogesh L. Simmhan,Yogesh Simmhan,2,0,0,0,2010,2011,2010 2011,4,1,high,one spelling of the name
+name:ewa-deelman-dblpdxewadeelman,Ewa Deelman,,1,0,1,0,2011,2015,2011 2015,4,23,high,one spelling of the name
+name:abhishek-gupta,Abhishek Gupta,,1,0,0,0,2017,2017,2017,4,19,high,one spelling of the name
+name:aditya-bhosale-dblpceixjcbi,Aditya Bhosale,,1,0,0,0,2025,2025,2025,2,38,high,one spelling of the name
+name:ahmed-ali-eldin-dblpcexihhc,Ahmed Ali-Eldin,,1,0,0,0,2012,2012,2012,3,29,high,one spelling of the name
+name:aishwarya-bhide,Aishwarya Bhide,,1,0,0,0,2017,2017,2017,4,19,high,one spelling of the name
+name:aizierjiang-aiersilan-dblpdgdxdded,Aizierjiang Aiersilan,,1,0,0,0,2026,2026,2026,0,54,high,one spelling of the name
+name:akihiro-tabuchi-dblpbeexcegi,Akihiro Tabuchi,,1,0,0,0,2023,2023,2023,2,41,high,one spelling of the name
+name:alec-gunny-dblpdgcxjifj,Alec Gunny,,1,0,0,0,2022,2022,2022,7,7,high,one spelling of the name
+name:alexander-crowell-dblphbxbadgg,Alexander Crowell,,1,0,0,0,2014,2014,2014,4,5,high,one spelling of the name
+name:ali-akoglu-dblpgdxcadb,Ali Akoglu,,1,0,0,0,2016,2016,2016,6,11,high,one spelling of the name
+name:ali-alzabarah-dblpbdhxcfhf,Ali Alzabarah,,1,0,0,0,2013,2013,2013,4,2,high,one spelling of the name
+name:alise-j-ponsero-dblpccaxjcai,Alise J. Ponsero,,1,0,0,0,2018,2018,2018,5,16,high,one spelling of the name
+name:amaan-mehrabian,Amaan Mehrabian,,1,0,0,0,2012,2012,2012,4,21,high,one spelling of the name
+name:amit-kalele-dblpbhfxfhfg,Amit Kalele,,1,0,0,0,2022,2022,2022,3,13,high,one spelling of the name
+name:amos-waterland-dblpbfxbjgg,Amos Waterland,,1,0,0,0,2010,2010,2010,8,6,high,one spelling of the name
+name:ana-gainaru-dblpfhxibjf,Ana Gainaru,,1,0,0,0,2024,2024,2024,3,30,high,one spelling of the name
+name:anand-padmanabhan-dblphixbe,Anand Padmanabhan,,1,0,0,0,2014,2014,2014,6,2,high,one spelling of the name
+name:andrea-gardiman-dblpbgexfdba,Andrea Gardiman,,1,0,0,0,2015,2015,2015,4,20,high,one spelling of the name
+name:andreas-wicenec-dblpbbjxfaac,Andreas Wicenec,,1,0,0,0,2018,2018,2018,2,39,high,one spelling of the name
+name:andrew-rau-chaplin-dblprxarauchaplin,Andrew Rau-Chaplin,,1,0,0,0,2013,2013,2013,2,40,high,one spelling of the name
+name:ani-thakar-dblptxanithakar,Ani Thakar,,1,0,0,0,2010,2010,2010,1,15,high,one spelling of the name
+name:anirban-mandal-dblpdbxghfh,Anirban Mandal,,1,0,0,0,2015,2015,2015,6,14,high,one spelling of the name
+name:anping-liu-dblphgxfdeb,Anping Liu,,1,0,0,0,2011,2011,2011,9,1,high,one spelling of the name
+name:anthony-simonet-dblpbddxjfca,Anthony Simonet,,1,0,0,0,2019,2019,2019,6,3,high,one spelling of the name
+name:arif-merchant-dblpeaxdcje,Arif Merchant,,1,0,0,0,2012,2012,2012,4,21,high,one spelling of the name
+name:arthur-lazanoff-dblpbhgxcccg,Arthur Lazanoff,,1,0,0,0,2012,2012,2012,7,8,high,one spelling of the name
+name:ashok-agarwal-dblpfcxgagf,Ashok Agarwal,,1,0,0,0,2013,2013,2013,8,4,high,one spelling of the name
+name:atkia-mahila-dblpeeaxbehf,Atkia Mahila,,1,0,0,0,2026,2026,2026,3,0,high,one spelling of the name
+name:atsushi-tokuhisa-dblpbfaxjjcf,Atsushi Tokuhisa,,1,0,0,0,2023,2023,2023,2,41,high,one spelling of the name
+name:atul-prakash-dblppxatulprakash,Atul Prakash,,1,0,0,0,2014,2014,2014,4,5,high,one spelling of the name
+name:aymen-alsaadi-dblpchgxfhhf,Aymen Alsaadi,,1,0,0,0,2024,2024,2024,2,3,high,one spelling of the name
+name:azita-nouri-dblpbhixchac,Azita Nouri,,1,0,0,0,2019,2019,2019,6,3,high,one spelling of the name
+name:baohua-cao-dblpjaxgidj,Baohua Cao,,1,0,0,0,2011,2011,2011,3,1,high,one spelling of the name
+name:ben-kobler-dblpacxedjf,Ben Kobler,,1,0,0,0,2010,2010,2010,4,24,high,one spelling of the name
+name:benoit-tremblay-dblpbfdxjdgh,Benoit Tremblay,,1,0,0,0,2016,2016,2016,3,31,high,one spelling of the name
+name:bernd-freisleben-dblpfxberndfreisleben,Bernd Freisleben,,1,0,0,0,2012,2012,2012,3,32,high,one spelling of the name
+name:bhavesh-khemka-dblpjjxbabab,Bhavesh Khemka,,1,0,0,0,2016,2016,2016,6,11,high,one spelling of the name
+name:bing-zhang-dblphexcchcybi,Bing Zhang,,1,0,0,0,2013,2013,2013,3,33,high,one spelling of the name
+name:blesson-varghese-dblpdcxhhig,Blesson Varghese,,1,0,0,0,2013,2013,2013,2,40,high,one spelling of the name
+name:bonnie-l-hurwitz-dblpbdxbje,Bonnie L. Hurwitz,,1,0,0,0,2018,2018,2018,5,16,high,one spelling of the name
+name:brandon-ross-dblphdxjjbd,Brandon Ross,,1,0,0,0,2013,2013,2013,3,33,high,one spelling of the name
+name:brenden-judson-dblpbjdxhghi,Brenden Judson,,1,0,0,0,2017,2017,2017,4,22,high,one spelling of the name
+name:bruce-berriman,Bruce Berriman,,1,0,0,0,2011,2011,2011,4,23,high,one spelling of the name
+name:bryan-s-rosenburg-dblpfexhaba,Bryan S. Rosenburg,,1,0,0,0,2010,2010,2010,8,6,high,one spelling of the name
+name:bryce-allen-dblpejxgfgg,Bryce Allen,,1,0,0,0,2017,2017,2017,7,0,high,one spelling of the name
+name:chakri-padala-dblpbgjxbbcf,Chakri Padala,,1,0,0,0,2016,2016,2016,3,31,high,one spelling of the name
+name:chandra-krintz-dblpihxbdbb,Chandra Krintz,,1,0,0,0,2011,2011,2011,3,34,high,one spelling of the name
+name:charles-z-loboz,Charles Z. Loboz,,1,0,0,0,2011,2011,2011,0,55,high,one spelling of the name
+name:chen-li-dblplxchenlib,Chen Li,,1,0,0,0,2014,2014,2014,3,12,high,one spelling of the name
+name:chen-wu-dblphixdcbd,Chen Wu,,1,0,0,0,2018,2018,2018,2,39,high,one spelling of the name
+name:chetan-phalak-dblpbgaxdhih,Chetan Phalak,,1,0,0,0,2023,2023,2023,3,13,high,one spelling of the name
+name:chris-bunch-dblpcfxifcd,Chris Bunch,,1,0,0,0,2011,2011,2011,3,34,high,one spelling of the name
+name:christoph-albrecht-dblpfbxciea,Christoph Albrecht,,1,0,0,0,2012,2012,2012,4,21,high,one spelling of the name
+name:christopher-olston-dblpoxchristopherolston,Christopher Olston,,1,0,0,0,2011,2011,2011,3,35,high,one spelling of the name
+name:cihan-tunc-dblpfixiiie,Cihan Tunc,,1,0,0,0,2016,2016,2016,6,11,high,one spelling of the name
+name:claris-castillo-dblpcfxeec,Claris Castillo,,1,0,0,0,2015,2015,2015,6,14,high,one spelling of the name
+name:cosmin-gabriel-samoila-dblpcdcxihjj,Cosmin-Gabriel Samoila,,1,0,0,0,2024,2024,2024,3,30,high,one spelling of the name
+name:craig-a-lee-dblpijxcche,Craig A. Lee,,1,0,0,0,2010,2010,2010,0,56,high,one spelling of the name
+name:craig-a-stewart-dblpefxcadj,Craig A. Stewart,,1,0,0,0,2018,2018,2018,5,17,high,one spelling of the name
+name:craig-d-ulmer-dblpjaxcdej,Craig D. Ulmer,,1,0,0,0,2018,2018,2018,7,9,high,one spelling of the name
+name:craig-mattocks-dblpbdexjehi,Craig Mattocks,,1,0,0,0,2012,2012,2012,4,5,high,one spelling of the name
+name:cuirong-wang-dblpjjxfafj,Cuirong Wang,,1,0,0,0,2012,2012,2012,3,12,high,one spelling of the name
+name:cedric-tedeschi-dblpfbxgfde,Cédric Tedeschi,,1,0,0,0,2024,2024,2024,3,1,high,one spelling of the name
+name:dan-fay-dblpfdxgead,Dan Fay,,1,0,0,0,2014,2014,2014,4,27,high,one spelling of the name
+name:dan-grossman-dblpgxdangrossman,Dan Grossman,,1,0,0,0,2011,2011,2011,3,35,high,one spelling of the name
+name:daniel-balouek-dblpbgjxajjh,Daniel Balouek,,1,0,0,0,2024,2024,2024,3,36,high,one spelling of the name
+name:daniel-c-duffy-dblpidxddje,Daniel C. Duffy,,1,0,0,0,2010,2010,2010,4,24,high,one spelling of the name
+name:daniel-crawl-dblpebxdfej,Daniel Crawl,,1,0,0,0,2025,2025,2025,2,43,high,one spelling of the name
+name:daniel-k-gunter-dblpbjxfdcd,Daniel K. Gunter,,1,0,0,0,2013,2013,2013,4,1,high,one spelling of the name
+name:daniel-s-katz-dblphixdcbb,Daniel S. Katz,,1,0,0,0,2014,2014,2014,6,0,high,one spelling of the name
+name:daniel-de-oliveira-dblpgixhffdyb,Daniel de Oliveira,,1,0,0,0,2013,2013,2013,4,25,high,one spelling of the name
+name:daniele-sampietro-dblpcagxfddd,Daniele Sampietro,,1,0,0,0,2025,2025,2025,4,26,high,one spelling of the name
+name:daron-green-dblpcexfgbd,Daron Green,,1,0,0,0,2014,2014,2014,4,27,high,one spelling of the name
+name:david-johnson,David Johnson,,1,0,0,0,2017,2017,2017,2,2,high,one spelling of the name
+name:david-labissoniere,David LaBissoniere,,1,0,0,0,2011,2011,2011,3,2,high,one spelling of the name
+name:david-y-hancock-dblpaexfbab,David Y. Hancock,,1,0,0,0,2018,2018,2018,5,17,high,one spelling of the name
+name:davide-rucci-dblpdfhxciig,Davide Rucci,,1,0,0,0,2025,2025,2025,4,26,high,one spelling of the name
+name:dennis-gannon-dblpgxdennisgannon,Dennis Gannon,,1,0,0,0,2014,2014,2014,4,27,high,one spelling of the name
+name:dilma-da-silva-dblpadxgegd,Dilma Da Silva,,1,0,0,0,2010,2010,2010,8,6,high,one spelling of the name
+name:dingwen-tao-dblpbgcxaiac,Dingwen Tao,,1,0,0,0,2024,2024,2024,5,18,high,one spelling of the name
+name:dong-li-dblpehxeicgyb,Dong Li,,1,0,0,0,2022,2022,2022,6,0,high,one spelling of the name
+name:dylan-machovec-dblpbidxcgaj,Dylan Machovec,,1,0,0,0,2016,2016,2016,6,11,high,one spelling of the name
+name:dylan-s-rankin-dblpcdgxhajg,Dylan S. Rankin,,1,0,0,0,2022,2022,2022,7,7,high,one spelling of the name
+name:eamon-duede-dblpbgexgcag,Eamon Duede,,1,0,0,0,2017,2017,2017,2,0,high,one spelling of the name
+name:eduardo-berrocal-dblpbebxfbjb,Eduardo Berrocal,,1,0,0,0,2015,2015,2015,2,44,high,one spelling of the name
+name:eduardo-s-ogasawara-dblpcexhii,Eduardo S. Ogasawara,,1,0,0,0,2013,2013,2013,4,25,high,one spelling of the name
+name:elif-dede-dblpefxjhjb,Elif Dede,,1,0,0,0,2013,2013,2013,4,1,high,one spelling of the name
+name:elizabeth-h-peuchen,Elizabeth H. Peuchen,,1,0,0,0,2017,2017,2017,4,22,high,one spelling of the name
+name:emanuele-carlini-dblpjgxicic,Emanuele Carlini,,1,0,0,0,2025,2025,2025,4,26,high,one spelling of the name
+name:emil-ioan-slusanschi-dblpgbxdabf,Emil-Ioan Slusanschi,,1,0,0,0,2024,2024,2024,3,30,high,one spelling of the name
+name:engin-arslan-dblpifxjegj,Engin Arslan,,1,0,0,0,2013,2013,2013,3,33,high,one spelling of the name
+name:eric-van-hensbergen-dblpjbxhch,Eric Van Hensbergen,,1,0,0,0,2010,2010,2010,8,6,high,one spelling of the name
+name:erik-elmroth-dblpdgxcgja,Erik Elmroth,,1,0,0,0,2012,2012,2012,3,29,high,one spelling of the name
+name:erik-katsavounidis-dblpcfexdbcf,Erik Katsavounidis,,1,0,0,0,2022,2022,2022,7,7,high,one spelling of the name
+name:ethan-marx-dblpdaexiadd,Ethan Marx,,1,0,0,0,2022,2022,2022,7,7,high,one spelling of the name
+name:evan-coleman-dblpcbfxddbd,Evan Coleman,,1,0,0,0,2026,2026,2026,1,50,high,one spelling of the name
+name:fahad-saeed-dblpfbxddah,Fahad Saeed,,1,0,0,0,2025,2025,2025,7,10,high,one spelling of the name
+name:florin-isaila-dblpixflorinisaila,Florin Isaila,,1,0,0,0,2013,2013,2013,3,37,high,one spelling of the name
+name:franck-cappello-dblpcxfranckcappello,Franck Cappello,,1,0,0,0,2024,2024,2024,4,0,high,one spelling of the name
+name:francois-labelle,Francois Labelle,,1,0,0,0,2012,2012,2012,4,21,high,one spelling of the name
+name:frank-berghaus-dblpbdhxibgd,Frank Berghaus,,1,0,0,0,2014,2014,2014,7,4,high,one spelling of the name
+name:gabriela-turcu-dblpcixfdgf,Gabriela Turcu,,1,0,0,0,2010,2010,2010,2,0,high,one spelling of the name
+name:gabriele-garzoglio-dblpcfxbije,Gabriele Garzoglio,,1,0,0,0,2015,2015,2015,5,2,high,one spelling of the name
+name:garret-mcgrath,Garret McGrath,,1,0,0,0,2017,2017,2017,4,22,high,one spelling of the name
+name:gary-templet-dblpcaixcacb,Gary Templet,,1,0,0,0,2018,2018,2018,7,9,high,one spelling of the name
+name:ge-yu-dblpejxgdgd,Ge Yu,,1,0,0,0,2014,2014,2014,3,12,high,one spelling of the name
+name:geoffrey-fox-dblpdcixcgha,Geoffrey Fox,,1,0,0,0,2012,2012,2012,3,1,high,one spelling of the name
+name:george-w-turner-dblpdhxffba,George W. Turner,,1,0,0,0,2018,2018,2018,5,17,high,one spelling of the name
+name:gideon-juve-dblpdaxhffe,Gideon Juve,,1,0,0,0,2011,2011,2011,4,23,high,one spelling of the name
+name:guangchen-ruan-dblpgfxhgaa,Guangchen Ruan,,1,0,0,0,2014,2014,2014,4,5,high,one spelling of the name
+name:gotz-brasche,Götz Brasche,,1,0,0,0,2012,2012,2012,3,1,high,one spelling of the name
+name:hai-duc-nguyen-dblphaxbffcyf,Hai Duc Nguyen,,1,0,0,0,2026,2026,2026,4,0,high,one spelling of the name
+name:hamed-najafi-dblpcdaxdefe,Hamed Najafi,,1,0,0,0,2025,2025,2025,7,10,high,one spelling of the name
+name:hao-yang-dblpfexeaijydj,Hao Yang,,1,0,0,0,2014,2014,2014,6,0,high,one spelling of the name
+name:haoqiang-jin-dblpjdxbhcb,Haoqiang Jin,,1,0,0,0,2012,2012,2012,7,8,high,one spelling of the name
+name:hena-ahmed-dblpdiixfbec,Hena Ahmed,,1,0,0,0,2025,2025,2025,2,43,high,one spelling of the name
+name:howard-jay-siegel-dblpsxhowardjaysiegel,Howard Jay Siegel,,1,0,0,0,2016,2016,2016,6,11,high,one spelling of the name
+name:hyunjoo-kim-dblpaixfaig,Hyunjoo Kim,,1,0,0,0,2010,2010,2010,3,3,high,one spelling of the name
+name:ian-kelley-dblpaaxeffa,Ian Kelley,,1,0,0,0,2014,2014,2014,0,57,high,one spelling of the name
+name:ilkay-altintas-dblpjfxgehf,Ilkay Altintas,,1,0,0,0,2025,2025,2025,2,43,high,one spelling of the name
+name:illyoung-choi-dblpccaxjcbf,Illyoung Choi,,1,0,0,0,2018,2018,2018,5,16,high,one spelling of the name
+name:ilya-baldin-dblpgjxfbdc,Ilya Baldin,,1,0,0,0,2015,2015,2015,6,14,high,one spelling of the name
+name:iman-sadooghi-dblpbeixggjf,Iman Sadooghi,,1,0,0,0,2015,2015,2015,5,2,high,one spelling of the name
+name:ivan-rodero-dblpifxbdci,Ivan Rodero,,1,0,0,0,2019,2019,2019,6,3,high,one spelling of the name
+name:ivona-brandic-dblphbxcbdg,Ivona Brandic,,1,0,0,0,2024,2024,2024,3,36,high,one spelling of the name
+name:iwona-sakrejda-dblpbcaxajbd,Iwona Sakrejda,,1,0,0,0,2011,2011,2011,9,1,high,one spelling of the name
+name:jahed-djomehri,Jahed Djomehri,,1,0,0,0,2012,2012,2012,7,8,high,one spelling of the name
+name:jan-stoess-dblpfcxfada,Jan Stoess,,1,0,0,0,2010,2010,2010,8,6,high,one spelling of the name
+name:jared-jackson-dblpjixjed,Jared Jackson,,1,0,0,0,2010,2010,2010,2,48,high,one spelling of the name
+name:jason-liu-dblpahxgibjyb,Jason Liu,,1,0,0,0,2025,2025,2025,7,10,high,one spelling of the name
+name:javier-garcia-blas-dblpigxceg,Javier García Blas,,1,0,0,0,2013,2013,2013,3,37,high,one spelling of the name
+name:jay-f-lofstead-dblpdexgicd,Jay F. Lofstead,,1,0,0,0,2018,2018,2018,7,9,high,one spelling of the name
+name:jayantha-obeysekera-dblpdfaxdhfi,Jayantha Obeysekera,,1,0,0,0,2025,2025,2025,7,10,high,one spelling of the name
+name:jayden-parker-vap-dblpdbjxaeab,Jayden Parker Vap,,1,0,0,0,2025,2025,2025,2,47,high,one spelling of the name
+name:jeffrey-l-tilson-dblphgxfbfg,Jeffrey L. Tilson,,1,0,0,0,2015,2015,2015,6,14,high,one spelling of the name
+name:jens-sonke-vockler-dblpffxcaa,Jens-Sönke Vöckler,,1,0,0,0,2011,2011,2011,4,23,high,one spelling of the name
+name:jeremy-fischer-dblpbeixbcgf,Jeremy Fischer,,1,0,0,0,2018,2018,2018,5,17,high,one spelling of the name
+name:jesus-carretero-dblpcxjcarretero,Jesus Carretero,,1,0,0,0,2013,2013,2013,3,37,high,one spelling of the name
+name:jesus-montes-dblpbjxgejb,Jesús Montes,,1,0,0,0,2016,2016,2016,4,1,high,one spelling of the name
+name:jiaan-zeng-dblpdcxhaii,Jiaan Zeng,,1,0,0,0,2014,2014,2014,4,5,high,one spelling of the name
+name:jie-li-dblpbhxchad,Jie Li,,1,0,0,0,2010,2010,2010,4,28,high,one spelling of the name
+name:jie-liu-dblpadxcbdeyjg,Jie Liu,,1,0,0,0,2022,2022,2022,6,0,high,one spelling of the name
+name:jie-ren-dblprxjierenybf,Jie Ren,,1,0,0,0,2023,2023,2023,1,51,high,one spelling of the name
+name:jie-ye-dblphcxiidi,Jie Ye,,1,0,0,0,2024,2024,2024,4,0,high,one spelling of the name
+name:jim-pruyne-dblpcixhe,Jim Pruyne,,1,0,0,0,2017,2017,2017,7,0,high,one spelling of the name
+name:jinzhen-wang-dblpbfgxjjdj,Jinzhen Wang,,1,0,0,0,2024,2024,2024,5,18,high,one spelling of the name
+name:joe-mambretti-dblpbcxgia,Joe Mambretti,,1,0,0,0,2010,2010,2010,5,15,high,one spelling of the name
+name:johan-tordsson-dblpadxcfec,Johan Tordsson,,1,0,0,0,2012,2012,2012,3,29,high,one spelling of the name
+name:john-bresnahan-dblpbfxfaea,John Bresnahan,,1,0,0,0,2011,2011,2011,3,2,high,one spelling of the name
+name:john-h-hartman-dblphxjohnhhartman,John H. Hartman,,1,0,0,0,2018,2018,2018,5,16,high,one spelling of the name
+name:john-michael-lowe-dblpbifxbcac,John Michael Lowe,,1,0,0,0,2018,2018,2018,5,17,high,one spelling of the name
+name:jonathan-appavoo-dblpdgxcei,Jonathan Appavoo,,1,0,0,0,2010,2010,2010,8,6,high,one spelling of the name
+name:jose-villeta-dblpbggxbicb,Jose Villeta,,1,0,0,0,2012,2012,2012,2,46,high,one spelling of the name
+name:joao-neto-dblpbhcxfebc,João Neto,,1,0,0,0,2016,2016,2016,2,45,high,one spelling of the name
+name:julio-ibarra-dblpjgxdgeg,Julio Ibarra,,1,0,0,0,2025,2025,2025,7,10,high,one spelling of the name
+name:kai-hwang-dblpifxchgyb,Kai Hwang,,1,0,0,0,2012,2012,2012,2,46,high,one spelling of the name
+name:karl-j-runge-dblphexfhbd,Karl J. Runge,,1,0,0,0,2010,2010,2010,3,1,high,one spelling of the name
+name:karol-kozubal-dblpbidxcgei,Karol Kozubal,,1,0,0,0,2016,2016,2016,3,31,high,one spelling of the name
+name:kary-a-c-s-ocana-dblphfxccig,Kary A. C. S. Ocaña,,1,0,0,0,2013,2013,2013,4,25,high,one spelling of the name
+name:kaveh-razavi-dblpbcbxcgif,Kaveh Razavi,,1,0,0,0,2015,2015,2015,4,20,high,one spelling of the name
+name:kavitha-chandrasekar-dblpbbfxjbbh,Kavitha Chandrasekar,,1,0,0,0,2012,2012,2012,4,5,high,one spelling of the name
+name:ke-wang-dblpbibxcgbdybc,Ke Wang,,1,0,0,0,2015,2015,2015,4,2,high,one spelling of the name
+name:kees-verstoep-dblpcexccjd,Kees Verstoep,,1,0,0,0,2015,2015,2015,4,20,high,one spelling of the name
+name:keith-r-jackson-dblpgexgigd,Keith R. Jackson,,1,0,0,0,2010,2010,2010,3,1,high,one spelling of the name
+name:ken-youens-clark-dblpidxbagh,Ken Youens-Clark,,1,0,0,0,2018,2018,2018,5,16,high,one spelling of the name
+name:kenji-takeda-dblpiaxbgha,Kenji Takeda,,1,0,0,0,2014,2014,2014,4,27,high,one spelling of the name
+name:ketan-maheshwari-dblpjfxhffb,Ketan Maheshwari,,1,0,0,0,2014,2014,2014,6,0,high,one spelling of the name
+name:kevin-p-white-dblpigxdcga,Kevin P. White,,1,0,0,0,2010,2010,2010,5,15,high,one spelling of the name
+name:khawaja-shams-dblpdgxbaija,Khawaja Shams,,1,0,0,0,2011,2011,2011,3,34,high,one spelling of the name
+name:kiavash-bahreini-dblpecxiif,Kiavash Bahreini,,1,0,0,0,2025,2025,2025,7,10,high,one spelling of the name
+name:kristi-morton-dblphaxfagj,Kristi Morton,,1,0,0,0,2011,2011,2011,3,35,high,one spelling of the name
+name:laxmikant-v-kale-dblpkxlaxmikantvkale,Laxmikant V. Kalé,,1,0,0,0,2025,2025,2025,2,38,high,one spelling of the name
+name:lixin-gao-dblpgjxdeiayb,Lixin Gao,,1,0,0,0,2012,2012,2012,3,12,high,one spelling of the name
+name:loic-cudennec-dblphgxgdgh,Loïc Cudennec,,1,0,0,0,2024,2024,2024,3,1,high,one spelling of the name
+name:madhusudhan-govindaraju-dblpacxhadi,Madhusudhan Govindaraju,,1,0,0,0,2013,2013,2013,4,1,high,one spelling of the name
+name:magdalena-balazinska-dblpbxmagdalenabalazinska,Magdalena Balazinska,,1,0,0,0,2011,2011,2011,3,35,high,one spelling of the name
+name:manju-ramesh-dblpcicxibjb,Manju Ramesh,,1,0,0,0,2023,2023,2023,3,13,high,one spelling of the name
+name:margaret-lawson-dblpcaixbiej,Margaret Lawson,,1,0,0,0,2018,2018,2018,7,9,high,one spelling of the name
+name:maria-kihl-dblpgcxbabc,Maria Kihl,,1,0,0,0,2012,2012,2012,3,29,high,one spelling of the name
+name:maria-predescu-dblpdigxjjgb,Maria Predescu,,1,0,0,0,2024,2024,2024,3,30,high,one spelling of the name
+name:marta-mattoso-dblpmxmartalqueirosmattoso,Marta Mattoso,,1,0,0,0,2013,2013,2013,4,25,high,one spelling of the name
+name:maria-s-perez-dblppxmsperezhernandez,María S. Pérez,,1,0,0,0,2016,2016,2016,4,1,high,one spelling of the name
+name:masha-sosonkina-dblpsxmashasosonkina,Masha Sosonkina,,1,0,0,0,2026,2026,2026,1,50,high,one spelling of the name
+name:matei-ripeanu-dblpjdxce,Matei Ripeanu,,1,0,0,0,2014,2014,2014,6,0,high,one spelling of the name
+name:mathias-rudiger,Mathias Rüdiger,,1,0,0,0,2012,2012,2012,3,32,high,one spelling of the name
+name:mathis-valli-dblpdihxafaj,Mathis Valli,,1,0,0,0,2024,2024,2024,3,1,high,one spelling of the name
+name:matias-carrasco-kind-dblpbdjxahii,Matias Carrasco Kind,,1,0,0,0,2018,2018,2018,1,52,high,one spelling of the name
+name:mats-rynge-dblpcbxbahgc,Mats Rynge,,1,0,0,0,2011,2011,2011,4,23,high,one spelling of the name
+name:matteo-mordacchini-dblphbxgebg,Matteo Mordacchini,,1,0,0,0,2025,2025,2025,4,26,high,one spelling of the name
+name:matteo-turilli-dblphbxfgch,Matteo Turilli,,1,0,0,0,2024,2024,2024,2,3,high,one spelling of the name
+name:matthew-bomhoff-dblpbhaxhidi,Matthew Bomhoff,,1,0,0,0,2018,2018,2018,5,16,high,one spelling of the name
+name:matthew-haney-dblpbgexfcib,Matthew Haney,,1,0,0,0,2015,2015,2015,2,2,high,one spelling of the name
+name:matthew-m-champion,Matthew M. Champion,,1,0,0,0,2017,2017,2017,4,22,high,one spelling of the name
+name:matthias-schmidt,Matthias Schmidt,,1,0,0,0,2012,2012,2012,3,32,high,one spelling of the name
+name:miao-yin-dblpbjjxbjic,Miao Yin,,1,0,0,0,2024,2024,2024,5,18,high,one spelling of the name
+name:michael-coughlin-dblpbejxjdab,Michael Coughlin,,1,0,0,0,2022,2022,2022,7,7,high,one spelling of the name
+name:michael-giusti,Michael Giusti,,1,0,0,0,2017,2017,2017,4,19,high,one spelling of the name
+name:michael-wilde-dblpbjxdaag,Michael Wilde,,1,0,0,0,2014,2014,2014,6,0,high,one spelling of the name
+name:michail-giakkoupis-dblpcexjiib,Michail Giakkoupis,,1,0,0,0,2011,2011,2011,3,1,high,one spelling of the name
+name:michal-sabala-dblpfhxdbgb,Michal Sabala,,1,0,0,0,2010,2010,2010,5,15,high,one spelling of the name
+name:milinda-pathirage-dblpidxbabbi,Milinda Pathirage,,1,0,0,0,2012,2012,2012,4,5,high,one spelling of the name
+name:ming-mao-dblpiexeegf,Ming Mao,,1,0,0,0,2010,2010,2010,4,28,high,one spelling of the name
+name:minghai-jiao-dblpbdxgeeg,Minghai Jiao,,1,0,0,0,2014,2014,2014,3,12,high,one spelling of the name
+name:moiz-arif-dblpbjdxijae,Moiz Arif,,1,0,0,0,2023,2023,2023,2,0,high,one spelling of the name
+name:muhammed-saleem-dblpdgdxaebg,Muhammed Saleem,,1,0,0,0,2022,2022,2022,7,7,high,one spelling of the name
+name:murray-stokely-dblpjjxfbcb,Murray Stokely,,1,0,0,0,2012,2012,2012,4,21,high,one spelling of the name
+name:myunghwa-hwang-dblpchxhffa,Myunghwa Hwang,,1,0,0,0,2014,2014,2014,6,2,high,one spelling of the name
+name:narayan-desai-dblpabxgdch,Narayan Desai,,1,0,0,0,2011,2011,2011,9,1,high,one spelling of the name
+name:navraj-chohan-dblpagxecgg,Navraj Chohan,,1,0,0,0,2011,2011,2011,3,34,high,one spelling of the name
+name:nirmal-kumbhare-dblpbidxcfci,Nirmal Kumbhare,,1,0,0,0,2016,2016,2016,6,11,high,one spelling of the name
+name:pablo-llopis-dblpbbjxeedb,Pablo Llopis,,1,0,0,0,2013,2013,2013,3,37,high,one spelling of the name
+name:patrick-m-widener-dblpjexhedg,Patrick M. Widener,,1,0,0,0,2018,2018,2018,7,9,high,one spelling of the name
+name:patrizio-dazzi-dblpdxpatriziodazzi,Patrizio Dazzi,,1,0,0,0,2025,2025,2025,4,26,high,one spelling of the name
+name:paul-brenner-dblpbgbxhjha,Paul Brenner,,1,0,0,0,2017,2017,2017,4,22,high,one spelling of the name
+name:paul-marshall-dblpfcxdibd,Paul Marshall,,1,0,0,0,2013,2013,2013,4,2,high,one spelling of the name
+name:paul-ruth-dblpebxefeb,Paul Ruth,,1,0,0,0,2015,2015,2015,6,14,high,one spelling of the name
+name:paul-watson,Paul Watson,,1,0,0,0,2012,2012,2012,0,58,high,one spelling of the name
+name:peter-m-kogge-dblpdaxgfea,Peter M. Kogge,,1,0,0,0,2025,2025,2025,2,47,high,one spelling of the name
+name:philip-c-harris-dblpcgixbjeh,Philip C. Harris,,1,0,0,0,2022,2022,2022,7,7,high,one spelling of the name
+name:philip-e-davis-dblpcacxghai,Philip E. Davis,,1,0,0,0,2019,2019,2019,6,3,high,one spelling of the name
+name:pierre-matri-dblpbidxcgbh,Pierre Matri,,1,0,0,0,2016,2016,2016,4,1,high,one spelling of the name
+name:pierre-riteau-dblpbaxhgie,Pierre Riteau,,1,0,0,0,2014,2014,2014,6,2,high,one spelling of the name
+name:piotr-t-zbiegel,Piotr T. Zbiegel,,1,0,0,0,2011,2011,2011,9,1,high,one spelling of the name
+name:piyush-mehrotra-dblpddxdfe,Piyush Mehrotra,,1,0,0,0,2012,2012,2012,7,8,high,one spelling of the name
+name:pradeep-gameria-dblpdgdxaadd,Pradeep Gameria,,1,0,0,0,2022,2022,2022,3,13,high,one spelling of the name
+name:pratik-poudel-dblpbdjxjihf,Pratik Poudel,,1,0,0,0,2025,2025,2025,7,10,high,one spelling of the name
+name:qiming-he-dblpebxddja,Qiming He,,1,0,0,0,2010,2010,2010,4,24,high,one spelling of the name
+name:qixin-gao-dblpbehxjeda,Qixin Gao,,1,0,0,0,2012,2012,2012,3,12,high,one spelling of the name
+name:rachana-ananthakrishnan-dblpgbxgaa,Rachana Ananthakrishnan,,1,0,0,0,2017,2017,2017,7,0,high,one spelling of the name
+name:radu-sion-dblpsxradusion,Radu Sion,,1,0,0,0,2013,2013,2013,0,59,high,one spelling of the name
+name:rajesh-kulkarni-dblpbdixbbib,Rajesh Kulkarni,,1,0,0,0,2022,2022,2022,3,13,high,one spelling of the name
+name:reem-shehayib-dblpebfxjahd,Reem Shehayib,,1,0,0,0,2025,2025,2025,2,47,high,one spelling of the name
+name:rekha-singhal-dblpjexeff,Rekha Singhal,,1,0,0,0,2023,2023,2023,3,13,high,one spelling of the name
+name:richard-shane-canon,Richard Shane Canon,,1,0,0,0,2011,2011,2011,9,1,high,one spelling of the name
+name:rick-bradshaw-dblpdbxdbff,Rick Bradshaw,,1,0,0,0,2011,2011,2011,9,1,high,one spelling of the name
+name:robert-hood-dblpaixgfdb,Robert Hood,,1,0,0,0,2012,2012,2012,7,8,high,one spelling of the name
+name:robert-j-fowler-dblpicxdcea,Robert J. Fowler,,1,0,0,0,2015,2015,2015,6,14,high,one spelling of the name
+name:robert-l-grossman-dblpgxrobertlgrossman,Robert L. Grossman,,1,0,0,0,2010,2010,2010,5,15,high,one spelling of the name
+name:robert-ricci-dblpdhxcich,Robert Ricci,,1,0,0,0,2017,2017,2017,2,2,high,one spelling of the name
+name:robert-underwood-dblpbhixgcab,Robert Underwood,,1,0,0,0,2023,2023,2023,1,0,high,one spelling of the name
+name:robert-w-wisniewski-dblpabxgbdh,Robert W. Wisniewski,,1,0,0,0,2010,2010,2010,8,6,high,one spelling of the name
+name:rodrigo-tobar-dblpbjfxgbib,Rodrigo Tobar,,1,0,0,0,2018,2018,2018,2,39,high,one spelling of the name
+name:roger-impey-dblpfgxcbbh,Roger Impey,,1,0,0,0,2013,2013,2013,8,4,high,one spelling of the name
+name:roger-s-barga-dblpbxrogersbarga,Roger S. Barga,,1,0,0,0,2010,2010,2010,2,48,high,one spelling of the name
+name:roland-schwarzkopf-dblpicxcedc,Roland Schwarzkopf,,1,0,0,0,2012,2012,2012,3,32,high,one spelling of the name
+name:rollin-c-thomas-dblpffxgdhd,Rollin C. Thomas,,1,0,0,0,2010,2010,2010,3,1,high,one spelling of the name
+name:ronald-j-desmarais-dblpdhxgdeh,Ronald J. Desmarais,,1,0,0,0,2014,2014,2014,7,4,high,one spelling of the name
+name:rupak-biswas-dblpbhxcfie,Rupak Biswas,,1,0,0,0,2012,2012,2012,7,8,high,one spelling of the name
+name:ryan-chard-dblpbcexcbcc,Ryan Chard,,1,0,0,0,2019,2019,2019,6,0,high,one spelling of the name
+name:sahand-hariri-dblpccaxjbgc,Sahand Hariri,,1,0,0,0,2018,2018,2018,1,52,high,one spelling of the name
+name:salim-hariri-dblpdixccic,Salim Hariri,,1,0,0,0,2016,2016,2016,6,11,high,one spelling of the name
+name:saminda-wijeratne-dblpbfhxhaif,Saminda Wijeratne,,1,0,0,0,2012,2012,2012,4,5,high,one spelling of the name
+name:sanjana-sudarshan-dblpcbbxebga,Sanjana Sudarshan,,1,0,0,0,2018,2018,2018,5,17,high,one spelling of the name
+name:sara-kokkila-schumacher-dblpcfcxcjci,Sara Kokkila Schumacher,,1,0,0,0,2025,2025,2025,2,38,high,one spelling of the name
+name:scott-campbell-dblphhxecdd,Scott Campbell,,1,0,0,0,2011,2011,2011,9,1,high,one spelling of the name
+name:scott-levy-dblpbdcxbhbd,Scott Levy,,1,0,0,0,2018,2018,2018,7,9,high,one spelling of the name
+name:shaowen-wang-dblpahxifcyb,Shaowen Wang,,1,0,0,0,2014,2014,2014,6,2,high,one spelling of the name
+name:shashikant-ilager-dblpbjcxfgif,Shashikant Ilager,,1,0,0,0,2024,2024,2024,3,36,high,one spelling of the name
+name:shujia-zhou-dblpgjxfdh,Shujia Zhou,,1,0,0,0,2010,2010,2010,4,24,high,one spelling of the name
+name:shyamali-mukherjee-dblpcaixbjcg,Shyamali Mukherjee,,1,0,0,0,2018,2018,2018,7,9,high,one spelling of the name
+name:sian-jin-dblpbhjxccig,Sian Jin,,1,0,0,0,2024,2024,2024,5,18,high,one spelling of the name
+name:sidi-mohammed-kaddour-dblpdabxcbfb,Sidi Mohammed Kaddour,,1,0,0,0,2024,2024,2024,3,36,high,one spelling of the name
+name:simon-caton-dblpdfxbae,Simon Caton,,1,0,0,0,2019,2019,2019,6,0,high,one spelling of the name
+name:stefania-costache-dblpcxstefaniacostacheyc,Stefania Costache,,1,0,0,0,2015,2015,2015,4,20,high,one spelling of the name
+name:stephen-rosen-dblpbcgxcagf,Stephen Rosen,,1,0,0,0,2017,2017,2017,7,0,high,one spelling of the name
+name:steve-heistand-dblpbcaxbidh,Steve Heistand,,1,0,0,0,2012,2012,2012,7,8,high,one spelling of the name
+name:steve-tuecke,Steve Tuecke,,1,0,0,0,2017,2017,2017,7,0,high,one spelling of the name
+name:steven-timm-dblpdixjcbg,Steven Timm,,1,0,0,0,2015,2015,2015,5,2,high,one spelling of the name
+name:subhash-saini-dblpeaxidc,Subhash Saini,,1,0,0,0,2012,2012,2012,7,8,high,one spelling of the name
+name:susan-coghlan-dblpcaxcidb,Susan Coghlan,,1,0,0,0,2011,2011,2011,9,1,high,one spelling of the name
+name:svetlozar-nestorov-dblpnxsvetlozarnestorov,Svetlozar Nestorov,,1,0,0,0,2010,2010,2010,2,0,high,one spelling of the name
+name:tevfik-kosar-dblpcjxdadg,Tevfik Kosar,,1,0,0,0,2013,2013,2013,3,33,high,one spelling of the name
+name:thilo-kielmann-dblpkxthilokielmann,Thilo Kielmann,,1,0,0,0,2015,2015,2015,4,20,high,one spelling of the name
+name:tim-freeman,Tim Freeman,,1,0,0,0,2011,2011,2011,3,2,high,one spelling of the name
+name:tina-declerck-dblpcbixbigg,Tina Declerck,,1,0,0,0,2011,2011,2011,9,1,high,one spelling of the name
+name:todd-kordenbrock-dblpcaxghjd,Todd Kordenbrock,,1,0,0,0,2018,2018,2018,7,9,high,one spelling of the name
+name:tom-mcglynn-dblpiexjig,Tom McGlynn,,1,0,0,0,2010,2010,2010,4,24,high,one spelling of the name
+name:tonglin-li-dblpfixbbcaf,Tonglin Li,,1,0,0,0,2015,2015,2015,4,2,high,one spelling of the name
+name:udo-steinberg-dblpgbxddbi,Udo Steinberg,,1,0,0,0,2010,2010,2010,8,6,high,one spelling of the name
+name:vianney-rancurel-dblpbfhxcchh,Vianney Rancurel,,1,0,0,0,2016,2016,2016,2,45,high,one spelling of the name
+name:victor-m-zavala-dblpgfxigi,Victor M. Zavala,,1,0,0,0,2014,2014,2014,6,0,high,one spelling of the name
+name:viktor-k-prasanna-dblppxviktorkprasanna,Viktor K. Prasanna,,1,0,0,0,2011,2011,2011,3,1,high,one spelling of the name
+name:vinh-tao-dblpbfhxccjc,Vinh Tao,,1,0,0,0,2016,2016,2016,2,45,high,one spelling of the name
+name:vishaka-balasubramanian-sekar,Vishaka Balasubramanian Sekar,,1,0,0,0,2017,2017,2017,4,19,high,one spelling of the name
+name:vitor-viana-dblpfjxbaaij,Vitor Viana,,1,0,0,0,2013,2013,2013,4,25,high,one spelling of the name
+name:volkmar-uhlig-dblpdhxfbei,Volkmar Uhlig,,1,0,0,0,2010,2010,2010,8,6,high,one spelling of the name
+name:vrushali-patil,Vrushali Patil,,1,0,0,0,2017,2017,2017,4,19,high,one spelling of the name
+name:wayne-podiama-dblpfbxdjdi,Wayne Podiama,,1,0,0,0,2013,2013,2013,8,4,high,one spelling of the name
+name:wei-lu-dblpjixggbd,Wei Lu,,1,0,0,0,2010,2010,2010,2,48,high,one spelling of the name
+name:wei-niu-dblpgixiciyc,Wei Niu,,1,0,0,0,2024,2024,2024,5,18,high,one spelling of the name
+name:wei-shi-dblpeexeaggyb,Wei Shi,,1,0,0,0,2015,2015,2015,2,44,high,one spelling of the name
+name:wenming-yi-dblpdjxhije,Wenming Yi,,1,0,0,0,2014,2014,2014,4,27,high,one spelling of the name
+name:wenqi-jia-dblpcfexicbgyd,Wenqi Jia,,1,0,0,0,2024,2024,2024,5,18,high,one spelling of the name
+name:wenqian-dong-dblpbjexbebdyb,Wenqian Dong,,1,0,0,0,2023,2023,2023,1,51,high,one spelling of the name
+name:william-benoit-dblpdgcxjiih,William Benoit,,1,0,0,0,2022,2022,2022,7,7,high,one spelling of the name
+name:wubin-li-dblpecxfcai,Wubin Li,,1,0,0,0,2016,2016,2016,3,31,high,one spelling of the name
+name:xu-yang-dblpgdxbfdeyj,Xu Yang,,1,0,0,0,2015,2015,2015,5,2,high,one spelling of the name
+name:yaakoub-el-khamra-dblpagxbjce,Yaakoub El Khamra,,1,0,0,0,2010,2010,2010,3,3,high,one spelling of the name
+name:yadu-n-babuji-dblpbiixfjca,Yadu N. Babuji,,1,0,0,0,2017,2017,2017,2,0,high,one spelling of the name
+name:yan-liu-dblplxyanliuj,Yan Liu,,1,0,0,0,2014,2014,2014,6,2,high,one spelling of the name
+name:yang-wang-dblpwxyangwangg,Yang Wang,,1,0,0,0,2015,2015,2015,2,44,high,one spelling of the name
+name:yizhao-gao-dblpbdcxhgcjyb,Yizhao Gao,,1,0,0,0,2014,2014,2014,6,2,high,one spelling of the name
+name:yoonhee-kim-dblpdbxgbhh,Yoonhee Kim,,1,0,0,0,2014,2014,2014,1,53,high,one spelling of the name
+name:yosuke-oyama-dblpbjexhfai,Yosuke Oyama,,1,0,0,0,2023,2023,2023,2,41,high,one spelling of the name
+name:younsun-ahn-dblpbfbxffcj,Younsun Ahn,,1,0,0,0,2014,2014,2014,1,53,high,one spelling of the name
+name:yubo-qin-dblpcdgxeabc,Yubo Qin,,1,0,0,0,2019,2019,2019,6,3,high,one spelling of the name
+name:yuepeng-li-dblpcddxjbjj,Yuepeng Li,,1,0,0,0,2025,2025,2025,7,10,high,one spelling of the name
+name:yufeng-xin-dblpdaxjhb,Yufeng Xin,,1,0,0,0,2015,2015,2015,6,14,high,one spelling of the name
+name:yunhong-gu-dblpidxgfce,Yunhong Gu,,1,0,0,0,2010,2010,2010,5,15,high,one spelling of the name
+name:zach-hill-dblpahxbjda,Zach Hill,,1,0,0,0,2010,2010,2010,4,28,high,one spelling of the name
+name:zhe-wang-dblphfxdbfiyfj,Zhe Wang,,1,0,0,0,2019,2019,2019,6,3,high,one spelling of the name
+name:zhengchun-liu-dblpbdixieie,Zhengchun Liu,,1,0,0,0,2022,2022,2022,6,0,high,one spelling of the name
+name:zhimin-yao-dblpbddxifcj,Zhimin Yao,,1,0,0,0,2013,2013,2013,2,40,high,one spelling of the name
+name:zhou-zhao,Zhou Zhao,,1,0,0,0,2012,2012,2012,2,46,high,one spelling of the name
+name:kento-sato-dblphbxdagj,Kento Sato,,0,0,0,1,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:michela-taufer-dblpfcxeade,Michela Taufer,,0,0,1,0,2016,2016,2016,0,-1,medium,"speaker or session chair only, known by name"
+name:osamu-tatebe-dblpfbxdiac,Osamu Tatebe,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"

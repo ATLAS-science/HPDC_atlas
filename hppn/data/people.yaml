@@ -1,0 +1,43 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alban-bourge-dblpbfixibfd, dblp: "158/8153"}
+  - {id: name:alysson-feitoza-santos-dblpjbxbaiaa, dblp: "91/10800"}
+  - {id: name:andre-beliveau-dblpcacxcjgc, dblp: "202/2962"}
+  - {id: name:andrew-w-moore-dblpjfxcchjyc, dblp: "95/2279-2"}
+  - {id: name:bingdong-li-dblpjgxjffg, dblp: "96/9556"}
+  - {id: name:carla-raffaelli-dblpdixbfba, dblp: "38/1510"}
+  - {id: name:christian-callegari-dblpecxddca, dblp: "42/3320"}
+  - {id: name:djamel-fawzi-hadj-sadok-dblpsxdjamelsadok, dblp: "s/DjamelSadok"}
+  - {id: name:gaia-leli-dblpbgbxcegc, dblp: "161/2462"}
+  - {id: name:george-bebis-dblpdixgcab, dblp: "38/6201"}
+  - {id: name:geza-szabo-dblpihxbief, dblp: "87/1845"}
+  - {id: name:gianni-antichi-dblpaaxejei, dblp: "00/4948"}
+  - {id: name:hicham-bougdal-dblpcbexjjhj, dblp: "214/9979"}
+  - {id: name:jeff-springer-dblpbcixdchi, dblp: "128/3278"}
+  - {id: name:manuel-aranaz-padron-dblpcbexjjhe, dblp: "214/9974"}
+  - {id: name:matthieu-arzel-dblpbgxbdjj, dblp: "16/1399"}
+  - {id: name:mehmet-hadi-gunes-dblpbaxbada, dblp: "10/1030"}
+  - {id: name:muhammad-shahbaz-dblphdxgjebyb, dblp: "73/6941-1"}
+  - {id: name:normand-belanger-dblpgbxgfge, dblp: "61/6564"}
+  - {id: name:omar-cherkaoui-dblpcdxgfig, dblp: "23/6586"}
+  - {id: name:petronio-gomes-lopes-junior-dblpcbexjjhg, dblp: "214/9976"}
+  - {id: name:sandrine-vaton-dblpggxjec, dblp: "66/942"}
+  - {id: name:stefano-giordano-dblpiaxghii, dblp: "80/6788"}
+  - {id: name:stenio-flavio-de-lacerda-fernandes-dblpajxghij, dblp: "09/6789"}
+  - {id: name:thiago-pereira-de-brito-vieira-dblpcbexjjhf, dblp: "214/9975"}
+  - {id: name:thibaut-stimpfling-dblpcacxcjda, dblp: "202/2930"}
+  - {id: name:tristan-groleat-dblpeaxjjia, dblp: "40/9980"}
+  - {id: name:vinicius-cardoso-garcia-dblpgxviniciuscardosogarcia, dblp: "g/ViniciusCardosoGarcia"}
+  - {id: name:walter-cerroni-dblpchxedic, dblp: "27/4382"}
+  - {id: name:yannick-le-balch-dblpcbexjjhh, dblp: "214/9977"}
+  - {id: name:yvon-savaria-dblpsxyvonsavaria, dblp: "s/YvonSavaria"}

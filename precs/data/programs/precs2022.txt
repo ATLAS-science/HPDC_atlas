@@ -1,0 +1,8 @@
+# P-RECS 2022 (workshop no. 5), held with HPDC 2022
+# source: https://api.crossref.org/works (the ACM records of the proceedings, DOI 10.1145/3526062; read 2026-12-20). dblp does not list this book.
+# Authors are joined to dblp by their full name where dblp has exactly one person of that name; the others are written by name only.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Taking the Pulse on the Reproducibility of Computational Research | Vicky Rampin {Vicky Rampin Dblpbibxjhcb}; Limor Peer {Limor Peer Dblpbcjxaccd}
+Expanding the Scope of Artifact Evaluation at HPC Conferences: Experience of SC21 | Tanu Malik {Tanu Malik Dblpmxtanumalik}; Anjo Vahldiek-Oberwagner {Anjo Vahldiek-Oberwagner Dblpbgbxabgb}; Ivo Jimenez {Ivo Jimenez Dblpbhxeifi}; Carlos Maltzahn {Carlos Maltzahn Dblpidxcbde}
+Reproducible Experiments for Internet Systems | Frank Cangialosi {Frank Cangialosi Dblpbgjxiiaj}; Akshay Narayan
+Managing Randomness to Enable Reproducible Machine Learning | Hana Ahmed {Hana Ahmed Dblpcigxhfhb}; Jay Lofstead {Jay Lofstead Dblpefaxibjd}

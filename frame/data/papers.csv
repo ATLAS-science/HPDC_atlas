@@ -1,0 +1,38 @@
+edition,year,kind,title,people,session,programme
+1,2021,paper,Filling the Gap between Scientific Research on Artificial Intelligence and Industry 4.0 Need,Daniele Mazzei,,frame2021.txt
+1,2021,paper,Latency Preserving Self-optimizing Placement at the Edge,Luca Ferrucci; Matteo Mordacchini; Massimo Coppola; Emanuele Carlini; Hanna Kavalionak; Patrizio Dazzi,,frame2021.txt
+1,2021,paper,Inter-operability and Orchestration in Heterogeneous Cloud/Edge Resources: The ACCORDION Vision,Ioannis Korontanis; Konstantinos Tserpes; Maria Pateraki; Lorenzo Blasi; John Violos; Ferran Diego; Eduard Marin; Nicolas Kourtellis; Massimo Coppola; Emanuele Carlini; Zbyszek Ledwon; Przemyslaw Tarkowski; Thomas Loven; Yago González Rozas; Mike Kentros; Michael Dodis; Patrizio Dazzi,,frame2021.txt
+1,2021,paper,AI-Based Container Orchestration for Federated Cloud Environments,Yodit Gebrealif; Mohammed Mubarkoot; Jörn Altmann; Bernhard Egger,,frame2021.txt
+1,2021,paper,Towards a Federated Learning Approach for Privacy-aware Analysis of Semantically Enriched Mobility Data,Zaineb Chelly Dagdia; Chiara Renso; Karine Zeitouni; Nazim Agoulmine,,frame2021.txt
+1,2021,paper,A Methodological Perspective on Lawful Internet Surveillance,Massimo Coppola; Mauro Iacono; Mauro Migliardi; Francesco Palmieri,,frame2021.txt
+1,2021,paper,An Osmotic Ecosystem for Data Streaming Applications in Smart Cities,Emanuele Carlini; Lorenzo Carnevale; Massimo Coppola; Patrizio Dazzi; Gabriele Mencagli; Domenico Talia; Massimo Villari,,frame2021.txt
+1,2021,paper,Collaborative Visual Environments for Evidence Taking in Digital Justice: A Design Concept,Ugo Erra; Nicola Capece; Nicola Lettieri; Ernesto Fabiani; Francesco Banterle; Paolo Cignoni; Patrizio Dazzi; Jacopo Aleotti; Riccardo Monica,,frame2021.txt
+1,2021,paper,Cloud and Data Federation in MobiDataLab,Emanuele Carlini; Patrizio Dazzi; Francesco Lettich; Raffaele Perego; Chiara Renso,,frame2021.txt
+1,2021,paper,Data Science Workflows for the Cloud/Edge Computing Continuum,Valerio Grossi; Roberto Trasarti; Patrizio Dazzi,,frame2021.txt
+2,2022,paper,Streaming 3D Content,Federico Ponchio,,frame2022.txt
+2,2022,paper,WebAssembly as a Common Layer for the Cloud-edge Continuum,Jämes Ménétrey; Marcelo Pasin; Pascal Felber; Valerio Schiavoni,,frame2022.txt
+2,2022,paper,Towards a Distributed Storage Framework for Edge Computing Infrastructures,Antonios Makris; Evangelos Psomakelis; Theodoros Theodoropoulos; Konstantinos Tserpes,,frame2022.txt
+2,2022,paper,A Minicloud Specification Enabling the Federation of Heterogeneous Edge Resources for Latency Sensitive Applications' Requirements,Lorenzo Blasi; Andrea Toro; Marco Di Girolamo; Konstantinos Tserpes,,frame2022.txt
+2,2022,paper,An Automated Pipeline for Advanced Fault Tolerance in Edge Computing Infrastructures,Theodoros Theodoropoulos; Antonios Makris; John Violos; Konstantinos Tserpes,,frame2022.txt
+2,2022,paper,Network Measurements with Function-as-a-Service for Distributed Low-latency Edge Applications,Emanuele Carlini; Hanna Kavalionak; Patrizio Dazzi; Luca Ferrucci; Massimo Coppola; Matteo Mordacchini,,frame2022.txt
+2,2022,paper,A Mathematical Model for Latency Constrained Self-Organizing Application Placement in the Edge,Matteo Mordacchini; Emanuele Carlini; Patrizio Dazzi,,frame2022.txt
+2,2022,paper,A Novel Approach to Distributed Model Aggregation using Apache Kafka,Saira Bano; Emanuele Carlini; Pietro Cassarà; Massimo Coppola; Patrizio Dazzi; Alberto Gotta,,frame2022.txt
+2,2022,paper,CoTree: Region-free and Decentralized Edge Server Cooperation,Ning Li; Xin Yuan; Zhaoxin Zhang,,frame2022.txt
+3,2023,paper,An Intelligent Continuum for Intelligent Applications,Patrizio Dazzi,,frame2023.txt
+3,2023,paper,DATA7: A Dataset for Assessing Resource and Application Management Solutions at the Edge,Emanuele Carlini; Massimo Coppola; Patrizio Dazzi; Luca Ferrucci; Hanna Kavalionak; Matteo Mordacchini,,frame2023.txt
+3,2023,paper,Multi-Agent Deep Reinforcement Learning for Weighted Multi-Path Routing,Theodoros Theodoropoulos; Dimitrios Kafetzis; John Violos; Antonios Makris; Konstantinos Tserpes,,frame2023.txt
+3,2023,paper,Real-time Monitoring and Analysis of Edge and Cloud Resources,Ioannis Korontanis; Antonios Makris; Theodoros Theodoropoulos; Konstantinos Tserpes,,frame2023.txt
+3,2023,paper,Simulating FaaS Orchestrations In The Cloud-Edge Continuum,Alessio Matricardi; Alessandro Bocci; Stefano Forti; Antonio Brogi,,frame2023.txt
+3,2023,paper,Contention-aware Performance Modeling for Heterogeneous Edge and Cloud Systems,Ismet Dagli; Andrew Depke; Andrew Mueller; Md Sahil Hassan; Ali Akoglu; Mehmet Esat Belviranli,,frame2023.txt
+3,2023,paper,Innovation Potential of the ACCORDION Platform,Emanuele Carlini; Patrizio Dazzi; Konstantinos Tserpes; Lorenzo Blasi; Marco Di Girolamo; Dariusz Dober,,frame2023.txt
+3,2023,paper,TEACHING: A Computing Toolkit for Building Efficient Autonomous appliCations Leveraging Humanistic INtelliGence,Davide Bacciu; Konstantinos Tserpes; Massimo Coppola; Georg Macher; Claudio Gallicchio; Omar Veledar; Anna Maria Anaxagorou; Patrizio Dazzi,,frame2023.txt
+3,2023,paper,EDGELESS Project: On the Road to Serverless Edge AI,Claudio Cicconetti; Emanuele Carlini; Antonio Paradell,,frame2023.txt
+4,2024,paper,OUTFIT: Crowdsourced Data Feeding Noise Maps in Digital Twins,Elena Ascari; Mauro Cerchiai; Pasquale Gorrasi; Antonella Longo; Gabriele Mencagli; Francesca Miccoli; Marco Zappatore,,frame2024.txt
+4,2024,paper,"Towards enabling observability of energy demand, with NEST",Alessandro Bocci; Antonio Brogi; Gianpaolo Cugola; Stefano Forti; Luca Mottola; Virginia Pilloni; Sabrina Romano; Jacopo Soldani; Elio Usai,,frame2024.txt
+4,2024,paper,Towards Energy-Aware Execution and Offloading of Serverless Functions,Cecilia Calavaro; Gabriele Russo Russo; Martina Salvati; Valeria Cardellini; Francesco Lo Presti,,frame2024.txt
+4,2024,paper,Urgent Edge Computing,Patrizio Dazzi; Luca Ferrucci; Marco Danelutto; Konstantinos Tserpes; Antonios Makris; Theodoros Theodoropoulos; Jacopo Massa; Emanuele Carlini; Matteo Mordacchini,,frame2024.txt
+4,2024,paper,Encoding Consistency: Optimizing Self-Driving Reliability With Real-Time Speed Data,William Fowler; Alicia Esquivel Morel; Kate Keahey,,frame2024.txt
+4,2024,paper,Striking Trade-off Between High Performance and Energy Efficiency in an Edge Computing Application for Detecting Floating Plastic Debris,Marco Lapegna; Giuliano Laccetti; Raffaele Montella; Diego Romano,,frame2024.txt
+4,2024,paper,Optimizing Resource Allocation in the Edge: A Minimum Weighted Vertex Cover Approach,Antonios Makris; Emmanouil Maragkoudakis; Ioannis Kontopoulos; Theodoros Theodoropoulos; Ioannis Korontanis; Emanuele Carlini; Matteo Mordacchini; Patrizio Dazzi; Theodora A. Varvarigou,,frame2024.txt
+4,2024,paper,Reactive Autoscaling of Kubernetes Nodes,Tarek Menouer; Christophe Cérin; Patrice Darmon,,frame2024.txt
+4,2024,paper,"Towards Sustainable Deployment of Microservices over the Cloud-IoT Continuum, with FREEDA",Jacopo Soldani; Roberto Amadini; Antonio Brogi; Stefano Forti; Saverio Giallorenzo; Pierluigi Plebani; Monica Vitali; Gianluigi Zavattaro,,frame2024.txt

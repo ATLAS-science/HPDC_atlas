@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,programme
+1,2021,paper,SLA-aware Workload Scheduling Using Hybrid Cloud Services,Dheeraj Chahal; Surya Chaitanya Palepu; Mayank Mishra; Rekha Singhal,,hips2021.txt
+1,2021,paper,"Apollo: Modular and Distributed Runtime System for Serverless Function Compositions on Cloud, Edge, and IoT Resources",Fedor Smirnov; Behnaz Pourmohseni; Thomas Fahringer,,hips2021.txt
+1,2021,paper,Expanding Cost-Aware Function Execution with Multidimensional Notions of Cost,Matt Baughman; Rohan Kumar; Ian T. Foster; Kyle Chard,,hips2021.txt
+1,2021,paper,Distributed Parallel Analysis Engine for High Energy Physics Using AWS Lambda,Jacek Kusnierz; Maciej Malawski; Vincenzo Eduardo Padulano; Enric Tejedor Saavedra; Pedro Alonso-Jordá,,hips2021.txt
+1,2021,paper,Efficient GPU Sharing for Serverless Workflows,Klaus Satzke; Istemi Ekin Akkus; Ruichuan Chen; Ivica Rimac; Manuel Stein; Andre Beck; Paarijaat Aditya; Manohar Vanga; Volker Hilt,,hips2021.txt
+1,2021,paper,Motivating High Performance Serverless Workloads,Hai Duc Nguyen; Zhifei Yang; Andrew A. Chien,,hips2021.txt
+1,2021,paper,Towards a Serverless Bioinformatics Cyberinfrastructure Pipeline,Shunyu David Yao; Muhammad Ali Gulzar; Liqing Zhang; Ali Raza Butt,,hips2021.txt
+2,2022,paper,Bringing Serverless Computing to the HPC Community,Devesh Tiwari,,hips2022.txt
+2,2022,paper,Benchmarking the Data Layer Across Serverless Platforms,Surya Chaitanya Palepu; Dheeraj Chahal; Manju Ramesh; Rekha Singhal,,hips2022.txt
+2,2022,paper,PONCHO: Dynamic Package Synthesis for Distributed and Serverless Python Applications,Barry Sly-Delgado; Nick Locascio; David Simonetti; Brett Wiseman; Ben Tovar; Douglas Thain,,hips2022.txt
+2,2022,paper,Scalable and Cost-effective Serverless Architecture for Information Extraction Workflows,Dheeraj Chahal; Surya Chaitanya Palepu; Rekha Singhal,,hips2022.txt
+2,2022,paper,Enabling Stateful Functions for Stream Processing in the Programmable Data Plane,Sabra Ossen; Lucas R. B. Brasilino; Luke Dalessandro; Martin Swany,,hips2022.txt

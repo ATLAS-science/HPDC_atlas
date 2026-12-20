@@ -1,0 +1,7 @@
+# PFSW 2014 (workshop no. 1), held with HPDC 2014
+# source: https://dblp.org/ (conf/hpdc/2014psfw; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Rethinking the application-database interface | Alvin Cheung {Alvin Cheung Dblpbgxejbf}
+Creating a programmable object storage stack | Orko Momin {Orko Momin Dblpbdjxeihf}; Cengiz Karakoyunlu {Cengiz Karakoyunlu Dblpbcaxchch}; Michael T. Runde {Michael T. Runde Dblpbbgxjfji}; John A. Chandy {John A. Chandy Dblpcxjohnachandy}
+Building an extensible file system via policy-based data management | Hao Xu {Hao Xu Dblpedxgaaiyg}; Jewel H. Ward {Jewel H. Ward Dblpwxjewelhward}; Mike C. Conway {Mike C. Conway Dblpbdixicdc}; Arcot Rajasekar {Arcot Rajasekar Dblphaxbfji}; Reagan W. Moore {Reagan W. Moore Dblpmxreaganmoore}
+QoS-aware storage virtualization for cloud file systems | Christoph Kleineweber {Christoph Kleineweber Dblpdfxjdhi}; Alexander Reinefeld {Alexander Reinefeld Dblpddxcjae}; Thorsten Schütt {Thorsten Schütt Dblpcfxecce}

@@ -1,0 +1,15 @@
+# FlexScience 2010 (workshop no. 1), held with HPDC 2010
+# source: https://dblp.org/ (conf/hpdc/2010; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# The papers are printed in the HPDC 2010 book; the workshop part was found by its pages, read against the workshop programme (see tools/import_workshops.py).
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Early observations on the performance of Windows Azure | Zach Hill {Zach Hill Dblpahxbjda}; Jie Li {Jie Li Dblpbhxchad}; Ming Mao {Ming Mao Dblpiexeegf}; Arkaitz Ruiz-Alvarez {Arkaitz Ruiz-Alvarez Dblpffxiae}; Marty Humphrey {Marty Humphrey Dblphxmartyhumphrey}
+An overview of the Open Science Data Cloud | Robert L. Grossman {Robert L. Grossman Dblpgxrobertlgrossman}; Yunhong Gu {Yunhong Gu Dblpidxgfce}; Joe Mambretti {Joe Mambretti Dblpbcxgia}; Michal Sabala {Michal Sabala Dblpfhxdbgb}; Alexander S. Szalay {Alexander S. Szalay Dblpsxalexandersszalay}; Kevin P. White {Kevin P. White Dblpigxdcga}
+Providing a cloud network infrastructure on a supercomputer | Jonathan Appavoo {Jonathan Appavoo Dblpdgxcei}; Amos Waterland {Amos Waterland Dblpbfxbjgg}; Dilma Da Silva {Dilma Da Silva Dblpadxgegd}; Volkmar Uhlig {Volkmar Uhlig Dblpdhxfbei}; Bryan S. Rosenburg {Bryan S. Rosenburg Dblpfexhaba}; Eric Van Hensbergen {Eric Van Hensbergen Dblpjbxhch}; Jan Stoess {Jan Stoess Dblpfcxfada}; Robert W. Wisniewski {Robert W. Wisniewski Dblpabxgbdh}; Udo Steinberg {Udo Steinberg Dblpgbxddbi}
+Case study for running HPC applications in public clouds | Qiming He {Qiming He Dblpebxddja}; Shujia Zhou {Shujia Zhou Dblpgjxfdh}; Ben Kobler {Ben Kobler Dblpacxedjf}; Daniel C. Duffy {Daniel C. Duffy Dblpidxddje}; Tom McGlynn {Tom McGlynn Dblpiexjig}
+Exploring application and infrastructure adaptation on hybrid grid-cloud infrastructure | Hyunjoo Kim {Hyunjoo Kim Dblpaixfaig}; Yaakoub El Khamra {Yaakoub El Khamra Dblpagxbjce}; Shantenu Jha {Shantenu Jha Dblpfcxeeah}; Manish Parashar {Manish Parashar Dblppxmanishparashar}
+AzureBlast: a case study of developing science applications on the cloud | Wei Lu {Wei Lu Dblpjixggbd}; Jared Jackson {Jared Jackson Dblpjixjed}; Roger S. Barga {Roger S. Barga Dblpbxrogersbarga}
+Seeking supernovae in the clouds: a performance study | Keith R. Jackson {Keith R. Jackson Dblpgexgigd}; Lavanya Ramakrishnan {Lavanya Ramakrishnan Dblpiaxbgja}; Karl J. Runge {Karl J. Runge Dblphexfhbd}; Rollin C. Thomas {Rollin C. Thomas Dblpffxgdhd}
+Migrating a (large) science database to the cloud | Ani Thakar {Ani Thakar Dblptxanithakar}; Alexander S. Szalay {Alexander S. Szalay Dblpsxalexandersszalay}
+Reshaping text data for efficient processing on Amazon EC2 | Gabriela Turcu {Gabriela Turcu Dblpcixfdgf}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Svetlozar Nestorov {Svetlozar Nestorov Dblpnxsvetlozarnestorov}
+Comparison of resource platform selection approaches for scientific workflows | Yogesh L. Simmhan {Yogesh L. Simmhan Dblpsxyogeshsimmhan}; Lavanya Ramakrishnan {Lavanya Ramakrishnan Dblpiaxbgja}
+A perspective on scientific cloud computing | Craig A. Lee {Craig A. Lee Dblpijxcche}

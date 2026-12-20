@@ -1,0 +1,4 @@
+edition,year,kind,title,people,session,programme
+1,2024,paper,Analysis and Evaluation of Load Management Strategies in a Decentralized FaaS Environment: A Simulation-Based Framework,Federica Filippini; Nicolas Calmi; Luca Cavenaghi; Emanuele Petriglia; Marco Savi; Michele Ciavotta,,seated2024.txt
+1,2024,paper,Live Migration of Multi-Container Kubernetes Pods in Multi-Cluster Serverless Edge Systems,Leonardo Poggiani; Carlo Puliafito; Antonio Virdis; Enzo Mingozzi,,seated2024.txt
+1,2024,paper,Comparing Actor-Critic and Neuroevolution Approaches for Traffic Offloading in FaaS-powered Edge Systems,Emanuele Petriglia; Federica Filippini; Giacomo Pracucci; Marco Savi; Michele Ciavotta,,seated2024.txt

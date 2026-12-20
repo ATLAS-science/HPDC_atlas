@@ -1,0 +1,12 @@
+# FlexScience 2011 (workshop no. 2), held with HPDC 2011
+# source: https://api.crossref.org/works (the ACM records of the proceedings, DOI 10.1145/1996109; read 2026-12-20). dblp does not list this book.
+# Authors are joined to dblp by their full name where dblp has exactly one person of that name; the others are written by name only.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+The case for being lazy: how to leverage lazy evaluation in MapReduce | Kristi Morton {Kristi Morton Dblphaxfagj}; Magdalena Balazinska {Magdalena Balazinska Dblpbxmagdalenabalazinska}; Dan Grossman {Dan Grossman Dblpgxdangrossman}; Christopher Olston {Christopher Olston Dblpoxchristopherolston}
+Cloud resource usage: extreme distributions invalidating traditional capacity planning models | Charles Z. Loboz
+Experiences using cloud computing for a scientific workflow application | Jens-Sönke Vöckler {Jens-Sönke Vöckler Dblpffxcaa}; Gideon Juve {Gideon Juve Dblpdaxhffe}; Ewa Deelman {Ewa Deelman Dblpdxewadeelman}; Mats Rynge {Mats Rynge Dblpcbxbahgc}; Bruce Berriman
+Cumulus: an open source storage cloud for science | John Bresnahan {John Bresnahan Dblpbfxfaea}; Kate Keahey {Kate Keahey Dblpkxkatarzynakeahey}; David LaBissoniere; Tim Freeman
+Adaptive rate stream processing for smart grid applications on clouds | Yogesh Simmhan {Yogesh L. Simmhan Dblpsxyogeshsimmhan}; Baohua Cao {Baohua Cao Dblpjaxgidj}; Michail Giakkoupis {Michail Giakkoupis Dblpcexjiib}; Viktor K. Prasanna {Viktor K. Prasanna Dblppxviktorkprasanna}
+An automated approach to cloud storage service selection | Arkaitz Ruiz-Alvarez {Arkaitz Ruiz-Alvarez Dblpffxiae}; Marty Humphrey {Marty Humphrey Dblphxmartyhumphrey}
+Magellan: experiences from a science cloud | Lavanya Ramakrishnan {Lavanya Ramakrishnan Dblpiaxbgja}; Piotr T. Zbiegel; Scott Campbell {Scott Campbell Dblphhxecdd}; Rick Bradshaw {Rick Bradshaw Dblpdbxdbff}; Richard Shane Canon; Susan Coghlan {Susan Coghlan Dblpcaxcidb}; Iwona Sakrejda {Iwona Sakrejda Dblpbcaxajbd}; Narayan Desai {Narayan Desai Dblpabxgdch}; Tina Declerck {Tina Declerck Dblpcbixbigg}; Anping Liu {Anping Liu Dblphgxfdeb}
+Neptune: a domain specific language for deploying hpc software on cloud platforms | Chris Bunch {Chris Bunch Dblpcfxifcd}; Navraj Chohan {Navraj Chohan Dblpagxecgg}; Chandra Krintz {Chandra Krintz Dblpihxbdbb}; Khawaja Shams {Khawaja Shams Dblpdgxbaija}

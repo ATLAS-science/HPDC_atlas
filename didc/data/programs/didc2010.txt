@@ -1,0 +1,12 @@
+# DIDC 2010 (workshop no. 3), held with HPDC 2010
+# source: https://dblp.org/ (conf/hpdc/2010; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# The papers are printed in the HPDC 2010 book; the workshop part was found by its pages, read against the workshop programme (see tools/import_workshops.py).
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Characterising a grid site's traffic | Tiejun Ma {Tiejun Ma Dblpgbxdieg}; Yehia El-khatib {Yehia El-khatib Dblpccxbabh}; Michael Mackay {Michael Mackay Dblpccxdhdcyb}; Christopher Edwards {Christopher Edwards Dblpfexiig}
+A data transfer framework for large-scale science experiments | Wantao Liu {Wantao Liu Dblpcgxceci}; Brian Tieman {Brian Tieman Dblpchxbjgj}; Rajkumar Kettimuthu {Rajkumar Kettimuthu Dblpjdxhfg}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}
+Towards optimising distributed data streaming graphs using parallel streams | Chee Sun Liew {Chee Sun Liew Dblpgdxiebj}; Malcolm P. Atkinson {Malcolm P. Atkinson Dblpaxmalcolmpatkinson}; Jano I. van Hemert {Jano I. van Hemert Dblpagxdgad}; Liangxiu Han {Liangxiu Han Dblpeaxcdh}
+Detouring and replication for fast and reliable internet-scale stream processing | Christopher McConnell {Christopher McConnell Dblpfexifba}; Fan Ping {Fan Ping Dblpiexhgdj}; Jeong-Hyon Hwang {Jeong-Hyon Hwang Dblpjhxffif}
+File-access patterns of data-intensive workflow applications and their implications to distributed filesystems | Takeshi Shibata {Takeshi Shibata Dblpajxcjdg}; SungJun Choi {SungJun Choi Dblpidxidfh}; Kenjiro Taura {Kenjiro Taura Dblpecxbhig}
+Versioning for workflow evolution | Eran Chinthaka Withana {Eran Chinthaka Withana Dblpgexgha}; Beth Plale {Beth Plale Dblpfexgedh}; Roger S. Barga {Roger S. Barga Dblpbxrogersbarga}; Nelson Araujo {Nelson Araujo Dblpfaxhgdj}
+ROARS: a scalable repository for data intensive scientific computing | Hoang Bui {Hoang Bui Dblpiixhfid}; Peter Bui {Peter Bui Dblpjcxdgaf}; Patrick J. Flynn {Patrick J. Flynn Dblpefxcddi}; Douglas Thain {Douglas Thain Dblpidxbihb}
+GatorShare: a file system framework for high-throughput data management | Jiangyan Xu {Jiangyan Xu Dblpdgxhiab}; Renato J. O. Figueiredo {Renato J. O. Figueiredo Dblphdxcefa}

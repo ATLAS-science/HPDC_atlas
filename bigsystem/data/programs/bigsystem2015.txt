@@ -1,0 +1,9 @@
+# BigSystem 2015 (workshop no. 2), held with HPDC 2015
+# source: https://dblp.org/ (conf/hpdc/2015bigsystem; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+@keynote Feeding the Beast: Getting Data into Big Systems | Brent C. Gorda {Brent C. Gorda Dblpdfxdjif}
+Continuous Delivery of Composite Solutions: A Case for Collaborative Software Defined PaaS Environments | Paula Austel {Paula Austel Dblpehxcaaj}; Han Chen {Han Chen Dblpacxchce}; Thomas A. Mikalsen {Thomas A. Mikalsen Dblpcixehdg}; Isabelle Rouvellou {Isabelle Rouvellou Dblpaexeib}; Upendra Sharma {Upendra Sharma Dblpfixdjef}; Ignacio Silva-Lepe {Ignacio Silva-Lepe Dblpghxdfbd}; Revathi Subramanian {Revathi Subramanian Dblpjjxcgbc}
+A Framework for Realizing Software-Defined Federations for Scientific Workflows | Moustafa AbdelBaky {Moustafa AbdelBaky Dblpbaxiiha}; Javier Diaz Montes {Javier Diaz Montes Dblpchxbadd}; Mengsong Zou {Mengsong Zou Dblpabxhfge}; Manish Parashar {Manish Parashar Dblppxmanishparashar}
+Redefining Data Locality for Cross-Data Center Storage | Kwangsung Oh {Kwangsung Oh Dblpbejxhfdc}; Ajaykrishna Raghavan {Ajaykrishna Raghavan Dblpbfaxfcce}; Abhishek Chandra {Abhishek Chandra Dblpjhxdgci}; Jon B. Weissman {Jon B. Weissman Dblpfcxeccf}
+XoS: An Extensible Cloud Operating System | Larry L. Peterson {Larry L. Peterson Dblppxllpeterson}; Scott Baker {Scott Baker Dblpbdhxjejd}; Marc De Leenheer {Marc De Leenheer Dblpfdxeecb}; Andy C. Bavier {Andy C. Bavier Dblpjixcieg}; Sapan Bhatia {Sapan Bhatia Dblpjgxchbi}; Mike Wawrzoniak {Mike Wawrzoniak Dblpcihxjigb}; Jude C. Nelson {Jude C. Nelson Dblpbebxjbcg}; John H. Hartman {John H. Hartman Dblphxjohnhhartman}
+Virtual Fabric-based Approach for Virtual Data Center Network | Khalil Blaiech {Khalil Blaiech Dblpbfbxfadc}; Omar Cherkaoui {Omar Cherkaoui Dblpcdxgfig}

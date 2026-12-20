@@ -1,0 +1,16 @@
+# CLADE 2005 (workshop no. 3), held with HPDC 2005
+# source: https://dblp.org/ (conf/clade/2005; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+GISolve: a grid-based problem solving environment for computationally intensive geographic information analysis | Shaowen Wang {Shaowen Wang Dblpahxifcyb}; Marc P. Armstrong {Marc P. Armstrong Dblpcbxghce}; Jun Ni {Jun Ni Dblpnxjunni}; Yan Liu {Yan Liu Dblplxyanliuj}
+Collaborative e-science architecture for Reaction Kinetics research community | Tran Vu Pham {Tran Vu Pham Dblpeaxccij}; Lydia M. S. Lau {Lydia M. S. Lau Dblpbbxhie}; Peter M. Dew {Peter M. Dew Dblpfexfgfh}; Michael J. Pilling {Michael J. Pilling Dblpfbxcich}
+Coordination of data movement with computation scheduling on a cluster | John Bent {John Bent Dblphhxehdd}; Doron Rotem {Doron Rotem Dblprxdoronrotem}; Alexandru Romosan {Alexandru Romosan Dblpehxcafd}; Arie Shoshani {Arie Shoshani Dblpsxarieshoshani}
+A composable data management architecture for scientific applications | Yu Ma {Yu Ma Dblpidxejfa}; Randall Bramley {Randall Bramley Dblpfexfhjh}
+A user-transparent recoverable file system for distributed computing environment | Hyeong Seog Kim {Hyeong Seog Kim Dblpddxdfgf}; Heon Young Yeom {Heon Young Yeom Dblpfixecbb}
+Challenges in large scale distributed computing: bioinformatics | Terry Disz {Terry Disz Dblpdxterrydisz}; Michael Kubal {Michael Kubal Dblpfaxdejg}; Robert Olson {Robert Olson Dblpoxrobertolson}; Ross A. Overbeek {Ross A. Overbeek Dblpoxrossaoverbeek}; Rick L. Stevens {Rick L. Stevens Dblpsxricklstevens}
+Simultaneous scheduling of replication and computation for bioinformatics applications on the grid | Frédéric Desprez {Frédéric Desprez Dblpdxfredericdesprez}; Antoine Vernois {Antoine Vernois Dblphdxgaah}
+Reverb: middleware for distributed application forensics | Patrick M. Widener {Patrick M. Widener Dblpjexhedg}
+Automatic selection of loop scheduling algorithms using reinforcement learning | S. Dhandayuthapani {S. Dhandayuthapani Dblpbfdxgaef}; Ioana Banicescu {Ioana Banicescu Dblpbxioanabanicescu}; Ricolindo Cariño {Ricolindo Cariño Dblpffxgigg}; E. Hansen {E. Hansen Dblpbbgxbhff}; Jaderick P. Pabico {Jaderick P. Pabico Dblpgdxbbcj}; Mahbubur Rashid {Mahbubur Rashid Dblpbixciaa}
+Simplifying FusionGrid security | Justin Burruss {Justin Burruss Dblpbxjustinburruss}; Thomas W. Fredian {Thomas W. Fredian Dblpbdxcdhd}; Mary R. Thompson {Mary R. Thompson Dblpchxdffd}
+Structure, sharing and preservation of scientific experiment data | Sangmi Lee Pallickara {Sangmi Lee Pallickara Dblpdixbbag}; Beth Plale {Beth Plale Dblpfexgedh}; Scott Jensen {Scott Jensen Dblpahxgccd}; Yiming Sun {Yiming Sun Dblpdgxcecdyb}
+FSML: Fusion Simulation Markup Language for interoperability of data and analysis tools | Svetlana G. Shasharina {Svetlana G. Shasharina Dblphfxfica}; Chuang Li {Chuang Li Dblpbaxeicf}
+Searching against distributed data using a Web service architecture | Thomas W. Jackson {Thomas W. Jackson Dblpicxhjg}; Mark Jessop {Mark Jessop Dblpbbxgdge}; Andy Pasley {Andy Pasley Dblpafxeefe}; Jim Austin {Jim Austin Dblpaxjimaustin}

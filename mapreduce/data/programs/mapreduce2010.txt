@@ -1,0 +1,15 @@
+# MapReduce 2010 (workshop no. 1), held with HPDC 2010
+# source: https://dblp.org/ (conf/hpdc/2010; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# The papers are printed in the HPDC 2010 book; the workshop part was found by its pages, read against the workshop programme (see tools/import_workshops.py).
+# programme: http://graal.ens-lyon.fr/mapreduce/ (read in web.archive.org, 2026-12-20)
+Parallel processing of data from very large-scale wireless sensor networks | Christine Jardak {Christine Jardak Dblpbcxhaec}; Janne Riihijärvi {Janne Riihijärvi Dblpjhxbgbc}; Frank Oldewurtel {Frank Oldewurtel Dblpahxfddd}; Petri Mähönen {Petri Mähönen Dblpmxpetrimahonen}
+Massive Semantic Web data compression with MapReduce | Jacopo Urbani {Jacopo Urbani Dblpbfxhefe}; Jason Maassen {Jason Maassen Dblpeixcbgf}; Henri E. Bal {Henri E. Bal Dblpbxhenriebal}
+Very large pattern databases for heuristic search | Alexander Reinefeld {Alexander Reinefeld Dblpddxcjae}; Thorsten Schütt {Thorsten Schütt Dblpcfxecce}; Robert Maier {Robert Maier Dblpccxcdig}
+Twister: a runtime for iterative MapReduce | Jaliya Ekanayake {Jaliya Ekanayake Dblpigxbdbi}; Hui Li {Hui Li Dblpggxddih}; Bingjing Zhang {Bingjing Zhang Dblpcexifce}; Thilina Gunarathne {Thilina Gunarathne Dblpdfxhfce}; Seung-Hee Bae {Seung-Hee Bae Dblphjxdhj}; Judy Qiu {Judy Qiu Dblpgixidfh}; Geoffrey C. Fox {Geoffrey C. Fox Dblpfxgeoffreyfox}
+Pydoop: a Python MapReduce and HDFS API for Hadoop | Simone Leo {Simone Leo Dblpefxhiag}; Gianluigi Zanetti {Gianluigi Zanetti Dblpcaxgjde}
+Pairwise Element Computation with MapReduce | Tim Kiefer {Tim Kiefer Dblpgcxhfdg}; Peter Benjamin Volk {Peter Benjamin Volk Dblpiaxcgeh}; Wolfgang Lehner {Wolfgang Lehner Dblplxwlehner}
+Improving the Hadoop map/reduce framework to support concurrent appends through the BlobSeer BLOB management system | Diana Moise {Diana Moise Dblpcixifce}; Gabriel Antoniu {Gabriel Antoniu Dblpaxgabrielantoniu}; Luc Bougé {Luc Bougé Dblpbxlucbouge}
+Multi-GPU volume rendering using MapReduce | Jeff A. Stuart {Jeff A. Stuart Dblpabxeejb}; Cheng-Kai Chen {Cheng-Kai Chen Dblpdcxcfgj}; Kwan-Liu Ma {Kwan-Liu Ma Dblpjdxfidi}; John D. Owens {John D. Owens Dblpjhxbdgh}
+MR-scope: a real-time tracing tool for MapReduce | Dachuan Huang {Dachuan Huang Dblpjaxifce}; Xuanhua Shi {Xuanhua Shi Dblpifxfdbh}; Shadi Ibrahim {Shadi Ibrahim Dblpaaxjib}; Lu Lu {Lu Lu Dblpabxcaigyg}; Hongzhang Liu {Hongzhang Liu Dblpdexifce}; Song Wu {Song Wu Dblpcdxbajcyb}; Hai Jin {Hai Jin Dblpjixebfg}
+Parallelizing multiple group-by query in share-nothing environment: a MapReduce study case | Jie Pan {Jie Pan Dblpebxbbcc}; Yann Le Biannic {Yann Le Biannic Dblpiixeije}; Frédéric Magoulès {Frédéric Magoulès Dblphjxdhfd}
+@keynote MapReduce inside Google: Implementation, Applications and Alternatives | Jerry Zhao

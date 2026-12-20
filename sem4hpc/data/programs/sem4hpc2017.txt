@@ -1,0 +1,8 @@
+# SEM4HPC 2017 (workshop no. 2), held with HPDC 2017
+# source: https://dblp.org/ (conf/hpdc/2017sem4hpc; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+@keynote MPI Acceleration of Image Classification: Are We Seeing the Resurgence of MPI in Solving Big Data Problems? | Sameer Kumar {Sameer Kumar Dblphdxgacgyb}
+How Effective is Design Abstraction in Thrust?: An Empirical Evaluation | Ajai V. George {Ajai V. George Dblpcaexeahc}; Sankar Manoj {Sankar Manoj Dblpcaexeahf}; Sanket R. Gupte {Sanket R. Gupte Dblpcaexeahd}; Santonu Sarkar {Santonu Sarkar Dblpaaxbicg}
+READEX Tool Suite for Energy-efficiency Tuning of HPC Applications | Anamika Chowdhury {Anamika Chowdhury Dblpcaexbgga}; Madhura Kumaraswamy {Madhura Kumaraswamy Dblpcaexbgda}; Michael Gerndt {Michael Gerndt Dblpgxmichaelgerndt}
+PRESGen: A Fully Automatic Equivalence Checker for Validating Optimizing and Parallelizing Transformations | Soumyadip Bandyopadhyay {Soumyadip Bandyopadhyay Dblpeixigfh}; Kunal Banerjee {Kunal Banerjee Dblpdaxbaabf}
+Using High Level GPU Tasks to Explore Memory and Communications Options on Heterogeneous Platforms | Chao Liu {Chao Liu Dblpbfxfjcdygb}; Janki Bhimani {Janki Bhimani Dblpbhbxbfgh}; Miriam Leeser {Miriam Leeser Dblplxmiriamleeser}

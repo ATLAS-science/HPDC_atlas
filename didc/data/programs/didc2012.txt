@@ -1,0 +1,10 @@
+# DIDC 2012 (workshop no. 5), held with HPDC 2012
+# source: https://dblp.org/ (conf/hpdc/2012dict; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Data-intensive discoveries in science: the fourth paradigm | Alex Szalay {Alex Szalay Dblpsxalexandersszalay}
+Job and data clustering for aggregate use of multiple production cyberinfrastructures | Ketan Maheshwari {Ketan Maheshwari Dblpjfxhffb}; Allan Espinosa {Allan Espinosa Dblphixciba}; Daniel S. Katz {Daniel S. Katz Dblphixdcbb}; Michael Wilde {Michael Wilde Dblpbjxdaag}; Zhao Zhang {Zhao Zhang Dblpihxgifdyh}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Scott Callaghan {Scott Callaghan Dblpgfxgffi}; Philip Maechling {Philip Maechling Dblpfgxcjbd}
+Semantic based data collection for large scale cloud systems | Jonathan Stuart Ward {Jonathan Stuart Ward Dblpgixbbegh}; Adam Barker {Adam Barker Dblpcexbjfj}
+Consistency and fault tolerance for erasure-coded distributed storage systems | Kathrin Peter {Kathrin Peter Dblpfaxfeag}; Alexander Reinefeld {Alexander Reinefeld Dblpddxcjae}
+Experiences with 100Gbps network applications | Mehmet Balman {Mehmet Balman Dblpebxghfd}; Eric Pouyoul {Eric Pouyoul Dblpebxgab}; Yushu Yao {Yushu Yao Dblpbcjxfede}; E. Wes Bethel {E. Wes Bethel Dblpbxewesbethel}; Burlen Loring {Burlen Loring Dblpbfcxacad}; Prabhat {Prabhat Dblpjixfcje}; John Shalf {John Shalf Dblpeaxcbjh}; Alex Sim {Alex Sim Dblphfxeggg}; Brian L. Tierney {Brian L. Tierney Dblpgaxghjf}
+A study of lustre networking over a 100 gigabit wide area network with 50 milliseconds of latency | Scott Michael {Scott Michael Dblpedxifce}; Liang Zhen {Liang Zhen Dblphgxbafcf}; Robert Henschel {Robert Henschel Dblpefxfcef}; Stephen C. Simms {Stephen C. Simms Dblpijxdda}; Eric Barton {Eric Barton Dblpaaxbcbh}; Matthew R. Link {Matthew R. Link Dblpehxjf}
+Virtual network on demand: dedicating network resources to distributed scientific workflows | Dimitrios Katramatos {Dimitrios Katramatos Dblpghxdjhd}; Sushant Sharma {Sushant Sharma Dblpaixfjga}; Dantong Yu {Dantong Yu Dblpefxdecj}

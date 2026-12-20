@@ -1,0 +1,37 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alberto-montresor-dblpmxalbertomontresor, dblp: "m/AlbertoMontresor"}
+  - {id: name:atsushi-sugiura-dblpbbxfbbc, dblp: "11/5112"}
+  - {id: name:carl-yang-dblpcdaxjgbd, dblp: "230/9613"}
+  - {id: name:eng-lim-goh-dblpjcxbjbe, dblp: "92/1914"}
+  - {id: name:gregory-rodgers-dblpbggxjgfc, dblp: "166/9652"}
+  - {id: name:guillaume-chapuis-dblpbbgxhagi, dblp: "116/7068"}
+  - {id: name:hristo-n-djidjev-dblphcxjdh, dblp: "72/937"}
+  - {id: name:janani-balaji-dblpbhdxjdjb, dblp: "173/9391"}
+  - {id: name:jerry-chou-dblpiaxjiid, dblp: "80/9883"}
+  - {id: name:john-baron-dblphbxhijb, dblp: "71/7891"}
+  - {id: name:john-d-owens-dblpjhxbdgh, dblp: "97/1367"}
+  - {id: name:jonathan-gallmeier-dblpbigxbaei, dblp: "186/1048"}
+  - {id: name:jyun-sheng-kao-dblpbigxbaia, dblp: "186/1080"}
+  - {id: name:katsuki-fujisawa-dblpaexehii, dblp: "04/4788"}
+  - {id: name:leyuan-wang-dblpbgfxheaa, dblp: "165/7400"}
+  - {id: name:lyudmil-aleksandrov-dblpacxbgij, dblp: "02/1689"}
+  - {id: name:marc-s-orr-dblpbeixjjci, dblp: "148/9928"}
+  - {id: name:rajshekhar-sunderraman-dblpsxrsunderraman, dblp: "s/RSunderraman"}
+  - {id: name:sabeur-aridhi-dblpajxhidd, dblp: "09/7833"}
+  - {id: name:shuai-che-dblpaexbjja, dblp: "04/1990"}
+  - {id: name:takashi-uchiyama-dblpdbxbcfd, dblp: "31/1253"}
+  - {id: name:toyotaro-suzumura-dblpjjxiee, dblp: "99/844"}
+  - {id: name:yangzihao-wang-dblpbfhxejdf, dblp: "157/4935"}
+  - {id: name:yannis-velegrakis-dblpvxyannisvelegrakis, dblp: "v/YannisVelegrakis"}
+  - {id: name:yuichiro-yasui-dblpbdjxecdf, dblp: "139/4235"}

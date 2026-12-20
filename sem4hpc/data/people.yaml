@@ -1,0 +1,36 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abhishek-bajpai-dblpbiexgdgd, dblp: "184/6363"}
+  - {id: name:ajai-v-george-dblpcaexeahc, dblp: "204/4072"}
+  - {id: name:anamika-chowdhury-dblpcaexbgga, dblp: "204/1660"}
+  - {id: name:anna-sikora-dblpihxggcj, dblp: "87/6629"}
+  - {id: name:chao-liu-dblpbfxfjcdygb, dblp: "15/5923-61"}
+  - {id: name:deepak-kapoor-dblpbjxdcb, dblp: "19/321"}
+  - {id: name:eduardo-cesar-dblpgbxbjbi, dblp: "61/1918"}
+  - {id: name:isaias-a-compres-urena-dblpiaxbabaf, dblp: "80/10105"}
+  - {id: name:janki-bhimani-dblpbhbxbfgh, dblp: "171/1567"}
+  - {id: name:kazuaki-ishizaki-dblpixkazuakiishizaki, dblp: "i/KazuakiIshizaki"}
+  - {id: name:kunal-banerjee-dblpdaxbaabf, dblp: "30/10015"}
+  - {id: name:madhura-kumaraswamy-dblpcaexbgda, dblp: "204/1630"}
+  - {id: name:michael-gerndt-dblpgxmichaelgerndt, dblp: "g/MichaelGerndt"}
+  - {id: name:michael-goesele-dblpjexbae, dblp: "94/104"}
+  - {id: name:miriam-leeser-dblplxmiriamleeser, dblp: "l/MiriamLeeser"}
+  - {id: name:nicolas-weber-dblpdbxfbf, dblp: "31/515"}
+  - {id: name:rahul-yamasani-dblpbiexgdgj, dblp: "184/6369"}
+  - {id: name:saket-saurav-dblpbeexiade, dblp: "144/8034"}
+  - {id: name:sameer-kumar-dblphdxgacgyb, dblp: "73/6026-1"}
+  - {id: name:sankar-manoj-dblpcaexeahf, dblp: "204/4075"}
+  - {id: name:sanket-r-gupte-dblpcaexeahd, dblp: "204/4073"}
+  - {id: name:santonu-sarkar-dblpaaxbicg, dblp: "00/1826"}
+  - {id: name:shuo-li-dblpejxfjf, dblp: "49/595"}
+  - {id: name:soumyadip-bandyopadhyay-dblpeixigfh, dblp: "48/8657"}

@@ -1,0 +1,8 @@
+# DIDC 2009 (workshop no. 2), held with HPDC 2009
+# source: https://api.crossref.org/works (the ACM records of the proceedings, DOI 10.1145/1552280; read 2026-12-20). dblp does not list this book.
+# Authors are joined to dblp by their full name where dblp has exactly one person of that name; the others are written by name only.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Data-driven batch scheduling | John Bent {John Bent Dblphhxehdd}; Timothy E. Denehy {Timothy E. Denehy Dblpihxeej}; Miron Livny {Miron Livny Dblplxmironlivny}; Andrea C. Arpaci-Dusseau {Andrea C. Arpaci-Dusseau Dblpaxandreacarpacidusseau}; Remzi H. Arpaci-Dusseau {Remzi H. Arpaci-Dusseau Dblpaxremziharpacidusseau}
+A distributed architecture for data mining and integration | Malcolm P. Atkinson {Malcolm P. Atkinson Dblpaxmalcolmpatkinson}; Jano I. van Hemert {Jano I. van Hemert Dblpagxdgad}; Liangxiu Han {Liangxiu Han Dblpeaxcdh}; Ally Hume; Chee Sun Liew {Chee Sun Liew Dblpgdxiebj}
+Balancing TCP buffer vs parallel streams in application level throughput optimization | Esma Yildirim {Esma Yildirim Dblpjdxghgi}; Dengpan Yin {Dengpan Yin Dblpagxhg}; Tevfik Kosar {Tevfik Kosar Dblpcjxdadg}
+Abstract storage: moving file format-specific abstractions intopetabyte-scale storage systems | Joe B. Buck {Joe B. Buck Dblpedxbaeeb}; Noah Watkins {Noah Watkins Dblpdexbaeeb}; Carlos Maltzahn {Carlos Maltzahn Dblpidxcbde}; Scott A. Brandt {Scott A. Brandt Dblpbxscottabrandt}

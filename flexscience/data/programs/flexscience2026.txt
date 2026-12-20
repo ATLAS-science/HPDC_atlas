@@ -1,0 +1,11 @@
+# FlexScience 2026 (workshop no. 16), held with HPDC 2026
+# source: https://dblp.org/ (conf/hpdc/2026; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# The papers are printed in the HPDC 2026 book; the workshop part was found by its pages, read against the workshop programme (see tools/import_workshops.py).
+# programme: https://sites.google.com/view/flexscience (read 2026-12-20)
+@session Session 1 | Bogdan Nicolae {Bogdan Nicolae Dblpifxeffd}
+@keynote Storage challenges for more bandwidth and IOPS | Osamu Tatebe {Osamu Tatebe Dblpfbxdiac}
+Fault Tolerance of Accelerated Asynchronous Fixed-Point Iterations on Flexible Computing Infrastructure | Evan Coleman {Evan Coleman Dblpcbfxddbd}; Masha Sosonkina {Masha Sosonkina Dblpsxmashasosonkina}
+@session Session 2 | Kento Sato {Kento Sato Dblphbxdagj}
+Beyond Fixed Budgets: Characterizing the Inelasticity and Limitations of Tree-of-Thought Reasoning Strategies | Atkia Mahila {Atkia Mahila Dblpeeaxbehf}; Avinash Maurya {Avinash Maurya Dblpchgxbaae}; M. Mustafa Rafique {M. Mustafa Rafique Dblpdcxfeae}; Bogdan Nicolae {Bogdan Nicolae Dblpifxeffd}
+Momentum-Buffered Local SGD for Zero-Payload Drift Correction in Federated Learning | Aizierjiang Aiersilan {Aizierjiang Aiersilan Dblpdgdxdded}
+Towards Transparent Checkpointing with AI-driven Code Generation | Hai Duc Nguyen {Hai Duc Nguyen Dblphaxbffcyf}; Tekin Bicer {Tekin Bicer Dblpdaxjaid}; Kyle Chard {Kyle Chard Dblpbaxgggb}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Bogdan Nicolae {Bogdan Nicolae Dblpifxeffd}

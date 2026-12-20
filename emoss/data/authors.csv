@@ -1,0 +1,7 @@
+person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:thomas-leibovici-dblpbgdxbjdf,Thomas Leibovici,,1,0,0,0,2022,2022,2022,0,0,high,one spelling of the name
+name:andriy-tkachuk-dblpdbixiehe,Andriy Tkachuk,,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:dave-bonnie-dblpdcdxajdh,Dave Bonnie,,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:philippe-couvee-dblpcggxccdb,Philippe Couvée,,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:shimon-ben-david-dblpdcdxagdg,Shimon Ben David,,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:zuhair-alsader-dblpccgxdice,Zuhair AlSader,,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"

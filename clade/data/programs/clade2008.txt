@@ -1,0 +1,15 @@
+# CLADE 2008 (workshop no. 6), held with HPDC 2008
+# source: https://dblp.org/ (conf/clade/2008; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Physics aware programming paradigm: approach and evaluation | Salim Hariri {Salim Hariri Dblpdixccic}; Yaser Jararweh {Yaser Jararweh Dblpfdxecde}; Yeliang Zhang {Yeliang Zhang Dblpbbxbbce}; Talal Moukabary {Talal Moukabary Dblpidxdbid}
+Use of e-AIRS computing service on CFD education and research | Jin-Ho Kim {Jin-Ho Kim Dblpgfxbgge}; Soon-Heum Ko {Soon-Heum Ko Dblpdexcegi}; Chongam Kim {Chongam Kim Dblpddxfgfh}; Yoonhee Kim {Yoonhee Kim Dblpdbxgbhh}; Kum Won Cho {Kum Won Cho Dblpiixfagb}
+Flexible IO and integration for scientific codes through the adaptable IO system (ADIOS) | Jay F. Lofstead {Jay F. Lofstead Dblpdexgicd}; Scott Klasky {Scott Klasky Dblpedxbhfd}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}; Norbert Podhorszki {Norbert Podhorszki Dblpcixcha}; Chen Jin {Chen Jin Dblphdxeccg}
+SWARM: a scientific workflow for supporting bayesian approaches to improve metabolic models | Xinghua Shi {Xinghua Shi Dblpfgxeaeh}; Rick Stevens {Rick L. Stevens Dblpsxricklstevens}
+An efficient and transparent transaction management based on the data workflow of HVEM DataGrid | Im Young Jung {Im Young Jung Dblpjixeagf}; Heon Young Yeom {Heon Young Yeom Dblpfixecbb}
+A grid-enabled workflow system for reservoir uncertainty analysis | Emrah Ceyhan {Emrah Ceyhan Dblpfbxcdch}; Gabrielle Allen {Gabrielle Allen Dblphaxehff}; Christopher D. White {Christopher D. White Dblpifxeagi}; Tevfik Kosar {Tevfik Kosar Dblpcjxdadg}
+Usable computing on open distributed systems | Jon B. Weissman {Jon B. Weissman Dblpfcxeccf}
+Clade survey: 2003-2008 | Nancy Wilkins-Diehr {Nancy Wilkins-Diehr Dblpjcxggbe}
+From the heroic to the logistical: programming model implications of new supercomputing applications | Ian T. Foster {Ian T. Foster Dblpfxiantfoster}
+Multicore programming in pMatlab using distributed arrays | Jeremy Kepner {Jeremy Kepner Dblpcfxgfid}
+Autonomic computing engines for internet scale applications | Manish Parashar {Manish Parashar Dblppxmanishparashar}
+Efficient scheduling of scientific workflows in a high performance computing cluster | Roger S. Barga {Roger S. Barga Dblpbxrogersbarga}; Dan Fay {Dan Fay Dblpfdxgead}; Dean Guo {Dean Guo Dblpihxecbb}; Steven J. Newhouse {Steven J. Newhouse Dblpbcaxcdbg}; Yogesh L. Simmhan {Yogesh L. Simmhan Dblpsxyogeshsimmhan}; Alexander S. Szalay {Alexander S. Szalay Dblpsxalexandersszalay}

@@ -1,0 +1,7 @@
+# CLHS 2015 (workshop no. 1), held with HPDC 2015
+# source: https://dblp.org/ (conf/hpdc/2015clhs; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+An Autonomic Cloud Management System for Enforcing Security and Assurance Properties | Laurent Bobelin {Laurent Bobelin Dblpbbxbed}; Aline Bousquet {Aline Bousquet Dblpbdxbadci}; Jérémy Briffaut {Jérémy Briffaut Dblpicxejea}
+Toward a Data Spillage Prevention Process in Hadoop using Data Provenance | Oluwatosin O. Alabi {Oluwatosin O. Alabi Dblpbhexebie}; Joe Beckman {Joe Beckman Dblpbhhxedei}; Melissa Dark {Melissa Dark Dblpeexdefe}; John A. Springer {John A. Springer Dblpgdxbaha}
+Facilitating Scientific Collaborations by Delegating Identity Management: Reducing Barriers & Roadmap for Incremental Implementation | Robert Cowles {Robert Cowles Dblpddxjcbg}; Craig Jackson {Craig Jackson Dblpbdfxgcah}; Von Welch {Von Welch Dblpcbxddb}
+@keynote Recent Non-technical Forces in Security at the National Center for Atmospheric Research | Steven J. Beaty {Steven J. Beaty Dblpafxcfje}; Robert Williams {Robert Williams Dblpfbxjih}; Susan Ramsey {Susan Ramsey Dblpbhhxedci}

@@ -1,0 +1,8 @@
+# FlexScience 2023 (workshop no. 13), held with HPDC 2023
+# source: https://dblp.org/ (conf/flexscience/2023; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Accelerating AlphaFold2 Inference of Protein Three-Dimensional Structure on the Supercomputer Fugaku | Yosuke Oyama {Yosuke Oyama Dblpbjexhfai}; Akihiro Tabuchi {Akihiro Tabuchi Dblpbeexcegi}; Atsushi Tokuhisa {Atsushi Tokuhisa Dblpbfaxjjcf}
+MPIGDB: A Flexible Debugging Infrastructure for MPI Programs | Robert Underwood {Robert Underwood Dblpbhixgcab}; Bogdan Nicolae {Bogdan Nicolae Dblpifxeffd}
+mSIRM: Cost-Efficient and SLO-aware ML Load Balancing on Fog and Multi-Cloud Network | Chetan Phalak {Chetan Phalak Dblpbgaxdhih}; Dheeraj Chahal {Dheeraj Chahal Dblpfgxidfd}; Manju Ramesh {Manju Ramesh Dblpcicxibjb}; Rekha Singhal {Rekha Singhal Dblpjexeff}
+Accelerating Performance of GPU-based Workloads Using CXL | Moiz Arif {Moiz Arif Dblpbjdxijae}; Avinash Maurya {Avinash Maurya Dblpchgxbaae}; M. Mustafa Rafique {M. Mustafa Rafique Dblpdcxfeae}
+AutoConstruct: Automated Neural Surrogate Model Building and Deployment for HPC Applications | Wenqian Dong {Wenqian Dong Dblpbjexbebdyb}; Jie Ren {Jie Ren Dblprxjierenybf}

@@ -1,0 +1,10 @@
+# CLADE 2010 (workshop no. 8), held with HPDC 2010
+# source: https://dblp.org/ (conf/hpdc/2010; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# The papers are printed in the HPDC 2010 book; the workshop part was found by its pages, read against the workshop programme (see tools/import_workshops.py).
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Efficient querying of distributed provenance stores | Ashish Gehani {Ashish Gehani Dblpcbxccgh}; Minyoung Kim {Minyoung Kim Dblpdjdxfgbg}; Tanu Malik {Tanu Malik Dblpmxtanumalik}
+SAGA-based file access application over multi-filesystem middleware | Yutaka Kawai {Yutaka Kawai Dblpefxgifb}; Go Iwai {Go Iwai Dblpiaxifce}; Takashi Sasaki {Takashi Sasaki Dblpffxgjab}; Yoshiyuki Watase {Yoshiyuki Watase Dblpihxghbe}
+Toward high performance computing in unconventional computing environments | Brent Rood {Brent Rood Dblpcbxdbee}; Nathan Gnanasambandam {Nathan Gnanasambandam Dblpfbxgbjb}; Michael J. Lewis {Michael J. Lewis Dblpbbxdcje}; Naveen Sharma {Naveen Sharma Dblpcdxbjhc}
+Weaver: integrating distributed computing abstractions into scientific workflows using Python | Peter Bui {Peter Bui Dblpjcxdgaf}; Li Yu {Li Yu Dblphaxfjbd}; Douglas Thain {Douglas Thain Dblpidxbihb}
+A distributed workflow for an astrophysical OpenMP application: using the data capacitor over WAN to enhance productivity | Robert Henschel {Robert Henschel Dblpefxfcef}; Scott Michael {Scott Michael Dblpedxifce}; Stephen C. Simms {Stephen C. Simms Dblpijxdda}
+Design, implementation and use of a simulation data archive for coastal science | Harsha Bhagawaty {Harsha Bhagawaty Dblpaixifce}; Lei Jiang {Lei Jiang Dblpjgxbjjeyba}; Sreekanth Pothanis {Sreekanth Pothanis Dblpjbxifce}; Gabrielle Allen {Gabrielle Allen Dblphaxehff}; Nathan Brener {Nathan Brener Dblpijxifcd}; Tevfik Kosar {Tevfik Kosar Dblpcjxdadg}

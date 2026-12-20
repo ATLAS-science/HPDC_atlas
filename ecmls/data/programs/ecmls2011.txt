@@ -1,0 +1,9 @@
+# ECMLS 2011 (workshop no. 2), held with HPDC 2011
+# source: https://api.crossref.org/works (the ACM records of the proceedings, DOI 10.1145/1996023; read 2026-12-20). dblp does not list this book.
+# Authors are joined to dblp by their full name where dblp has exactly one person of that name; the others are written by name only.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+A parallel random forest classifier for R | Lawrence Mitchell {Lawrence Mitchell Dblpjdxbbegh}; Terence M. Sloan {Terence M. Sloan Dblpiixgdag}; Muriel Mewissen {Muriel Mewissen Dblpcixegcd}; Peter Ghazal {Peter Ghazal Dblpchxeihi}; Thorsten Forster {Thorsten Forster Dblpifxhbag}; Michal Piotrowski {Michal Piotrowski Dblpcbxbddf}; Arthur S. Trew {Arthur S. Trew Dblpiaxdgfb}
+Adapting bioinformatics applications for heterogeneous systems: a case study | Irena Lanc {Irena Lanc Dblpbbjxijdi}; Peter Bui {Peter Bui Dblpjcxdgaf}; Douglas Thain {Douglas Thain Dblpidxbihb}; Scott Emrich {Scott Emrich Dblphgxcjdh}
+A hierarchical framework for cross-domain MapReduce execution | Yuan Luo; Zhenhua Guo; Yiming Sun {Yiming Sun Dblpdgxcecdyb}; Beth Plale {Beth Plale Dblpfexgedh}; Judy Qiu {Judy Qiu Dblpgixidfh}; Wilfred W. Li {Wilfred W. Li Dblpfexgdbg}
+Characterizing deep sequencing analytics using BFAST: towards a scalable distributed architecture for next-generation sequencing data | Joohyun Kim {Joohyun Kim Dblpdhxgiacyb}; Sharath Maddineni {Sharath Maddineni Dblpadxidbi}; Shantenu Jha {Shantenu Jha Dblpfcxeeah}
+High-throughput virtual molecular docking: Hadoop implementation of AutoDock4 on a private cloud | Sally R. Ellingson {Sally R. Ellingson Dblpejxiidh}; Jerome Baudry {Jerome Baudry Dblpeeaxffji}

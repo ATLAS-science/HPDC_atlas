@@ -1,0 +1,25 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alexander-reinefeld-dblpddxcjae, dblp: "33/2904"}
+  - {id: name:alvin-cheung-dblpbgxejbf, dblp: "16/4915"}
+  - {id: name:arcot-rajasekar-dblphaxbfji, dblp: "70/1598"}
+  - {id: name:cengiz-karakoyunlu-dblpbcaxchch, dblp: "120/2727"}
+  - {id: name:christoph-kleineweber-dblpdfxjdhi, dblp: "35/9378"}
+  - {id: name:hao-xu-dblpedxgaaiyg, dblp: "43/6008-6"}
+  - {id: name:jewel-h-ward-dblpwxjewelhward, dblp: "w/JewelHWard"}
+  - {id: name:john-a-chandy-dblpcxjohnachandy, dblp: "c/JohnAChandy"}
+  - {id: name:michael-t-runde-dblpbbgxjfji, dblp: "116/9598"}
+  - {id: name:mike-c-conway-dblpbdixicdc, dblp: "138/8232"}
+  - {id: name:orko-momin-dblpbdjxeihf, dblp: "139/4875"}
+  - {id: name:reagan-w-moore-dblpmxreaganmoore, dblp: "m/ReaganMoore"}
+  - {id: name:thorsten-schutt-dblpcfxecce, dblp: "25/4224"}

@@ -1,0 +1,13 @@
+# FlexScience 2012 (workshop no. 3), held with HPDC 2012
+# source: https://api.crossref.org/works (the ACM records of the proceedings, DOI 10.1145/2287036; read 2026-12-20). dblp does not list this book.
+# Authors are joined to dblp by their full name where dblp has exactly one person of that name; the others are written by name only.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Cloud computing for social inclusion: keynote talk | Paul Watson
+Middleware alternatives for storm surge predictions in Windows Azure | Kavitha Chandrasekar {Kavitha Chandrasekar Dblpbbfxjbbh}; Milinda Pathirage {Milinda Pathirage Dblpidxbabbi}; Saminda Wijeratne {Saminda Wijeratne Dblpbfhxhaif}; Craig Mattocks {Craig Mattocks Dblpbdexjehi}; Beth Plale {Beth Plale Dblpfexgedh}
+Accelerate large-scale iterative computation through asynchronous accumulative updates | Yanfeng Zhang {Yanfeng Zhang Dblpggxceeeyb}; Qixin Gao {Qixin Gao Dblpbehxjeda}; Lixin Gao {Lixin Gao Dblpgjxdeiayb}; Cuirong Wang {Cuirong Wang Dblpjjxfafj}
+Game cloud design with virtualized CPU/GPU servers and initial performance results | Zhou Zhao; Kai Hwang {Kai Hwang Dblpifxchgyb}; Jose Villeta {Jose Villeta Dblpbggxbicb}
+Efficient provisioning of bursty scientific workloads on the cloud using adaptive elasticity control | Ahmed Ali-Eldin {Ahmed Ali-Eldin Dblpcexihhc}; Maria Kihl {Maria Kihl Dblpgcxbabc}; Johan Tordsson {Johan Tordsson Dblpadxcfec}; Erik Elmroth {Erik Elmroth Dblpdgxcgja}
+Performance evaluation of Amazon EC2 for NASA HPC applications | Piyush Mehrotra {Piyush Mehrotra Dblpddxdfe}; Jahed Djomehri; Steve Heistand {Steve Heistand Dblpbcaxbidh}; Robert Hood {Robert Hood Dblpaixgfdb}; Haoqiang Jin {Haoqiang Jin Dblpjdxbhcb}; Arthur Lazanoff {Arthur Lazanoff Dblpbhgxcccg}; Subhash Saini {Subhash Saini Dblpeaxidc}; Rupak Biswas {Rupak Biswas Dblpbhxcfie}
+Efficient storage of virtual machine images | Roland Schwarzkopf {Roland Schwarzkopf Dblpicxcedc}; Matthias Schmidt; Mathias Rüdiger; Bernd Freisleben {Bernd Freisleben Dblpfxberndfreisleben}
+Science clouds experiences: sunny, cloudy or rainy? | Gabriel Antoniu {Gabriel Antoniu Dblpaxgabrielantoniu}; Götz Brasche; Shane Canon {Shane Canon Dblphhxbhge}; Geoffrey Fox {Geoffrey Fox Dblpdcixcgha}
+Projecting disk usage based on historical trends in a cloud environment | Murray Stokely {Murray Stokely Dblpjjxfbcb}; Amaan Mehrabian; Christoph Albrecht {Christoph Albrecht Dblpfbxciea}; Francois Labelle; Arif Merchant {Arif Merchant Dblpeaxdcje}

@@ -1,0 +1,9 @@
+# P-RECS 2020 (workshop no. 3), held with HPDC 2020
+# source: https://dblp.org/ (conf/hpdc/2020precs; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+@keynote Learning Networking by Reproducing Research Results | Lisa Yan {Lisa Yan Dblphjxbdbj}
+Stimulating Reproducible Software Artifacts | Luis Oliveira {Luís Oliveira Dblpbbhxdcjayc}; David Wilkinson {David Wilkinson Dblpegxebij}; Daniel Mossé {Daniel Mossé Dblpmxdanielmosse}; Bruce R. Childers {Bruce R. Childers Dblpaaxjb}
+Beyond Open Data: A Model for Linking Digital Artifacts to Enable Reproducibility of Scientific Claims | Victoria Stodden {Victoria Stodden Dblpedxeghf}
+Advancing Computational Reproducibility in the Dataverse Data Repository Platform | Ana Trisovic {Ana Trisovic Dblpcfaxchdj}; Philip Durbin {Philip Durbin Dblpcgexfgeg}; Tania Schlatter {Tania Schlatter Dblpcgexfgcb}; Gustavo Durand {Gustavo Durand Dblpcaixhdad}; Sonia Barbosa {Sonia Barbosa Dblpcgexfeie}; Danny Brooke {Danny Brooke Dblpcgexffff}; Mercè Crosas {Mercè Crosas Dblpebxbbaia}
+MiDas: Containerizing Data-Intensive Applications with I/O Specialization | Chaitra Niddodi {Chaitra Niddodi Dblpcbjxibei}; Ashish Gehani {Ashish Gehani Dblpcbxccgh}; Tanu Malik {Tanu Malik Dblpmxtanumalik}; Jorge A. Navas {Jorge A. Navas Dblphhxecdaa}; Sibin Mohan {Sibin Mohan Dblpgaxfhja}
+Xanthus: Push-button Orchestration of Host Provenance Data Collection | Xueyuan Han {Xueyuan Han Dblpbicxghfdyc}; James Mickens {James Mickens Dblpjaxbied}; Ashish Gehani {Ashish Gehani Dblpcbxccgh}; Margo I. Seltzer {Margo I. Seltzer Dblpsxmargoiseltzer}; Thomas F. J.-M. Pasquier {Thomas F. J.-M. Pasquier Dblpbeexecae}

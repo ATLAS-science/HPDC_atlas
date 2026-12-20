@@ -1,0 +1,8 @@
+# HiPS 2022 (workshop no. 2), held with HPDC 2022
+# source: https://dblp.org/ (conf/hpdc/2022hips; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Bringing Serverless Computing to the HPC Community | Devesh Tiwari {Devesh Tiwari Dblphgxjaid}
+Benchmarking the Data Layer Across Serverless Platforms | Surya Chaitanya Palepu {Surya Chaitanya Palepu Dblpcjaxdjie}; Dheeraj Chahal {Dheeraj Chahal Dblpfgxidfd}; Manju Ramesh {Manju Ramesh Dblpcicxibjb}; Rekha Singhal {Rekha Singhal Dblpjexeff}
+PONCHO: Dynamic Package Synthesis for Distributed and Serverless Python Applications | Barry Sly-Delgado {Barry Sly-Delgado Dblpcijxebdb}; Nick Locascio {Nick Locascio Dblpdbdxbigd}; David Simonetti {David Simonetti Dblpdccxhijg}; Brett Wiseman {Brett Wiseman Dblpdccxhjhf}; Ben Tovar {Ben Tovar Dblpccxdegf}; Douglas Thain {Douglas Thain Dblpidxbihb}
+Scalable and Cost-effective Serverless Architecture for Information Extraction Workflows | Dheeraj Chahal {Dheeraj Chahal Dblpfgxidfd}; Surya Chaitanya Palepu {Surya Chaitanya Palepu Dblpcjaxdjie}; Rekha Singhal {Rekha Singhal Dblpjexeff}
+Enabling Stateful Functions for Stream Processing in the Programmable Data Plane | Sabra Ossen {Sabra Ossen Dblpcbixgaij}; Lucas R. B. Brasilino {Lucas R. B. Brasilino Dblpbhbxfcef}; Luke Dalessandro {Luke Dalessandro Dblpdfxcjce}; Martin Swany {Martin Swany Dblpeexdibb}

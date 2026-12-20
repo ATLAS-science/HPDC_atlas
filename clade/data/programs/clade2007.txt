@@ -1,0 +1,8 @@
+# CLADE 2007 (workshop no. 5), held with HPDC 2007
+# source: https://dblp.org/ (conf/clade/2007; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Enabling rapid development of parallel tree search applications | Jeffrey P. Gardner {Jeffrey P. Gardner Dblpgbxdfd}; Andrew J. Connolly {Andrew J. Connolly Dblpbbhxecdb}; Cameron McBride {Cameron McBride Dblpbibxedei}
+Challenges in executing large parameter sweep studies across widely distributed computing environments | Edward Walker {Edward Walker Dblpaexceie}; Chona Guiang {Chona Guiang Dblpghxfahj}
+Hyperscaling of plasma turbulence simulations in DEISA | Hermann Lederer {Hermann Lederer Dblpidxhdj}; Roman Hatzky {Roman Hatzky Dblphhxggbi}; Reinhard Tisma {Reinhard Tisma Dblpgbxeji}; Alberto Bottino {Alberto Bottino Dblpjgxbcde}; Frank Jenko {Frank Jenko Dblpcexgcff}
+WISDOM-II: a large in silico docking effort for finding novel hits against malaria using computational grid infrastructure | Vinod Kasam {Vinod Kasam Dblpdhxfaif}; Jean Salzemann {Jean Salzemann Dblpedxcbfe}; Vincent Breton {Vincent Breton Dblpfexeii}; Nicolas Jacq {Nicolas Jacq Dblpihxgidd}
+Efficient processing of pathological images using the grid: computer-aided prognosis of neuroblastoma | Berkant Barla Cambazoglu {Berkant Barla Cambazoglu Dblpfhxcaag}; Olcay Sertel {Olcay Sertel Dblphhxghgg}; Jun Kong {Jun Kong Dblpjfxcadyc}; Joel H. Saltz {Joel H. Saltz Dblpsxjoelhsaltz}; Metin N. Gurcan {Metin N. Gurcan Dblpegxeeca}; Ümit V. Çatalyürek {Ümit V. Çatalyürek Dblpcxumitvcatalyurek}

@@ -1,0 +1,8 @@
+# FlexScience 2016 (workshop no. 7), held with HPDC 2016
+# source: https://dblp.org/ (conf/hpdc/2016sciencecloud; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+@keynote Who is Afraid of I/O?: Exploring I/O Challenges and Opportunities at the Exascale | Michela Taufer {Michela Taufer Dblpfcxeade}
+Towards Efficient Location and Placement of Dynamic Replicas for Geo-Distributed Data Stores | Pierre Matri {Pierre Matri Dblpbidxcgbh}; Alexandru Costan {Alexandru Costan Dblpibxcjbg}; Gabriel Antoniu {Gabriel Antoniu Dblpaxgabrielantoniu}; Jesús Montes {Jesús Montes Dblpbjxgejb}; María S. Pérez {María S. Pérez Dblppxmsperezhernandez}
+Managing Object Versioning in Geo-Distributed Object Storage Systems | João Neto {João Neto Dblpbhcxfebc}; Vianney Rancurel {Vianney Rancurel Dblpbfhxcchh}; Vinh Tao {Vinh Tao Dblpbfhxccjc}
+Value-Based Resource Management in High-Performance Computing Systems | Dylan Machovec {Dylan Machovec Dblpbidxcgaj}; Cihan Tunc {Cihan Tunc Dblpfixiiie}; Nirmal Kumbhare {Nirmal Kumbhare Dblpbidxcfci}; Bhavesh Khemka {Bhavesh Khemka Dblpjjxbabab}; Ali Akoglu {Ali Akoglu Dblpgdxcadb}; Salim Hariri {Salim Hariri Dblpdixccic}; Howard Jay Siegel {Howard Jay Siegel Dblpsxhowardjaysiegel}
+A Workload Aware Storage Platform for Large Scale Computing Environments: Challenges and Proposed Directions | Benoit Tremblay {Benoit Tremblay Dblpbfdxjdgh}; Karol Kozubal {Karol Kozubal Dblpbidxcgei}; Wubin Li {Wubin Li Dblpecxfcai}; Chakri Padala {Chakri Padala Dblpbgjxbbcf}

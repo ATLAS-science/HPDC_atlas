@@ -1,0 +1,9 @@
+# DIDC 2011 (workshop no. 4), held with HPDC 2011
+# source: https://dblp.org/ (conf/hpdc/2011dict; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Wide area placement of data replicas for fast and highly available data access | Fan Ping {Fan Ping Dblpiexhgdj}; Jeong-Hyon Hwang {Jeong-Hyon Hwang Dblpjhxffif}; Xiaohu Li {Xiaohu Li Dblpffxcfga}; Christopher McConnell {Christopher McConnell Dblpfexifba}; Rohini Vabbalareddy {Rohini Vabbalareddy Dblphgxjjec}
+Preference driven server selection in peer-2-peer data sharing systems | AbdelHamid Elwaer {AbdelHamid Elwaer Dblpgfxbabab}; Ian J. Taylor {Ian J. Taylor Dblpagxdfej}; Omer F. Rana {Omer F. Rana Dblprxomerfrana}
+Early experience with the distributed nebula cloud | Jon B. Weissman {Jon B. Weissman Dblpfcxeccf}; Pradeep Sundarrajan {Pradeep Sundarrajan Dblpbfcxacaj}; Abhishek Gupta {Abhishek Gupta Dblpbixgeae}; Matthew Ryden {Matthew Ryden Dblpbejxhfji}; Rohit Nair {Rohit Nair Dblpbfcxacah}; Abhishek Chandra {Abhishek Chandra Dblpjhxdgci}
+Towards transparent integration of heterogeneous cloud storage platforms | Ilja Livenson {Ilja Livenson Dblpcfxiifc}; Erwin Laure {Erwin Laure Dblpbfxecca}
+Clause-iteration with MapReduce to scalably query datagraphs in the SHARD graph-store | Kurt Rohloff {Kurt Rohloff Dblpfexbihe}; Richard E. Schantz {Richard E. Schantz Dblpejxgbh}
+Integrated data placement and task assignment for scientific workflows in clouds | Ümit V. Çatalyürek {Ümit V. Çatalyürek Dblpcxumitvcatalyurek}; Kamer Kaya {Kamer Kaya Dblpfdxgbif}; Bora Uçar {Bora Uçar Dblpfexgeaa}

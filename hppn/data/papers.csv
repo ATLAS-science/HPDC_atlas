@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,programme
+1,2013,paper,Design and test of a software defined hybrid network architecture,Walter Cerroni; Gaia Leli; Carla Raffaelli,,hppn2013.txt
+1,2013,paper,Optimal packet classification applicable tothe OpenFlow context,Thibaut Stimpfling; Yvon Savaria; André Béliveau; Normand Bélanger; Omar Cherkaoui,,hppn2013.txt
+1,2013,paper,Implementation of TCP large receive offload on open hardware platform,Gianni Antichi; Christian Callegari; Stefano Giordano,,hppn2013.txt
+1,2013,paper,"Flexible, extensible, open-source and affordable FPGA-based traffic generator",Tristan Groleat; Matthieu Arzel; Sandrine Vaton; Alban Bourge; Yannick Le Balch; Hicham Bougdal; Manuel Aranaz Padron,,hppn2013.txt
+1,2013,paper,From 1G to 10G: code reuse in action,Gianni Antichi; Muhammad Shahbaz; Stefano Giordano; Andrew W. Moore,,hppn2013.txt
+1,2013,paper,Multi-gigabit traffic identification on GPU,Alysson Feitoza Santos; Stenio Flavio de Lacerda Fernandes; Petrônio Gomes Lopes Júnior; Djamel Fawzi Hadj Sadok; Géza Szabó,,hppn2013.txt
+1,2013,paper,Evaluating MapReduce for profiling application traffic,Thiago Pereira de Brito Vieira; Stenio Flavio de Lacerda Fernandes; Vinicius Cardoso Garcia,,hppn2013.txt
+1,2013,paper,A supervised machine learning approach to classify host roles on line using sFlow,Bingdong Li; Mehmet Hadi Gunes; George Bebis; Jeff Springer,,hppn2013.txt

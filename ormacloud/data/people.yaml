@@ -1,0 +1,26 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alexandra-vintila-dblpbgfxadaa, dblp: "165/0300"}
+  - {id: name:ana-maria-oprescu-dblpcaxbcid, dblp: "20/1283"}
+  - {id: name:christine-morin-dblpdcxdchj, dblp: "32/3279"}
+  - {id: name:djawida-dib-dblpbbixaedd, dblp: "118/0433"}
+  - {id: name:emanuele-carlini-dblpjgxicic, dblp: "96/8282"}
+  - {id: name:gabriele-mencagli-dblpifxffeb, dblp: "85/5541"}
+  - {id: name:gaetano-f-anastasi-dblpbdxhfgi, dblp: "13/7568"}
+  - {id: name:marco-vanneschi-dblpeaxebfh, dblp: "40/4157"}
+  - {id: name:nick-j-avis-dblpeixedjj, dblp: "48/4399"}
+  - {id: name:nikos-parlavantzas-dblphdxfebc, dblp: "73/5412"}
+  - {id: name:omer-f-rana-dblprxomerfrana, dblp: "r/OmerFRana"}
+  - {id: name:patrizio-dazzi-dblpdxpatriziodazzi, dblp: "d/PatrizioDazzi"}
+  - {id: name:thilo-kielmann-dblpkxthilokielmann, dblp: "k/ThiloKielmann"}
+  - {id: name:thomas-h-beach-dblpbdaxahed, dblp: "130/0743"}

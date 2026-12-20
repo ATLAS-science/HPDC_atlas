@@ -1,0 +1,10 @@
+# FlexScience 2015 (workshop no. 6), held with HPDC 2015
+# source: https://dblp.org/ (conf/hpdc/2015sciencecloud; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+@keynote Challenges of Running Scientific Workflows in Cloud Environments | Ewa Deelman {Ewa Deelman Dblpdxewadeelman}
+Scaling VM Deployment in an Open Source Cloud Stack | Kaveh Razavi {Kaveh Razavi Dblpbcbxcgif}; Stefania Costache {Stefania Costache Dblpcxstefaniacostacheyc}; Andrea Gardiman {Andrea Gardiman Dblpbgexfdba}; Kees Verstoep {Kees Verstoep Dblpcexccjd}; Thilo Kielmann {Thilo Kielmann Dblpkxthilokielmann}
+Architecting a Persistent and Reliable Configuration Management System | Dmitry Duplyakin {Dmitry Duplyakin Dblpbfbxffba}; Matthew Haney {Matthew Haney Dblpbgexfcib}; Henry M. Tufo {Henry M. Tufo Dblptxhenrymtufo}
+On Performance Resilient Scheduling for Scientific Workflows in HPC Systems with Constrained Storage Resources | Yang Wang {Yang Wang Dblpwxyangwangg}; Wei Shi {Wei Shi Dblpeexeaggyb}; Eduardo Berrocal {Eduardo Berrocal Dblpbebxfbjb}
+A Dynamically Scalable Cloud Data Infrastructure for Sensor Networks | Tonglin Li {Tonglin Li Dblpfixbbcaf}; Kate Keahey {Kate Keahey Dblpkxkatarzynakeahey}; Ke Wang {Ke Wang Dblpbibxcgbdybc}; Dongfang Zhao {Dongfang Zhao Dblpcfxfadayb}; Ioan Raicu {Ioan Raicu Dblpjexdcfe}
+Achieving Performance Isolation on Multi-Tenant Networked Clouds Using Advanced Block Storage Mechanisms | Paul Ruth {Paul Ruth Dblpebxefeb}; Anirban Mandal {Anirban Mandal Dblpdbxghfh}; Claris Castillo {Claris Castillo Dblpcfxeec}; Robert J. Fowler {Robert J. Fowler Dblpicxdcea}; Jeffrey L. Tilson {Jeffrey L. Tilson Dblphgxfbfg}; Ilya Baldin {Ilya Baldin Dblpgjxfbdc}; Yufeng Xin {Yufeng Xin Dblpdaxjhb}
+High-Performance Storage Support for Scientific Applications on the Cloud | Dongfang Zhao {Dongfang Zhao Dblpcfxfadayb}; Xu Yang {Xu Yang Dblpgdxbfdeyj}; Iman Sadooghi {Iman Sadooghi Dblpbeixggjf}; Gabriele Garzoglio {Gabriele Garzoglio Dblpcfxbije}; Steven Timm {Steven Timm Dblpdixjcbg}; Ioan Raicu {Ioan Raicu Dblpjexdcfe}

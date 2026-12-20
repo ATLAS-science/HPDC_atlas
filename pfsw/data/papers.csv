@@ -1,0 +1,5 @@
+edition,year,kind,title,people,session,programme
+1,2014,paper,Rethinking the application-database interface,Alvin Cheung,,pfsw2014.txt
+1,2014,paper,Creating a programmable object storage stack,Orko Momin; Cengiz Karakoyunlu; Michael T. Runde; John A. Chandy,,pfsw2014.txt
+1,2014,paper,Building an extensible file system via policy-based data management,Hao Xu; Jewel H. Ward; Mike C. Conway; Arcot Rajasekar; Reagan W. Moore,,pfsw2014.txt
+1,2014,paper,QoS-aware storage virtualization for cloud file systems,Christoph Kleineweber; Alexander Reinefeld; Thorsten Schütt,,pfsw2014.txt

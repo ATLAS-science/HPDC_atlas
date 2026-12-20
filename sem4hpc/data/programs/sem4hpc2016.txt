@@ -1,0 +1,11 @@
+# SEM4HPC 2016 (workshop no. 1), held with HPDC 2016
+# source: https://dblp.org/ (conf/hpdc/2016sem4hpc; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+@keynote Challenges in Transition | Kazuaki Ishizaki {Kazuaki Ishizaki Dblpixkazuakiishizaki}
+Implementing an Efficient Path Based Equivalence Checker for Parallel Programs | Soumyadip Bandyopadhyay {Soumyadip Bandyopadhyay Dblpeixigfh}; Kunal Banerjee {Kunal Banerjee Dblpdaxbaabf}
+The READEX Project for Dynamic Energy Efficiency Tuning | Michael Gerndt {Michael Gerndt Dblpgxmichaelgerndt}
+LUT Optimization In Implementation Of Combinational Karatsuba Ofman On Virtex-6 FPGA | Deepak Kapoor {Deepak Kapoor Dblpbjxdcb}; Rahul Yamasani {Rahul Yamasani Dblpbiexgdgj}; Saket Saurav {Saket Saurav Dblpbeexiade}; Abhishek Bajpai {Abhishek Bajpai Dblpbiexgdgd}
+Adaptive GPU Array Layout Auto-Tuning | Nicolas Weber {Nicolas Weber Dblpdbxfbf}; Michael Goesele {Michael Goesele Dblpjexbae}
+Developer Productivity in HPC Application Development: An Overview of Recent Techniques | Santonu Sarkar {Santonu Sarkar Dblpaaxbicg}
+Autotuning of MPI Applications Using PTF | Anna Sikora {Anna Sikora Dblpihxggcj}; Eduardo César {Eduardo César Dblpgbxbjbi}; Isaías A. Comprés Ureña {Isaías A. Comprés Ureña Dblpiaxbabaf}; Michael Gerndt {Michael Gerndt Dblpgxmichaelgerndt}
+A Performance Optimization Framework for the Simultaneous Heterogeneous Computing Platforms | Shuo Li {Shuo Li Dblpejxfjf}

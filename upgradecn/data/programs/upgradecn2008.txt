@@ -1,0 +1,14 @@
+# UPGRADE-CN 2008 (workshop no. 3), held with HPDC 2008
+# source: https://dblp.org/ (conf/hpdc/2008upgrade; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Autonomics for grid systems and applications | Manish Parashar {Manish Parashar Dblppxmanishparashar}
+GRIDSAN: an available dynamic grid system for ad hoc networks | Manel Abdelkader {Manel Abdelkader Dblpgbxdfdi}; Mouna Skouri {Mouna Skouri Dblpehxjada}; Noureddine Boudriga {Noureddine Boudriga Dblpcixdbji}
+A grid-based architecture for nearest neighbor based condensation of huge datasets | Fabrizio Angiulli {Fabrizio Angiulli Dblpaxfabrizioangiulli}; Gianluigi Folino {Gianluigi Folino Dblpfxgianluigifolino}
+A globus toolkit 4 based instrument service for environmental data acquisition and distribution | Raffaele Montella {Raffaele Montella Dblpbfxgfdd}; Giuseppe Agrillo {Giuseppe Agrillo Dblpedxiebj}; Daniele Mastrangelo {Daniele Mastrangelo Dblphhxjada}; Milena Menna {Milena Menna Dblpgbxjada}
+A social framework for content distribution in mobile transient networks | Benjamín Molina {Benjamín Molina Dblpfixbhch}; Salvatore F. Pileggi {Salvatore F. Pileggi Dblpajxcije}; Carlos Enrique Palau {Carlos Enrique Palau Dblpjcxcdij}; Manuel Esteve {Manuel Esteve Dblpdixgiea}
+A group-based content delivery network | Jaime Lloret {Jaime Lloret Dblplxjaimelloret}; Miguel Garcia {Miguel Garcia Dblpjbxdgie}; Diana Bri {Diana Bri Dblpaixhfhd}; Juan R. Diaz {Juan R. Diaz Dblpfixehfi}
+Self-organized customized content delivery architecture for ambient assisted environments | Muaz A. Niazi {Muaz A. Niazi Dblpjaxhgae}
+A content distribution network deployment over WLANs for fire detection in rural environments | Jaime Lloret {Jaime Lloret Dblplxjaimelloret}; Diana Bri {Diana Bri Dblpaixhfhd}; Miguel Garcia {Miguel Garcia Dblpjbxdgie}; Pedro V. Mauri {Pedro V. Mauri Dblpdcxjadb}
+Distributing and managing data on desktop grids with BitDew | Gilles Fedak {Gilles Fedak Dblpdexdigc}; Haiwu He {Haiwu He Dblpehxeahj}; Franck Cappello {Franck Cappello Dblpcxfranckcappello}
+Advanced semantic search and retrieval in a collaborative peer-to-peer system | Giuseppe Pirrò {Giuseppe Pirrò Dblpfaxjg}; Massimo Ruffolo {Massimo Ruffolo Dblpabxdeab}; Domenico Talia {Domenico Talia Dblpeexfdhd}
+Synchronization of CDN-based collaborative playbacks | Giancarlo Fortino {Giancarlo Fortino Dblpfxgiancarlofortino}; Vittorio Leo {Vittorio Leo Dblpdgxjadb}; Wilma Russo {Wilma Russo Dblpdaxcbfd}

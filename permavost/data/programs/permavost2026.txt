@@ -1,0 +1,9 @@
+# PERMAVOST 2026 (workshop no. 6), held with HPDC 2026
+# source: https://dblp.org/ (conf/hpdc/2026; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# The papers are printed in the HPDC 2026 book; the workshop part was found by its pages, read against the workshop programme (see tools/import_workshops.py).
+# programme: https://permavost.github.io/ (read 2026-12-20)
+Performance Analysis of Conveyors: Memory Dominates? | Shubhendra Pal Singhal {Shubhendra Pal Singhal Dblpcedxdabe}; Aaron Welch {Aaron Welch Dblpecxiiai}; Oscar R. Hernandez {Oscar R. Hernandez Dblpbddxcajd}; Steve Poole {Steve Poole Dblpeixddhh}; Akihiro Hayashi {Akihiro Hayashi Dblpbjxdffa}; Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}
+A Lock-Free Work-Stealing Algorithm for Bulk Operations | Raja Sai Nandhan Yadav Kataru {Raja Sai Nandhan Yadav Kataru Dblpedbxijeg}; Danial Davarnia {Danial Davarnia Dblpcagxjbhe}; Ali Jannesari {Ali Jannesari Dblphexbchh}
+Accelerating high-accuracy runtime estimation in adaptive sample selection for parallel scalability analysis with reiforcement learning | Pedro Rici {Pedro Rici Dblpdghxgagi}; Elisa Gabriela Lucena {Elisa Gabriela Lucena Dblpeeaxhhib}; Samuel Xavier-de-Souza {Samuel Xavier-de-Souza Dblpjgxdad}
+@keynote Workflow Performance Is Not the Sum of Its Parts | Glenn K. Lockwood {Glenn K. Lockwood Dblpbeixbccj}
+@invited Performance Analysis for LLM Inference: Key Metrics, Patterns, and Opportunities | Bogdan Nicolae {Bogdan Nicolae Dblpifxeffd}
