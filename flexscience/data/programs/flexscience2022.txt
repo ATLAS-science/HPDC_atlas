@@ -1,0 +1,6 @@
+# FlexScience 2022 (workshop no. 12), held with HPDC 2022
+# source: https://dblp.org/ (conf/flexscience/2022; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+iSeSA: Towards Migrating HPC and AI Workloads to Serverless Platform | Dheeraj Chahal {Dheeraj Chahal Dblpfgxidfd}; Pradeep Gameria {Pradeep Gameria Dblpdgdxaadd}; Rajesh Kulkarni {Rajesh Kulkarni Dblpbdixbbib}; Amit Kalele {Amit Kalele Dblpbhfxfhfg}
+A Software Ecosystem for Deploying Deep Learning in Gravitational Wave Physics | Alec Gunny {Alec Gunny Dblpdgcxjifj}; Dylan S. Rankin {Dylan S. Rankin Dblpcdgxhajg}; Philip C. Harris {Philip C. Harris Dblpcgixbjeh}; Erik Katsavounidis {Erik Katsavounidis Dblpcfexdbcf}; Ethan Marx {Ethan Marx Dblpdaexiadd}; Muhammed Saleem {Muhammed Saleem Dblpdgdxaebg}; Michael Coughlin {Michael Coughlin Dblpbejxjdab}; William Benoit {William Benoit Dblpdgcxjiih}
+Large Scale Caching and Streaming of Training Data for Online Deep Learning | Jie Liu {Jie Liu Dblpadxcbdeyjg}; Bogdan Nicolae {Bogdan Nicolae Dblpifxeffd}; Dong Li {Dong Li Dblpehxeicgyb}; Justin M. Wozniak {Justin M. Wozniak Dblpadxehie}; Tekin Bicer {Tekin Bicer Dblpdaxjaid}; Zhengchun Liu {Zhengchun Liu Dblpbdixieie}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}

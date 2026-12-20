@@ -1,0 +1,8 @@
+# ORMaCloud 2013 (workshop no. 1), held with HPDC 2013
+# source: https://dblp.org/ (conf/hpdc/2013ormacloud; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Meryn: open, SLA-driven, cloud bursting PaaS | Djawida Dib {Djawida Dib Dblpbbixaedd}; Nikos Parlavantzas {Nikos Parlavantzas Dblphdxfebc}; Christine Morin {Christine Morin Dblpdcxdchj}
+Smart cloud federation simulations with CloudSim | Gaetano F. Anastasi {Gaetano F. Anastasi Dblpbdxhfgi}; Emanuele Carlini {Emanuele Carlini Dblpjgxicic}; Patrizio Dazzi {Patrizio Dazzi Dblpdxpatriziodazzi}
+Integrating acceleration devices using CometCloud | Thomas H. Beach {Thomas H. Beach Dblpbdaxahed}; Omer F. Rana {Omer F. Rana Dblprxomerfrana}; Nick J. Avis {Nick J. Avis Dblpeixedjj}
+Fast (re-)configuration of mixed on-demand and spot instance pools for high-throughput computing | Alexandra Vintila {Alexandra Vintila Dblpbgfxadaa}; Ana-Maria Oprescu {Ana-Maria Oprescu Dblpcaxbcid}; Thilo Kielmann {Thilo Kielmann Dblpkxthilokielmann}
+Analysis of control-theoretic predictive strategies for the adaptation of distributed parallel computations | Gabriele Mencagli {Gabriele Mencagli Dblpifxffeb}; Marco Vanneschi {Marco Vanneschi Dblpeaxebfh}

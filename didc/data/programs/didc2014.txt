@@ -1,0 +1,11 @@
+# DIDC 2014 (workshop no. 6), held with HPDC 2014
+# source: https://dblp.org/ (conf/hpdc/2014dict; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Big data challenges in simulation-based science | Manish Parashar {Manish Parashar Dblppxmanishparashar}
+Self managing monitoring for highly elastic large scale cloud deployments | Jonathan Stuart Ward {Jonathan Stuart Ward Dblpgixbbegh}; Adam Barker {Adam Barker Dblpcexbjfj}
+Reconfigurable network testbed for evaluation of datacenter topologies | William Clay Moody {William Clay Moody Dblpbdjxfbge}; Jason Anderson {Jason Anderson Dblpcfgxfhhe}; Kuang-Ching Wang {Kuang-Ching Wang Dblphcxfebg}; Amy W. Apon {Amy W. Apon Dblpaxamywapon}
+Chisel++: handling partitioning skew in MapReduce framework using efficient range partitioning technique | Prateek Dhawalia {Prateek Dhawalia Dblpbdhxijbd}; Sriram Kailasam {Sriram Kailasam Dblpgdxjjjf}; Dharanipragada Janakiram {Dharanipragada Janakiram Dblprxdjanakiram}
+A paradigm shift in GP-GPU computing: task based execution of applications with dynamic data dependencies | Mehmet E. Belviranli {Mehmet E. Belviranli Dblpjixjecd}; Chih-Hsun Chou {Chih-Hsun Chou Dblpigxcffg}; Laxmi N. Bhuyan {Laxmi N. Bhuyan Dblpbxlaxminbhuyan}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}
+A performance and energy analysis of I/O management approaches for exascale systems | Orcun Yildiz {Orcun Yildiz Dblpbfcxacaf}; Matthieu Dorier {Matthieu Dorier Dblpeexjaic}; Shadi Ibrahim {Shadi Ibrahim Dblpaaxjib}; Gabriel Antoniu {Gabriel Antoniu Dblpaxgabrielantoniu}
+Computational challenges in the analysis of large, sparse, spatiotemporal data | Ian Kelley {Ian Kelley Dblpaaxeffa}; Joshua Evan Blumenstock {Joshua Evan Blumenstock Dblpacxjaj}
+FAST: flexible automated synchronization transfer | Rosa Filgueira {Rosa Filgueira Dblpdhxeghc}; Iraklis A. Klampanos {Iraklis A. Klampanos Dblpecxfehi}; Yusuke Tanimura {Yusuke Tanimura Dblpbcxfhhj}; Malcolm P. Atkinson {Malcolm P. Atkinson Dblpaxmalcolmpatkinson}

@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:amy-w-apon-dblpaxamywapon, dblp: "a/AmyWApon"}
+  - {id: name:antoine-h-c-van-kampen-dblpgexgcii, dblp: "64/6288"}
+  - {id: name:carl-kesselman-dblpagxeehh, dblp: "06/4477"}
+  - {id: name:chathuri-wimalasena-dblpbdjxfdde, dblp: "139/5334"}
+  - {id: name:chris-a-mattmann-dblpmxchrismattmann, dblp: "m/ChrisMattmann"}
+  - {id: name:craig-a-stewart-dblpefxcadj, dblp: "45/2039"}
+  - {id: name:eric-a-wernert-dblpjcxcaai, dblp: "92/2008"}
+  - {id: name:flavio-villanustre-dblpbejxhghf, dblp: "149/7675"}
+  - {id: name:ganesh-gopalakrishnan-dblpgxggopalakrishnan, dblp: "g/GGopalakrishnan"}
+  - {id: name:geof-sawaya-dblpgixfdch, dblp: "68/5327"}
+  - {id: name:ian-t-foster-dblpfxiantfoster, dblp: "f/IanTFoster"}
+  - {id: name:jeremy-fischer-dblpbeixbcgf, dblp: "148/1265"}
+  - {id: name:julie-a-wernert-dblpbdfxgach, dblp: "135/6027"}
+  - {id: name:karl-czajkowski-dblpgcxfjbc, dblp: "62/5912"}
+  - {id: name:linh-bao-ngo-dblphexbijf, dblp: "74/1895"}
+  - {id: name:marlon-e-pierce-dblphcxiid, dblp: "72/883"}
+  - {id: name:michael-e-payne-dblpbdjxebgh, dblp: "139/4167"}
+  - {id: name:randy-w-heiland-dblphhxgjgc, dblp: "77/6962"}
+  - {id: name:richard-knepper-dblpgexfcgh, dblp: "64/5267"}
+  - {id: name:richard-taylor-dblpjbxdicf, dblp: "91/3825"}
+  - {id: name:robert-schuler-dblpgfxgjab, dblp: "65/6901"}
+  - {id: name:scott-koranda-dblpigxfdbi, dblp: "86/5318"}
+  - {id: name:shayan-shahand-dblpfjxihgj, dblp: "59/8769"}
+  - {id: name:silvia-delgado-olabarriaga-dblpoxsilviadelgadoolabarriaga, dblp: "o/SilviaDelgadoOlabarriaga"}
+  - {id: name:steven-tuecke-dblpgdxfgaf, dblp: "63/5605"}
+  - {id: name:sudhakar-pamidighantam-dblpdgxbcbf, dblp: "36/1215"}
+  - {id: name:suresh-marru-dblpajxbhga, dblp: "09/1760"}
+  - {id: name:von-welch-dblpcbxddb, dblp: "21/331"}
+  - {id: name:william-k-barnett-dblpdaxbaacf, dblp: "30/10025"}

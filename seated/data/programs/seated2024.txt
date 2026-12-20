@@ -1,0 +1,6 @@
+# SEATED 2024 (workshop no. 1), held with HPDC 2024
+# source: https://dblp.org/ (conf/seated/2024; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Analysis and Evaluation of Load Management Strategies in a Decentralized FaaS Environment: A Simulation-Based Framework | Federica Filippini {Federica Filippini Dblpcigxhhef}; Nicolas Calmi {Nicolas Calmi Dblpdjixdegd}; Luca Cavenaghi {Luca Cavenaghi Dblpdhixbcgd}; Emanuele Petriglia {Emanuele Petriglia Dblpebexdhic}; Marco Savi {Marco Savi Dblpbegxibeb}; Michele Ciavotta {Michele Ciavotta Dblpcgxdhai}
+Live Migration of Multi-Container Kubernetes Pods in Multi-Cluster Serverless Edge Systems | Leonardo Poggiani {Leonardo Poggiani Dblpecixcfef}; Carlo Puliafito {Carlo Puliafito Dblpcabxibcg}; Antonio Virdis {Antonio Virdis Dblpbfaxiidc}; Enzo Mingozzi {Enzo Mingozzi Dblpafxbedd}
+Comparing Actor-Critic and Neuroevolution Approaches for Traffic Offloading in FaaS-powered Edge Systems | Emanuele Petriglia {Emanuele Petriglia Dblpebexdhic}; Federica Filippini {Federica Filippini Dblpcigxhhef}; Giacomo Pracucci {Giacomo Pracucci Dblpecixcfee}; Marco Savi {Marco Savi Dblpbegxibeb}; Michele Ciavotta {Michele Ciavotta Dblpcgxdhai}

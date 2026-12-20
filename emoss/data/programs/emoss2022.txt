@@ -1,0 +1,8 @@
+# EMOSS 2022 (workshop no. 1), held with HPDC 2022
+# source: https://dblp.org/ (conf/hpdc/2022emoss; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+@invited Ephemeral Data Access Environments in the IO-SEA Project | Philippe Couvée {Philippe Couvée Dblpcggxccdb}
+Hierarchical Storage from NVMe to Tapes | Thomas Leibovici {Thomas Leibovici Dblpbgdxbjdf}
+@invited Tiered Storage: A Story of MarFS at LANL | Dave Bonnie {Dave Bonnie Dblpdcdxajdh}
+@invited One Big Happy Family: Sharing the S3 Layer between Ceph, CORTX, and DAOS | Andriy Tkachuk {Andriy Tkachuk Dblpdbixiehe}; Zuhair AlSader {Zuhair AlSader Dblpccgxdice}
+@invited Why a Data Plane Architecture is Critical for Optimizing Next-Generation Workloads | Shimon Ben David {Shimon Ben David Dblpdcdxagdg}

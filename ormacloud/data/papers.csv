@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,programme
+1,2013,paper,"Meryn: open, SLA-driven, cloud bursting PaaS",Djawida Dib; Nikos Parlavantzas; Christine Morin,,ormacloud2013.txt
+1,2013,paper,Smart cloud federation simulations with CloudSim,Gaetano F. Anastasi; Emanuele Carlini; Patrizio Dazzi,,ormacloud2013.txt
+1,2013,paper,Integrating acceleration devices using CometCloud,Thomas H. Beach; Omer F. Rana; Nick J. Avis,,ormacloud2013.txt
+1,2013,paper,Fast (re-)configuration of mixed on-demand and spot instance pools for high-throughput computing,Alexandra Vintila; Ana-Maria Oprescu; Thilo Kielmann,,ormacloud2013.txt
+1,2013,paper,Analysis of control-theoretic predictive strategies for the adaptation of distributed parallel computations,Gabriele Mencagli; Marco Vanneschi,,ormacloud2013.txt

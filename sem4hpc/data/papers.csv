@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,programme
+1,2016,keynote,Challenges in Transition,Kazuaki Ishizaki,,sem4hpc2016.txt
+1,2016,paper,Implementing an Efficient Path Based Equivalence Checker for Parallel Programs,Soumyadip Bandyopadhyay; Kunal Banerjee,,sem4hpc2016.txt
+1,2016,paper,The READEX Project for Dynamic Energy Efficiency Tuning,Michael Gerndt,,sem4hpc2016.txt
+1,2016,paper,LUT Optimization In Implementation Of Combinational Karatsuba Ofman On Virtex-6 FPGA,Deepak Kapoor; Rahul Yamasani; Saket Saurav; Abhishek Bajpai,,sem4hpc2016.txt
+1,2016,paper,Adaptive GPU Array Layout Auto-Tuning,Nicolas Weber; Michael Goesele,,sem4hpc2016.txt
+1,2016,paper,Developer Productivity in HPC Application Development: An Overview of Recent Techniques,Santonu Sarkar,,sem4hpc2016.txt
+1,2016,paper,Autotuning of MPI Applications Using PTF,Anna Sikora; Eduardo César; Isaías A. Comprés Ureña; Michael Gerndt,,sem4hpc2016.txt
+1,2016,paper,A Performance Optimization Framework for the Simultaneous Heterogeneous Computing Platforms,Shuo Li,,sem4hpc2016.txt
+2,2017,keynote,MPI Acceleration of Image Classification: Are We Seeing the Resurgence of MPI in Solving Big Data Problems?,Sameer Kumar,,sem4hpc2017.txt
+2,2017,paper,How Effective is Design Abstraction in Thrust?: An Empirical Evaluation,Ajai V. George; Sankar Manoj; Sanket R. Gupte; Santonu Sarkar,,sem4hpc2017.txt
+2,2017,paper,READEX Tool Suite for Energy-efficiency Tuning of HPC Applications,Anamika Chowdhury; Madhura Kumaraswamy; Michael Gerndt,,sem4hpc2017.txt
+2,2017,paper,PRESGen: A Fully Automatic Equivalence Checker for Validating Optimizing and Parallelizing Transformations,Soumyadip Bandyopadhyay; Kunal Banerjee,,sem4hpc2017.txt
+2,2017,paper,Using High Level GPU Tasks to Explore Memory and Communications Options on Heterogeneous Platforms,Chao Liu; Janki Bhimani; Miriam Leeser,,sem4hpc2017.txt

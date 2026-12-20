@@ -1,0 +1,8 @@
+# PERMAVOST 2022 (workshop no. 2), held with HPDC 2022
+# source: https://dblp.org/ (conf/hpdc/2022permavost; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+@keynote Performance Evaluation Through Simulation with SimGrid | Frédéric Suter {Frédéric Suter Dblpggxddeb}
+@keynote Integrating Visualization (and Visualization Experts) with Performance Analysis | Katherine E. Isaacs {Katherine E. Isaacs Dblpbcaxfcfi}
+An Overhead Analysis of MPI Profiling and Tracing Tools | Sascha Hunold {Sascha Hunold Dblphxsaschahunold}; Jordy I. Ajanohoun {Jordy I. Ajanohoun Dblpdajxhhjd}; Ioannis Vardas {Ioannis Vardas Dblpchhxdcja}; Jesper Larsson Träff {Jesper Larsson Träff Dblptxjltraff}
+Server-Side Workload Identification for HPC I/O Requests | Lu Pang {Lu Pang Dblpbjbxeggjyd}; Krishna Kant {Krishna Kant Dblpcfxcfheyb}
+PERMAVOST'22 Discussion Panel: Domain Scientists vs. Performance Analysis Tools: Advancing in HPC | Radita Liem {Radita Liem Dblpdajxfdib}; Connor Scully-Allison {Connor Francis Scully-Allison Dblpcdbxfgjd}; Ana Veroneze Solorzano {Ana Veroneze Solorzano Dblpdccxibfj}; Kristopher Keipert {Kristopher Keipert Dblpbhexebgj}; Rafael Ferreira da Silva {Rafael Ferreira da Silva Dblpaixbaaea}; Suraj P. Kesavan {Suraj P. Kesavan Dblpcfhxdbbe}; Tirthak Patel {Tirthak Patel Dblpcaixbidj}

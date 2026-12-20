@@ -1,0 +1,9 @@
+# FlexScience 2017 (workshop no. 8), held with HPDC 2017
+# source: https://api.crossref.org/works (the ACM records of the proceedings, DOI 10.1145/3086567; read 2026-12-20). dblp does not list this book.
+# Authors are joined to dblp by their full name where dblp has exactly one person of that name; the others are written by name only.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+The Part-Time Cloud: Enabling Balanced Elasticity Between Diverse Computing Environments | Dmitry Duplyakin {Dmitry Duplyakin Dblpbfbxffba}; David Johnson; Robert Ricci {Robert Ricci Dblpdhxcich}
+Enabling Interactive Analytics of Secure Data using Cloud Kotta | Yadu N. Babuji {Yadu N. Babuji Dblpbiixfjca}; Kyle Chard {Kyle Chard Dblpbaxgggb}; Eamon Duede {Eamon Duede Dblpbgexgcag}
+Cloud IaaS for Mass Spectrometry and Proteomics: On-Demand Coupling of Cloud Computing to Experimental Facilities | Brenden Judson {Brenden Judson Dblpbjdxhghi}; Garret McGrath; Elizabeth H. Peuchen; Matthew M. Champion; Paul Brenner {Paul Brenner Dblpbgbxhjha}
+Globus: A Case Study in Software as a Service for Scientists | Bryce Allen {Bryce Allen Dblpejxgfgg}; Rachana Ananthakrishnan {Rachana Ananthakrishnan Dblpgbxgaa}; Kyle Chard {Kyle Chard Dblpbaxgggb}; Ian Foster {Ian T. Foster Dblpfxiantfoster}; Ravi Madduri {Ravi K. Madduri Dblpacxbchc}; Jim Pruyne {Jim Pruyne Dblpcixhe}; Stephen Rosen {Stephen Rosen Dblpbcgxcagf}; Steve Tuecke
+AWS EC2 vs. Joyent's Triton: A Comparison of Docker Container-hosting Platforms | Vishaka Balasubramanian Sekar; Vrushali Patil; Michael Giusti; Aishwarya Bhide; Abhishek Gupta

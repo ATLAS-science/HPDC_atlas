@@ -1,0 +1,9 @@
+# FlexScience 2019 (workshop no. 10), held with HPDC 2019
+# source: https://dblp.org/ (conf/hpdc/2019sciencecloud; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+# front matter or no authors, left out: Session details: Session 2: Scientific Computing Based on Cloud
+# front matter or no authors, left out: Session details: Session 1: Converged Computing Infrastructures
+Horizontal or Vertical?: A Hybrid Approach to Large-Scale Distributed Machine Learning | Jinkun Geng {Jinkun Geng Dblpbhbxbabd}; Dan Li {Dan Li Dblpeixebifyb}; Shuai Wang {Shuai Wang Dblpecxbfadyci}
+ElasticPipe: An Efficient and Dynamic Model-Parallel Solution to DNN Training | Jinkun Geng {Jinkun Geng Dblpbhbxbabd}; Dan Li {Dan Li Dblpeixebifyb}; Shuai Wang {Shuai Wang Dblpecxbfadyci}
+Towards a Smart, Internet-Scale Cache Service for Data Intensive Scientific Applications | Yubo Qin {Yubo Qin Dblpcdgxeabc}; Anthony Simonet {Anthony Simonet Dblpbddxjfca}; Philip E. Davis {Philip E. Davis Dblpcacxghai}; Azita Nouri {Azita Nouri Dblpbhixchac}; Zhe Wang {Zhe Wang Dblphfxdbfiyfj}; Manish Parashar {Manish Parashar Dblppxmanishparashar}; Ivan Rodero {Ivan Rodero Dblpifxbdci}
+Deconstructing the 2017 Changes to AWS Spot Market Pricing | Matt Baughman {Matt Baughman Dblpccaxjchd}; Simon Caton {Simon Caton Dblpdfxbae}; Christian Haas {Christian Haas Dblpcfdxggea}; Ryan Chard {Ryan Chard Dblpbcexcbcc}; Rich Wolski {Rich Wolski Dblpwxrichardwolski}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Kyle Chard {Kyle Chard Dblpbaxgggb}

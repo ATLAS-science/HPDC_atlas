@@ -1,0 +1,13 @@
+# SOCP 2007 (workshop no. 1), held with HPDC 2007
+# source: https://dblp.org/ (conf/hpdc/2007socp; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+A QoS-based selection approach of autonomic grid services | Jonatha Anselmi {Jonatha Anselmi Dblpjixgajf}; Danilo Ardagna {Danilo Ardagna Dblpbdxbjjb}; Paolo Cremonesi {Paolo Cremonesi Dblpadxdcdd}
+McGrid: framework for optimizing grid middleware on multi-core processors | Rajdeep Bhowmik {Rajdeep Bhowmik Dblpcdxedha}; Chaitali Gupta {Chaitali Gupta Dblpbhxgbc}; Madhusudhan Govindaraju {Madhusudhan Govindaraju Dblpacxhadi}; Aneesh Aggarwal {Aneesh Aggarwal Dblphcxebic}
+Approaching a parallelized XML parser optimized for multi-coreprocessors | Michael R. Head {Michael R. Head Dblpiexcgbf}; Madhusudhan Govindaraju {Madhusudhan Govindaraju Dblpacxhadi}
+Benefits of alternate XML serialization formats in scientific computing | Jaakko Kangasharju {Jaakko Kangasharju Dblpbcxdjha}; Sasu Tarkoma {Sasu Tarkoma Dblpggxfgcj}
+Parallel XML processing by work stealing | Wei Lu {Wei Lu Dblpjixggbd}; Dennis Gannon {Dennis Gannon Dblpgxdennisgannon}
+Comparing semantic registries: OWLJessKB and InstanceStore | Simone A. Ludwig {Simone A. Ludwig Dblplxsimonealudwig}; Omer F. Rana {Omer F. Rana Dblprxomerfrana}
+SISC: providing efficient XML-based service-orientation for core OS functionality | Hermann Schloss {Hermann Schloss Dblpcexgiae}; Ingo Scholtes {Ingo Scholtes Dblpsxingoscholtes}; Peter Sturm {Peter Sturm Dblpsxpetersturm}
+Empowering distributed workflow with the data capacitor: maximizing lustre performance across the wide area network | Stephen C. Simms {Stephen C. Simms Dblpijxdda}; Gregory G. Pike {Gregory G. Pike Dblpcdxejie}; Scott Teige {Scott Teige Dblpjexffei}; Bret Hammond {Bret Hammond Dblpffxcbgd}; Yu Ma {Yu Ma Dblpidxejfa}; Larry L. Simms {Larry L. Simms Dblpbibxfaee}; C. Westneat {C. Westneat Dblpbibxfaed}; Douglas A. Balog {Douglas A. Balog Dblpfexhdb}
+Data transfer performance issues for a web services interface to synchrotron experiments | Donglai Zhang {Donglai Zhang Dblpgfxfica}; Paul D. Coddington {Paul D. Coddington Dblpgjxfdge}; Andrew L. Wendelborn {Andrew L. Wendelborn Dblpigxejhb}
+Comparing the use of bayesian networks and neural networks in response time modeling for service-oriented systems | Rui Zhang {Rui Zhang Dblpgaxcfdgydg}; Alan J. Bivens {Alan J. Bivens Dblpebxjbg}

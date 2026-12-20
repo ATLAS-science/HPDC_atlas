@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:albert-jan-boonstra-dblpfjxbaiff, dblp: "59/10855"}
+  - {id: name:ana-lucia-varbanescu-dblpgcxddba, dblp: "62/3310"}
+  - {id: name:andreas-wicenec-dblpbbjxfaac, dblp: "119/5002"}
+  - {id: name:andrew-d-cannon-dblpbbjxehif, dblp: "119/4785"}
+  - {id: name:bert-jan-offrein-dblpacxccdj, dblp: "02/2239"}
+  - {id: name:bin-fu-dblpgbxdccj, dblp: "61/3229"}
+  - {id: name:chen-wu-dblphixdcbd, dblp: "78/3213"}
+  - {id: name:eugene-fink-dblpfxeugenefink, dblp: "f/EugeneFink"}
+  - {id: name:fabio-andrijauskas-dblpbfxhhig, dblp: "15/7786"}
+  - {id: name:garth-gibson-dblpgxgarthagibson, dblp: "g/GarthAGibson"}
+  - {id: name:hanno-holties-dblpefaxigfe, dblp: "450/8654"}
+  - {id: name:henri-e-bal-dblpbxhenriebal, dblp: "b/HenriEBal"}
+  - {id: name:jaime-carbonell-dblpdacxbfea, dblp: "302/1540"}
+  - {id: name:jens-jelitto-dblphhxdfi, dblp: "77/358"}
+  - {id: name:john-w-romein-dblpcixceid, dblp: "28/2483"}
+  - {id: name:karel-van-der-veldt-dblphcxbahgj, dblp: "72/10769"}
+  - {id: name:kevin-vinsen-dblpjaxgggd, dblp: "90/6663"}
+  - {id: name:p-chris-broekema-dblpbhxfgbd, dblp: "17/5613"}
+  - {id: name:peter-maat-dblpcgfxghce, dblp: "265/6724"}
+  - {id: name:rama-malladi-dblpbeexeieg, dblp: "144/4846"}
+  - {id: name:richard-dodson-dblpbfhxicad, dblp: "157/8203"}
+  - {id: name:rob-v-van-nieuwpoort-dblpnxrvnieuwpoort, dblp: "n/RvNieuwpoort"}
+  - {id: name:ronald-nijboer-dblpbfbxeihc, dblp: "151/4872"}
+  - {id: name:ronald-p-luijten-dblpadxcedj, dblp: "03/2439"}
+  - {id: name:simon-portegies-zwart-dblpefxfcj, dblp: "45/529"}
+  - {id: name:ton-engbersen-dblphhxfhge, dblp: "77/5764"}
+  - {id: name:vyacheslav-v-kitaeff-dblpbbjxeihh, dblp: "119/4877"}

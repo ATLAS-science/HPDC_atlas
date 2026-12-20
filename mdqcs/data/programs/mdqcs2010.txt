@@ -1,0 +1,9 @@
+# MDQCS 2010 (workshop no. 1), held with HPDC 2010
+# source: https://dblp.org/ (conf/hpdc/2010; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# The papers are printed in the HPDC 2010 book; the workshop part was found by its pages, read against the workshop programme (see tools/import_workshops.py).
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Optimal enterprise data architecture using publish and subscribe | Carlo Batini {Carlo Batini Dblpgjxbdde}; Simone Grega {Simone Grega Dblpjgxdafg}; Andrea Maurino {Andrea Maurino Dblpebxdbgg}
+The development of QC standards for ARM data products | Krista Gaustad {Krista Gaustad Dblpiexifce}; Connor Flynn {Connor Flynn Dblpbdxifce}; Sherman Beus {Sherman Beus Dblphcxifce}; Brian Ermold {Brian Ermold Dblpafxifcf}
+A quality screening service for remote sensing data | Christopher Lynnes {Christopher Lynnes Dblphaxceh}; Edward Olsen {Edward Olsen Dblpgdxifcd}; Peter Fox {Peter Fox Dblpfxpeterfox}; Bruce Vollmer {Bruce Vollmer Dblpdixdchc}; Robert E. Wolfe {Robert E. Wolfe Dblpicxcc}; Shahin Samadi {Shahin Samadi Dblpbhxifce}
+Monitoring data quality in Kepler | Aisa Na'im {Aisa Na'im Dblpebxifce}; Daniel Crawl {Daniel Crawl Dblpebxdfej}; Maria Indrawan {Maria Indrawan Dblpcgxedb}; Ilkay Altintas {Ilkay Altintas Dblpjfxgehf}; Shulei Sun {Shulei Sun Dblpadxicfa}
+Towards long term data quality in a large scale biometrics experiment | Hoang Bui {Hoang Bui Dblpiixhfid}; Diane Wright {Diane Wright Dblpadxifcf}; Clarence Helm {Clarence Helm Dblpjexifce}; Rachel Witty {Rachel Witty Dblpghxifcd}; Patrick J. Flynn {Patrick J. Flynn Dblpefxcddi}; Douglas Thain {Douglas Thain Dblpidxbihb}

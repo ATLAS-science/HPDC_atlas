@@ -1,0 +1,7 @@
+# AI4Sys 2023 (workshop no. 1), held with HPDC 2023
+# source: https://api.crossref.org/works (the ACM records of the proceedings, DOI 10.1145/3588982; read 2026-12-20). dblp does not list this book.
+# Authors are joined to dblp by their full name where dblp has exactly one person of that name; the others are written by name only.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Towards Practical Machine Learning Frameworks for Performance Diagnostics in Supercomputers | Burak Aksar {Burak Aksar Dblpcefxgcff}; Efe Sencan {Efe Sencan Dblpddbxheca}; Benjamin Schwaller {Benjamin Schwaller Dblpcaixahgd}; Vitus J. Leung {Vitus J. Leung Dblphhxgfje}; Jim Brandt {Jim Brandt Dblpbaxcbda}; Brian Kulis {Brian Kulis Dblpedxdhdc}; Manuel Egele {Manuel Egele Dblpchxdbai}; Ayse K. Coskun {Ayse K. Coskun Dblphjxdjef}
+Streaming Machine Learning for Supporting Data Prefetching in Modern Data Storage Systems | Edson Ramiro Lucas Filho {Edson Ramiro Lucas Filho Dblpbejxjcga}; Lun Yang {Lun Yang Dblpbixhcea}; Kebo Fu; Herodotos Herodotou {Herodotos Herodotou Dblpcgxfbha}
+Anomaly Detection in Scientific Datasets using Sparse Representation | Aekyeung Moon {Aekyeung Moon Dblpcaixahed}; Minjun Kim; Jiaxi Chen {Jiaxi Chen Dblpeexbahgd}; Seung Woo Son {Seung Woo Son Dblpehxgbhbyb}

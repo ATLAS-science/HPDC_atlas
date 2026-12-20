@@ -1,0 +1,9 @@
+# BigSystem 2014 (workshop no. 1), held with HPDC 2014
+# source: https://dblp.org/ (conf/hpdc/2014bigsystem; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Syndicate: virtual cloud storage through provider composition | Jude C. Nelson {Jude C. Nelson Dblpbebxjbcg}; Larry L. Peterson {Larry L. Peterson Dblppxllpeterson}
+Software defined federated cyber-infrastructure for science and engineering | Javier Diaz Montes {Javier Diaz Montes Dblpchxbadd}; Moustafa AbdelBaky {Moustafa AbdelBaky Dblpbaxiiha}; Mengsong Zou {Mengsong Zou Dblpabxhfge}; Manish Parashar {Manish Parashar Dblppxmanishparashar}
+GatorCloud: a fine-grained and dynamic resourcesharing architecture for multiple cloud services | Ze Yu {Ze Yu Dblpdaxehfb}; Min Li {Min Li Dblpicxaybc}; Yang Liu {Yang Liu Dblpfbxdhba}; Xiaolin Li {Xiaolin Li Dblpahxghciyb}
+Accessing multiple clouds with cloudmesh | Gregor von Laszewski {Gregor von Laszewski Dblpcfxbbia}; Fugang Wang {Fugang Wang Dblpbcxhigj}; Hyungro Lee {Hyungro Lee Dblphcxbahig}; Heng Chen {Heng Chen Dblpaaxija}; Geoffrey Charles Fox {Geoffrey Charles Fox Dblpfxgeoffreyfox}
+Turning the tortoise to the hare: an alternative perspective on event handling in SDN | Soheil Hassas Yeganeh {Soheil Hassas Yeganeh Dblpigxbegc}; Yashar Ganjali {Yashar Ganjali Dblpdgxdhjf}
+Proposed metrics on ecosystem health | John Yates Monteith {John Yates Monteith Dblpagxjhei}; John D. McGregor {John D. McGregor Dblpmxjohndmcgregor}; John E. Ingram {John E. Ingram Dblpebxbbdaa}

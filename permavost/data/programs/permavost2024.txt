@@ -1,0 +1,6 @@
+# PERMAVOST 2024 (workshop no. 4), held with HPDC 2024
+# source: https://dblp.org/ (conf/permavost/2024; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Cost-Efficient Construction of Performance Models | Larissa Schmid {Larissa Schmid Dblpdbjxifgb}; Timur Saglam {Timur Saglam Dblpcaixgjfh}; Michael Selzer {Michael Selzer Dblpdixiaci}; Anne Koziolek {Anne Koziolek Dblpfbxbhfh}
+Using Benchmarking and Regression Models for Predicting CNN Training Time on a GPU | Peter Bryzgalov {Peter Bryzgalov Dblpbgaxccbg}; Toshiyuki Maeda {Toshiyuki Maeda Dblpcjxdaac}
+Benchmarking Machine Learning Applications on Heterogeneous Architecture using Reframe | Christopher Rae {Christopher Rae Dblpbcexaibg}; Joseph K. L. Lee {Joseph K. L. Lee Dblpdefxcffg}; James Richings {James Richings Dblpdfexibah}; Michèle Weiland {Michèle Weiland Dblphjxiajf}

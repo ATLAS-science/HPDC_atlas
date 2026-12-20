@@ -1,0 +1,6 @@
+# CLADE 2009 (workshop no. 7), held with HPDC 2009
+# source: https://dblp.org/ (conf/clade/2009; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+The benefits of service choreography for data-intensive computing | Adam Barker {Adam Barker Dblpcexbjfj}; Paolo Besana {Paolo Besana Dblpcexcaja}; David Robertson {David Robertson Dblprxdsrobertson}; Jon B. Weissman {Jon B. Weissman Dblpfcxeccf}
+Rebuilding debian using distributed computing | Lucas Nussbaum {Lucas Nussbaum Dblpbaxehdg}
+Deployment and management of large planar reflectarray antennas simulation on grid | Rémi Sharrock {Rémi Sharrock Dblpabxceia}; Fadi Khalil {Fadi Khalil Dblpbibxedfe}; Thierry Monteil {Thierry Monteil Dblphexcfih}; Hervé Aubert {Hervé Aubert Dblpegxhigg}; Fabio Coccetti {Fabio Coccetti Dblpdaxiffd}; Patricia Stolf {Patricia Stolf Dblpejxdddi}; Laurent Broto {Laurent Broto Dblpggxdehi}; Robert Plana {Robert Plana Dblpjgxcaid}

@@ -1,0 +1,8 @@
+# PERMAVOST 2021 (workshop no. 1), held with HPDC 2021
+# source: https://dblp.org/ (conf/permavost/2021; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+@keynote JUWELS Booster - Early User Experiences | Andreas Herten {Andreas Herten Dblpbehxgibj}
+TALP: A Lightweight Tool to Unveil Parallel Efficiency of Large-scale Executions | Víctor López {Víctor López Dblpjdxggchyd}; Guillem Ramirez-Miranda {Guillem Ramirez-Miranda Dblpcgfxdfcd}; Marta Garcia-Gasulla {Marta Garcia-Gasulla Dblpeaxhhif}
+Predicting How CNN Training Time Changes on Various Mini-Batch Sizes by Considering Convolution Algorithms and Non-GPU Time | Peter Bryzgalov {Peter Bryzgalov Dblpbgaxccbg}; Toshiyuki Maeda {Toshiyuki Maeda Dblpcjxdaac}; Yutaro Shigeto {Yutaro Shigeto Dblpbggxbgjj}
+On the Exploration and Optimization of High-Dimensional Architectural Design Space | Vincent Bode {Vincent Bode Dblpdchxjjhh}; Fariz Huseynli {Fariz Huseynli Dblpedbxehcg}; Martin Schreiber {Martin Schreiber Dblpahxjgdh}; Carsten Trinitis {Carsten Trinitis Dblpefxbcec}; Martin Schulz {Martin Schulz Dblpahxgffj}
+Panel Discussion on the Future of Performance Analysis and Engineering | Connor Francis Scully-Allison {Connor Francis Scully-Allison Dblpcdbxfgjd}; Radita Liem {Radita Liem Dblpdajxfdib}; Ana Veroneze Solorzano {Ana Veroneze Solorzano Dblpdccxibfj}; Jesús Labarta {Jesús Labarta Dblpihxejde}; Guido Juckeland {Guido Juckeland Dblpjdxdijd}; Lucas Mello Schnorr {Lucas Mello Schnorr Dblpfhxdhed}; Max P. Katz {Max P. Katz Dblpciexejii}; Olga Pearce {Olga Pearce Dblpdaxicba}

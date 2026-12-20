@@ -1,0 +1,42 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alan-j-bivens-dblpebxjbg, dblp: "41/916"}
+  - {id: name:andrew-l-wendelborn-dblpigxejhb, dblp: "86/4971"}
+  - {id: name:aneesh-aggarwal-dblphcxebic, dblp: "72/4182"}
+  - {id: name:bret-hammond-dblpffxcbgd, dblp: "55/2163"}
+  - {id: name:c-westneat-dblpbibxfaed, dblp: "181/5043"}
+  - {id: name:chaitali-gupta-dblpbhxgbc, dblp: "17/612"}
+  - {id: name:danilo-ardagna-dblpbdxbjjb, dblp: "13/1991"}
+  - {id: name:dennis-gannon-dblpgxdennisgannon, dblp: "g/DennisGannon"}
+  - {id: name:donglai-zhang-dblpgfxfica, dblp: "65/5820"}
+  - {id: name:douglas-a-balog-dblpfexhdb, dblp: "54/731"}
+  - {id: name:gregory-g-pike-dblpcdxejie, dblp: "23/4984"}
+  - {id: name:hermann-schloss-dblpcexgiae, dblp: "24/6804"}
+  - {id: name:ingo-scholtes-dblpsxingoscholtes, dblp: "s/IngoScholtes"}
+  - {id: name:jaakko-kangasharju-dblpbcxdjha, dblp: "12/3970"}
+  - {id: name:jonatha-anselmi-dblpjixgajf, dblp: "98/6095"}
+  - {id: name:larry-l-simms-dblpbibxfaee, dblp: "181/5044"}
+  - {id: name:madhusudhan-govindaraju-dblpacxhadi, dblp: "02/7038"}
+  - {id: name:michael-r-head-dblpiexcgbf, dblp: "84/2615"}
+  - {id: name:omer-f-rana-dblprxomerfrana, dblp: "r/OmerFRana"}
+  - {id: name:paolo-cremonesi-dblpadxdcdd, dblp: "03/3233"}
+  - {id: name:paul-d-coddington-dblpgjxfdge, dblp: "69/5364"}
+  - {id: name:peter-sturm-dblpsxpetersturm, dblp: "s/PeterSturm"}
+  - {id: name:rajdeep-bhowmik-dblpcdxedha, dblp: "23/4370"}
+  - {id: name:rui-zhang-dblpgaxcfdgydg, dblp: "60/2536-36"}
+  - {id: name:sasu-tarkoma-dblpggxfgcj, dblp: "66/5629"}
+  - {id: name:scott-teige-dblpjexffei, dblp: "94/5548"}
+  - {id: name:simone-a-ludwig-dblplxsimonealudwig, dblp: "l/SimoneALudwig"}
+  - {id: name:stephen-c-simms-dblpijxdda, dblp: "89/330"}
+  - {id: name:wei-lu-dblpjixggbd, dblp: "98/6613"}
+  - {id: name:yu-ma-dblpidxejfa, dblp: "83/4950"}

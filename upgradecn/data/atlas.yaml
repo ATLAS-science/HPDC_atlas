@@ -1,0 +1,24 @@
+# Settings of the UPGRADE-CN atlas. The workshop was always held together with HPDC, so it has no repository
+# of its own: it lives in the folder upgradecn/ of the HPDC atlas, and its page is docs/upgradecn/
+# (build: ATLAS_SUB=upgradecn). Made by tools/import_workshops.py.
+id: upgradecn
+short: "UPGRADE-CN"
+name: "Workshop on the Use of P2P, GRID and Agents for the Development of Content Networks"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/HPDC_atlas
+site: https://zebozebo702.github.io/HPDC_atlas/upgradecn/
+intro: >-
+  Every circle is a person who gave a paper or a talk at UPGRADE-CN, the Workshop on the Use of P2P, GRID and Agents for the Development of Content Networks:
+  a workshop on peer-to-peer systems, grids and software agents for content networks.
+  It was held together with HPDC, the ACM International Symposium on High-Performance Parallel and
+  Distributed Computing (2006-2009), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the first workshop (2006, as UPGRADE-CDN) is not in yet: its papers are in no open bibliography found. Also the programmes (sessions, session chairs, keynotes) of most years.
+talks_note: >-
+  Keynotes and invited talks are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

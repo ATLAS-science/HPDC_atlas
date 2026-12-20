@@ -1,0 +1,15 @@
+# MapReduce 2011 (workshop no. 2), held with HPDC 2011
+# source: https://api.crossref.org/works (the ACM records of the proceedings, DOI 10.1145/1996092; read 2026-12-20). dblp does not list this book.
+# Authors are joined to dblp by their full name where dblp has exactly one person of that name; the others are written by name only.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Otus: resource attribution in data-intensive clusters | Kai Ren {Kai Ren Dblpabxhfjcyb}; Julio López; Garth Gibson {Garth Gibson Dblpgxgarthagibson}
+Phoenix++: modular MapReduce for shared-memory systems | Justin Talbot {Justin Talbot Dblphbxccfa}; Richard M. Yoo {Richard M. Yoo Dblpjcxeceb}; Christos Kozyrakis {Christos Kozyrakis Dblpkxchristoforosekozyrakis}
+Static type checking of Hadoop MapReduce programs | Jens Dörre; Sven Apel {Sven Apel Dblpaxsvenapel}; Christian Lengauer {Christian Lengauer Dblplxclengauer}
+Beyond MapReduce | Greg Malewicz
+Exploring MapReduce efficiency with highly-distributed data | Michael Cardosa {Michael Cardosa Dblpddxdbh}; Chenyu Wang; Anshuman Nangia; Abhishek Chandra {Abhishek Chandra Dblpjhxdgci}; Jon Weissman {Jon Weissman Dblpeaexfcjc}
+Parallelizing large-scale data processing applications with data skew: a case study in product-offer matching | Ekaterina Gonina {Ekaterina Gonina Dblpfjxibbg}; Anitha Kannan {Anitha Kannan Dblpfixcifi}; John Shafer {John Shafer Dblpidxcadf}; Mihai Budiu {Mihai Budiu Dblpbxmihaibudiu}
+Tall and skinny QR factorizations in MapReduce architectures | Paul G. Constantine {Paul G. Constantine Dblpadxdhhj}; David F. Gleich {David F. Gleich Dblpeaxeefh}
+Rapid parallel genome indexing with MapReduce | Rohith K. Menon; Goutham P. Bhat; Michael C. Schatz {Michael C. Schatz Dblpijxhagf}
+Full-text indexing for optimizing selection operations in large-scale data analytics | Jimmy Lin {Jimmy Lin Dblpaaxhhdj}; Dmitriy Ryaboy; Kevin Weil {Kevin Weil Dblpecdxhdee}
+MapReducing a genomic sequencing workflow | Luca Pireddu {Luca Pireddu Dblpgfxghbd}; Simone Leo {Simone Leo Dblpefxhiag}; Gianluigi Zanetti {Gianluigi Zanetti Dblpcaxgjde}
+Future of MapReduce for scientific computing | Gilles Fedak {Gilles Fedak Dblpdexdigc}; Geoffrey Fox {Geoffrey Fox Dblpdcixcgha}; Gabriel Antoniu {Gabriel Antoniu Dblpaxgabrielantoniu}; Haiwu He {Haiwu He Dblpehxeahj}

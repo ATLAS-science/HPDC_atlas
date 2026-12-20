@@ -1,0 +1,9 @@
+# MLCS 2018 (workshop no. 1), held with HPDC 2018
+# source: https://api.crossref.org/works (the ACM records of the proceedings, DOI 10.1145/3217871; read 2026-12-20). dblp does not list this book.
+# Authors are joined to dblp by their full name where dblp has exactly one person of that name; the others are written by name only.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Recurrent Neural Network Attention Mechanisms for Interpretable System Log Anomaly Detection | Andy Brown {Andy Brown Dblpfcxcif}; Aaron Tuor {Aaron Tuor Dblpbjfxibgb}; Brian Hutchinson {Brian Hutchinson Dblpjfxcfch}; Nicole Nichols {Nicole Nichols Dblpbjfxbbfd}
+Diagnosing NFS errors: Preliminary Findings from a Syslog Analysis of Bridges | Paridhi Choudhary {Paridhi Choudhary Dblpcbixgejb}; Raja Sooriamurthi {Raja Sooriamurthi Dblpabxdagg}; J. Ray Scott {J. Ray Scott Dblpibxffie}; Ed Hanna {Ed Hanna Dblpfdxhffd}; Jason Sommerfield {Jason Sommerfield Dblpejxghjd}; Anjana Kar {Anjana Kar Dblpbhcxbjhe}
+Work in Progress: Topic Modeling for HPC Job State Prediction | Alexandra DeLucia {Alexandra DeLucia Dblpchgxbdbj}; Elisabeth Baseman {Elisabeth Baseman Dblpbihxaiga}
+Causal Relationships amongst Sensors in the Trinity Supercomputer: work in progress | Ian Goetting; Elisabeth Baseman {Elisabeth Baseman Dblpbihxaiga}; Huiping Cao {Huiping Cao Dblpaexejc}
+RACC: Resource-Aware Container Consolidation using a Deep Learning Approach | Saurav Nanda {Saurav Nanda Dblpfcxhjih}; Thomas J. Hacker {Thomas J. Hacker Dblpicxfdcb}

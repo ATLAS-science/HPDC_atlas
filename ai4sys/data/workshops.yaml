@@ -1,0 +1,17 @@
+# All AI4Sys workshops, held together with HPDC (the ACM International Symposium on High-Performance
+# Parallel and Distributed Computing), at the same place, on the days before it.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the programme file
+# year     year it took place
+# dates    dates of the workshop (from the dblp record of its proceedings; "" = not known yet)
+# place    city and country: the place of HPDC that year
+# web      the dblp page of the proceedings
+# program  the file in data/programs/ with its papers ("" = not in yet)
+# checked  true when the dates were read on the record of the proceedings
+# host     the conference it was held together with: always HPDC, so in the joint atlas its galaxy
+#          lies inside the HPDC galaxy
+
+- {n: 1, year: 2023, dates: "August 10, 2023", place: "Orlando, Florida, USA", web: "https://doi.org/10.1145/3588982", program: "ai4sys2023.txt", checked: true, host: hpdc}   # 1st AI4Sys
+- {n: 2, year: 2024, dates: "June 3, 2024", place: "Pisa, Italy", web: "https://doi.org/10.1145/3660605", program: "ai4sys2024.txt", checked: true, host: hpdc}   # 2nd AI4Sys
+- {n: 3, year: 2025, dates: "July 20, 2025", place: "Notre Dame, Indiana, USA", web: "https://dblp.org/db/conf/hpdc/hpdc2025.html", program: "ai4sys2025.txt", checked: true, host: hpdc}   # 3rd AI4Sys
+- {n: 4, year: 2026, dates: "July 13, 2026", place: "Cleveland, Ohio, USA", web: "https://dblp.org/db/conf/hpdc/hpdc2026.html", program: "ai4sys2026.txt", checked: true, host: hpdc}   # 4th AI4Sys

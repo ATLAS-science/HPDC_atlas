@@ -1,0 +1,9 @@
+# FlexScience 2025 (workshop no. 15), held with HPDC 2025
+# source: https://dblp.org/ (conf/hpdc/2025; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# The papers are printed in the HPDC 2025 book; the workshop part was found by its pages, read against the workshop programme (see tools/import_workshops.py).
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Rusty-Cracker: A Multi-core Connected Components Library in Rust | Davide Rucci {Davide Rucci Dblpdfhxciig}; Daniele Sampietro {Daniele Sampietro Dblpcagxfddd}; Emanuele Carlini {Emanuele Carlini Dblpjgxicic}; Matteo Mordacchini {Matteo Mordacchini Dblphbxgebg}; Patrizio Dazzi {Patrizio Dazzi Dblpdxpatriziodazzi}
+Towards a Federated Approach to Complex Digital Twins | Hena Ahmed {Hena Ahmed Dblpdiixfbec}; Daniel Crawl {Daniel Crawl Dblpebxdfej}; Ilkay Altintas {Ilkay Altintas Dblpjfxgehf}
+RAPTOR: Reconfigurable Advanced Platform for Transdisciplinary Open Research | Hamed Najafi {Hamed Najafi Dblpcdaxdefe}; Pratik Poudel {Pratik Poudel Dblpbdjxjihf}; Kiavash Bahreini {Kiavash Bahreini Dblpecxiif}; Julio Ibarra {Julio Ibarra Dblpjgxdgeg}; Fahad Saeed {Fahad Saeed Dblpfbxddah}; Yuepeng Li {Yuepeng Li Dblpcddxjbjj}; Jayantha Obeysekera {Jayantha Obeysekera Dblpdfaxdhfi}; Jason Liu {Jason Liu Dblpahxgibjyb}
+Building Flexible Physics-Informed Neural Networks with Fast Fourier Transform Analysis | Reem Shehayib {Reem Shehayib Dblpebfxjahd}; Jayden Parker Vap {Jayden Parker Vap Dblpdbjxaeab}; Peter M. Kogge {Peter M. Kogge Dblpdaxgfea}
+Efficient and Cost-Effective HPC on the Cloud | Aditya Bhosale {Aditya Bhosale Dblpceixjcbi}; Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}; Sara Kokkila Schumacher {Sara Kokkila Schumacher Dblpcfcxcjci}

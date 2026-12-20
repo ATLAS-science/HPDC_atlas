@@ -1,0 +1,12 @@
+# MapReduce 2012 (workshop no. 3), held with HPDC 2012
+# source: https://api.crossref.org/works (the ACM records of the proceedings, DOI 10.1145/2287016; read 2026-12-20). dblp does not list this book.
+# Authors are joined to dblp by their full name where dblp has exactly one person of that name; the others are written by name only.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+C-MR: continuously executing MapReduce workflows on multi-core processors | Nathan Backman {Nathan Backman Dblpbhfxgefe}; Karthik Pattabiraman {Karthik Pattabiraman Dblpjbxfdee}; Rodrigo Fonseca {Rodrigo Fonseca Dblpfxrfonseca}; Ugur Cetintemel
+MapIterativeReduce: a framework for reduction-intensive data processing on azure clouds | Radu Tudoran {Radu Tudoran Dblpfgxchdf}; Alexandru Costan {Alexandru Costan Dblpibxcjbg}; Gabriel Antoniu {Gabriel Antoniu Dblpaxgabrielantoniu}
+Pilot-MapReduce: an extensible and flexible MapReduce implementation for distributed data | Pradeep Kumar Mantha {Pradeep Kumar Mantha Dblpbbhxdhcc}; Andre Luckow {Andre Luckow Dblpecixadac}; Shantenu Jha {Shantenu Jha Dblpfcxeeah}
+Investigation of data locality and fairness in MapReduce | Zhenhua Guo; Geoffrey Fox {Geoffrey Fox Dblpdcixcgha}; Mo Zhou {Mo Zhou Dblpcexeieg}
+Parallel iterative compilation: using MapReduce to speedup machine learning in compilers | Michele Tartara {Michele Tartara Dblpbbxjdfa}; Stefano Crespi Reghizzi {Stefano Crespi Reghizzi Dblpcxscrespireghizzi}
+Improving the diagnosis of mild hypertrophic cardiomyopathy with MapReduce | Pantazis Deligiannis {Pantazis Deligiannis Dblpbehxedic}; Hans-Wolfgang Loidl {Hans-Wolfgang Loidl Dblplxhwloidl}; Evangelia Kouidi {Evangelia Kouidi Dblpcbexdiia}
+SNP genotype calling with MapReduce | Simone Leo {Simone Leo Dblpefxhiag}; Luca Pireddu {Luca Pireddu Dblpgfxghbd}; Gianluigi Zanetti {Gianluigi Zanetti Dblpcaxgjde}
+Scalable regression tree learning on Hadoop using OpenPlanet | Wei Yin; Yogesh Simmhan {Yogesh Simmhan Dblpsxyogeshsimmhan}; Viktor K. Prasanna {Viktor K. Prasanna Dblppxviktorkprasanna}

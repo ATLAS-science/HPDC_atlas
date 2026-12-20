@@ -1,0 +1,48 @@
+edition,year,kind,title,people,session,programme
+1,2008,paper,FREERIDE-G: enabling distributed processing of large datasets,Leonid Glimcher; Gagan Agrawal,,didc2008.txt
+1,2008,paper,Accelerating large-scale data exploration through data diffusion,Ioan Raicu; Yong Zhao; Ian T. Foster; Alex Szalay,,didc2008.txt
+1,2008,paper,DIMM: a distributed metadata management for data-intensive HPC environments,Brandon Szeliga; John Cavicchio; Weisong Shi,,didc2008.txt
+1,2008,paper,Data transfers in the grid: workload analysis of globus GridFTP,Nicolas Kourtellis; Lydia Prieto; Adriana Iamnitchi; Gustavo Zarrate; Dan Fraser,,didc2008.txt
+1,2008,paper,Dynamically tuning level of parallelism in wide area data transfers,Esma Yildirim; Mehmet Balman; Tevfik Kosar,,didc2008.txt
+1,2008,paper,A generalized replica placement strategy to optimize latency in a wide area distributed storage system,John A. Chandy,,didc2008.txt
+1,2008,paper,Amazon S3 for science grids: a viable solution?,Mayur R. Palankar; Adriana Iamnitchi; Matei Ripeanu; Simson Garfinkel,,didc2008.txt
+2,2009,paper,Data-driven batch scheduling,John Bent; Timothy E. Denehy; Miron Livny; Andrea C. Arpaci-Dusseau; Remzi H. Arpaci-Dusseau,,didc2009.txt
+2,2009,paper,A distributed architecture for data mining and integration,Malcolm P. Atkinson; Jano I. van Hemert; Liangxiu Han; Ally Hume; Chee Sun Liew,,didc2009.txt
+2,2009,paper,Balancing TCP buffer vs parallel streams in application level throughput optimization,Esma Yildirim; Dengpan Yin; Tevfik Kosar,,didc2009.txt
+2,2009,paper,Abstract storage: moving file format-specific abstractions intopetabyte-scale storage systems,Joe B. Buck; Noah Watkins; Carlos Maltzahn; Scott A. Brandt,,didc2009.txt
+3,2010,paper,Characterising a grid site's traffic,Tiejun Ma; Yehia El-khatib; Michael Mackay; Christopher Edwards,,didc2010.txt
+3,2010,paper,A data transfer framework for large-scale science experiments,Wantao Liu; Brian Tieman; Rajkumar Kettimuthu; Ian T. Foster,,didc2010.txt
+3,2010,paper,Towards optimising distributed data streaming graphs using parallel streams,Chee Sun Liew; Malcolm P. Atkinson; Jano I. van Hemert; Liangxiu Han,,didc2010.txt
+3,2010,paper,Detouring and replication for fast and reliable internet-scale stream processing,Christopher McConnell; Fan Ping; Jeong-Hyon Hwang,,didc2010.txt
+3,2010,paper,File-access patterns of data-intensive workflow applications and their implications to distributed filesystems,Takeshi Shibata; SungJun Choi; Kenjiro Taura,,didc2010.txt
+3,2010,paper,Versioning for workflow evolution,Eran Chinthaka Withana; Beth Plale; Roger S. Barga; Nelson Araujo,,didc2010.txt
+3,2010,paper,ROARS: a scalable repository for data intensive scientific computing,Hoang Bui; Peter Bui; Patrick J. Flynn; Douglas Thain,,didc2010.txt
+3,2010,paper,GatorShare: a file system framework for high-throughput data management,Jiangyan Xu; Renato J. O. Figueiredo,,didc2010.txt
+4,2011,paper,Wide area placement of data replicas for fast and highly available data access,Fan Ping; Jeong-Hyon Hwang; Xiaohu Li; Christopher McConnell; Rohini Vabbalareddy,,didc2011.txt
+4,2011,paper,Preference driven server selection in peer-2-peer data sharing systems,AbdelHamid Elwaer; Ian J. Taylor; Omer F. Rana,,didc2011.txt
+4,2011,paper,Early experience with the distributed nebula cloud,Jon B. Weissman; Pradeep Sundarrajan; Abhishek Gupta; Matthew Ryden; Rohit Nair; Abhishek Chandra,,didc2011.txt
+4,2011,paper,Towards transparent integration of heterogeneous cloud storage platforms,Ilja Livenson; Erwin Laure,,didc2011.txt
+4,2011,paper,Clause-iteration with MapReduce to scalably query datagraphs in the SHARD graph-store,Kurt Rohloff; Richard E. Schantz,,didc2011.txt
+4,2011,paper,Integrated data placement and task assignment for scientific workflows in clouds,Ümit V. Çatalyürek; Kamer Kaya; Bora Uçar,,didc2011.txt
+5,2012,paper,Data-intensive discoveries in science: the fourth paradigm,Alex Szalay,,didc2012.txt
+5,2012,paper,Job and data clustering for aggregate use of multiple production cyberinfrastructures,Ketan Maheshwari; Allan Espinosa; Daniel S. Katz; Michael Wilde; Zhao Zhang; Ian T. Foster; Scott Callaghan; Philip Maechling,,didc2012.txt
+5,2012,paper,Semantic based data collection for large scale cloud systems,Jonathan Stuart Ward; Adam Barker,,didc2012.txt
+5,2012,paper,Consistency and fault tolerance for erasure-coded distributed storage systems,Kathrin Peter; Alexander Reinefeld,,didc2012.txt
+5,2012,paper,Experiences with 100Gbps network applications,Mehmet Balman; Eric Pouyoul; Yushu Yao; E. Wes Bethel; Burlen Loring; Prabhat; John Shalf; Alex Sim; Brian L. Tierney,,didc2012.txt
+5,2012,paper,A study of lustre networking over a 100 gigabit wide area network with 50 milliseconds of latency,Scott Michael; Liang Zhen; Robert Henschel; Stephen C. Simms; Eric Barton; Matthew R. Link,,didc2012.txt
+5,2012,paper,Virtual network on demand: dedicating network resources to distributed scientific workflows,Dimitrios Katramatos; Sushant Sharma; Dantong Yu,,didc2012.txt
+6,2014,paper,Big data challenges in simulation-based science,Manish Parashar,,didc2014.txt
+6,2014,paper,Self managing monitoring for highly elastic large scale cloud deployments,Jonathan Stuart Ward; Adam Barker,,didc2014.txt
+6,2014,paper,Reconfigurable network testbed for evaluation of datacenter topologies,William Clay Moody; Jason Anderson; Kuang-Ching Wang; Amy W. Apon,,didc2014.txt
+6,2014,paper,Chisel++: handling partitioning skew in MapReduce framework using efficient range partitioning technique,Prateek Dhawalia; Sriram Kailasam; Dharanipragada Janakiram,,didc2014.txt
+6,2014,paper,A paradigm shift in GP-GPU computing: task based execution of applications with dynamic data dependencies,Mehmet E. Belviranli; Chih-Hsun Chou; Laxmi N. Bhuyan; Rajiv Gupta,,didc2014.txt
+6,2014,paper,A performance and energy analysis of I/O management approaches for exascale systems,Orcun Yildiz; Matthieu Dorier; Shadi Ibrahim; Gabriel Antoniu,,didc2014.txt
+6,2014,paper,"Computational challenges in the analysis of large, sparse, spatiotemporal data",Ian Kelley; Joshua Evan Blumenstock,,didc2014.txt
+6,2014,paper,FAST: flexible automated synchronization transfer,Rosa Filgueira Vicente; Iraklis A. Klampanos; Yusuke Tanimura; Malcolm P. Atkinson,,didc2014.txt
+7,2016,keynote,Towards Convergence of Extreme Computing and Big Data Centers,Satoshi Matsuoka,,didc2016.txt
+7,2016,paper,Minimising the Execution of Unknown Bag-of-Task Jobs with Deadlines on the Cloud,Long Thai; Blesson Varghese; Adam Barker,,didc2016.txt
+7,2016,paper,Experiences with Performing MapReduce Analysis of Scientific Data on HPC Platforms,Diana Moise,,didc2016.txt
+7,2016,paper,"Rethinking High Performance Computing Platforms: Challenges, Opportunities and Recommendations",Ole Weidner; Malcolm P. Atkinson; Adam Barker; Rosa Filgueira Vicente,,didc2016.txt
+7,2016,paper,Efficient and Scalable Workflows for Genomic Analyses,Subho S. Banerjee; Arjun P. Athreya; Liudmila S. Mainzer; C. Victor Jongeneel; Wen-mei W. Hwu; Zbigniew T. Kalbarczyk; Ravishankar K. Iyer,,didc2016.txt
+7,2016,paper,Persistent Data Staging Services for Data Intensive In-situ Scientific Workflows,Melissa Romanus; Fan Zhang; Tong Jin; Qian Sun; Hoang Bui; Manish Parashar; Jong Youl Choi; Saloman Janhunen; Robert Hager; Scott Klasky; Choong-Seock Chang; Ivan Rodero,,didc2016.txt
+7,2016,paper,SIDI: A Scalable in-Memory Density-based Index for Spatial Databases,Duc Hai Nguyen; Khue Doan; Tran Vu Pham,,didc2016.txt

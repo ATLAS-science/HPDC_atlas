@@ -1,0 +1,10 @@
+# P-RECS 2018 (workshop no. 1), held with HPDC 2018
+# source: https://api.crossref.org/works (the ACM records of the proceedings, DOI 10.1145/3214239; read 2026-12-20). dblp does not list this book.
+# Authors are joined to dblp by their full name where dblp has exactly one person of that name; the others are written by name only.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+MonEx: An Integrated Experiment Monitoring Framework Standing on Off-The-Shelf Components | Abdulqawi Saif {Abdulqawi Saif Dblpcdexdiha}; Alexandre Merlin {Alexandre Merlin Dblpcejxdfcf}; Lucas Nussbaum {Lucas Nussbaum Dblpbaxehdg}; Ye-Qiong Song {Ye-Qiong Song Dblpcjxgibe}
+Improving Reproducibility of Distributed Computational Experiments | Quan Pham; Tanu Malik {Tanu Malik Dblpmxtanumalik}; Dai Hai Ton That {Dai Hai Ton That Dblpbgixajac}; Andrew Youngdahl {Andrew Youngdahl Dblpcbixhbcg}
+Enabling the Verification of Computational Results: An Empirical Evaluation of Computational Reproducibility | Victoria Stodden {Victoria Stodden Dblpedxeghf}; Matthew S. Krafczyk {Matthew Krafczyk Dblpcedxgcad}; Adhithya Bhaskar {Adhithya Bhaskar Dblpcedxgccg}
+Popper Pitfalls: Experiences Following a Reproducibility Convention | Michael A. Sevilla {Michael A. Sevilla Dblpbffxfefa}; Carlos Maltzahn {Carlos Maltzahn Dblpidxcbde}
+Software Provenance: Track the Reality Not the Virtual Machine | David Wilkinson {David Wilkinson Dblpegxebij}; Luís Oliveira {Luís Oliveira Dblpbbhxdcjayc}; Daniel Mossé {Daniel Mossé Dblpmxdanielmosse}; Bruce Childers {Bruce Childers Dblpdefxfgdi}
+Supporting Long-term Reproducible Software Execution | Luís Oliveira {Luís Oliveira Dblpbbhxdcjayc}; David Wilkinson {David Wilkinson Dblpegxebij}; Daniel Mossé {Daniel Mossé Dblpmxdanielmosse}; Bruce Childers {Bruce Childers Dblpdefxfgdi}

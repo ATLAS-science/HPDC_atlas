@@ -1,0 +1,10 @@
+# QUASAR 2025 (workshop no. 2), held with HPDC 2025
+# source: https://dblp.org/ (conf/hpdc/2025; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# The papers are printed in the HPDC 2025 book; the workshop part was found by its pages, read against the workshop programme (see tools/import_workshops.py).
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+On Matching in Multipartite Quantum Routers | Dagmar Bruß {Dagmar Bruß Dblpdjxfjif}; Luis Gindorf {Luis Gindorf Dblpebfxicbe}; Julia Kunzelmann {Julia Kunzelmann Dblpebfxjajj}; Christian Laußmann {Christian Laußmann Dblpdcaxadjb}; Jörg Rothe {Jörg Rothe Dblprxjorgrothe}
+Scaling Grover's Search for Large Solution Spaces | Simone Faro {Simone Faro Dblpjcxfgag}; Francesco Pio Marino {Francesco Pio Marino Dblpcehxbbhe}
+A Quantum Virtual Machine for Execution of Oracles | Ulrik de Muelenaere {Ulrik de Muelenaere Dblpdjfxhaci}
+Quantum-Based SMT Solving for String Theory | Beatrice Casey {Beatrice Casey Dblpdfcxehij}; Joanna C. S. Santos {Joanna C. S. Santos Dblpbbfxehhc}; Andrew Hennessee {Andrew Hennessee Dblpdgaxddhi}
+High-level quantum algorithm programming using Silq | Viktorija Bezganovic {Viktorija Bezganovic Dblpdiixdghd}; Marco Lewis {Marco Lewis Dblpdadxfabg}; Sadegh Soudjani {Sadegh Soudjani Dblpcdxbachj}; Paolo Zuliani {Paolo Zuliani Dblpjdxfaga}
+Qutes: A High-Level Quantum Programming Language for Simplified Quantum Computing | Simone Faro {Simone Faro Dblpjcxfgag}; Francesco Pio Marino {Francesco Pio Marino Dblpcehxbbhe}; Gabriele Messina {Gabriele Messina Dblpbchxfcfeyc}

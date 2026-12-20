@@ -1,0 +1,7 @@
+# QUASAR 2024 (workshop no. 1), held with HPDC 2024
+# source: https://dblp.org/ (conf/quasar/2024; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Speeding up Answer Set Programming by Quantum Computing | Riccardo Romanello {Riccardo Romanello Dblpdcixjhcf}; Davide Della Giustina {Davide Della Giustina Dblpbddxhbgb}; Stefano Pessotto {Stefano Pessotto Dblpdihxcacg}; Carla Piazza {Carla Piazza Dblppxcarlapiazza}
+Multi-Class Quantum Convolutional Neural Networks | Marco Mordacci {Marco Mordacci Dblpdhgxfbbf}; Davide Ferrari {Davide Ferrari Dblpbeexehjfyc}; Michele Amoretti {Michele Amoretti Dblpdaxdfhg}
+Practical Implementation of a Quantum String Matching Algorithm | Francesco Pio Marino {Francesco Pio Marino Dblpcehxbbhe}; Simone Faro {Simone Faro Dblpjcxfgag}; Antonio Scardace {Antonio Scardace Dblpdbaxbhgb}
+Quantum Transfer Learning for Sentiment Analysis: an experiment on an Italian corpus | Giuseppe Buonaiuto {Giuseppe Buonaiuto Dblpdghxccah}; Raffaele Guarasci {Raffaele Guarasci Dblpbhexhbjc}; Massimo Esposito {Massimo Esposito Dblpgjxdehd}

@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,programme
+1,2015,paper,"Lessons from Industry for Science Cyberinfrastructure: Simplicity, Scale, and Sustainability via SaaS/PaaS",Ian T. Foster,,scream2015.txt
+1,2015,paper,Dynamic Provisioning of Data Intensive Computing Middleware Frameworks: A Case Study,Linh Bao Ngo; Michael E. Payne; Flavio Villanustre; Richard Taylor; Amy W. Apon,,scream2015.txt
+1,2015,paper,Achieving Formal Parallel Program Debugging by Incentivizing CS/HPC Collaborative Tool Development,Ganesh Gopalakrishnan; Geof Sawaya,,scream2015.txt
+1,2015,paper,Apache Airavata as a Laboratory: Architecture and Case Study for Component-Based Gateway Middleware,Suresh Marru; Marlon E. Pierce; Sudhakar Pamidighantam; Chathuri Wimalasena,,scream2015.txt
+1,2015,keynote,A Revisiting of the Anatomy and Physiology of the Grid,Chris A. Mattmann,,scream2015.txt
+1,2015,paper,Authentication and Authorization Considerations for a Multi-tenant Service,Randy W. Heiland; Scott Koranda; Suresh Marru; Marlon E. Pierce; Von Welch,,scream2015.txt
+1,2015,paper,Data Centric Discovery with a Data-Oriented Architecture,Robert Schuler; Carl Kesselman; Karl Czajkowski,,scream2015.txt
+1,2015,paper,Science Gateway Canvas: A business reference model for Science Gateways,Shayan Shahand; Antoine H. C. van Kampen; Sílvia Delgado Olabarriaga,,scream2015.txt
+1,2015,paper,Jetstream: A Distributed Cloud Infrastructure for Underresourced higher education communities,Jeremy Fischer; Steven Tuecke; Ian T. Foster; Craig A. Stewart,,scream2015.txt
+1,2015,paper,Sustained Software for Cyberinfrastructure: Analyses of Successful Efforts with a Focus on NSF-funded Software,Craig A. Stewart; William K. Barnett; Eric A. Wernert; Julie A. Wernert; Von Welch; Richard Knepper,,scream2015.txt

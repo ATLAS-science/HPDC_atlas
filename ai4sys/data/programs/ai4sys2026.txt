@@ -1,0 +1,7 @@
+# AI4Sys 2026 (workshop no. 4), held with HPDC 2026
+# source: https://dblp.org/ (conf/hpdc/2026; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# The papers are printed in the HPDC 2026 book; the workshop part was found by its pages, read against the workshop programme (see tools/import_workshops.py).
+# programme: https://ai4sys.github.io/ (read 2026-12-20)
+HAT-MPI: Hierarchical Auto Tuning of MPI Inter-Node Communication on InfiniBand Clusters | Sungjae Lee {Sungjae Lee Dblpjhxgefi}; Sam Tilford {Sam Tilford Dblpeeaxhhdg}; Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}
+@keynote Keynote | Gal Oren {Gal Oren Dblpbidxahdf}
+@invited Invited talk | Kunal Rao {Kunal Rao Dblpeexbadgh}

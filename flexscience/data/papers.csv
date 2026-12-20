@@ -1,0 +1,101 @@
+edition,year,kind,title,people,session,programme
+1,2010,paper,Early observations on the performance of Windows Azure,Zach Hill; Jie Li; Ming Mao; Arkaitz Ruiz-Alvarez; Marty Humphrey,,flexscience2010.txt
+1,2010,paper,An overview of the Open Science Data Cloud,Robert L. Grossman; Yunhong Gu; Joe Mambretti; Michal Sabala; Alexander S. Szalay; Kevin P. White,,flexscience2010.txt
+1,2010,paper,Providing a cloud network infrastructure on a supercomputer,Jonathan Appavoo; Amos Waterland; Dilma Da Silva; Volkmar Uhlig; Bryan S. Rosenburg; Eric Van Hensbergen; Jan Stoess; Robert W. Wisniewski; Udo Steinberg,,flexscience2010.txt
+1,2010,paper,Case study for running HPC applications in public clouds,Qiming He; Shujia Zhou; Ben Kobler; Daniel C. Duffy; Tom McGlynn,,flexscience2010.txt
+1,2010,paper,Exploring application and infrastructure adaptation on hybrid grid-cloud infrastructure,Hyunjoo Kim; Yaakoub El Khamra; Shantenu Jha; Manish Parashar,,flexscience2010.txt
+1,2010,paper,AzureBlast: a case study of developing science applications on the cloud,Wei Lu; Jared Jackson; Roger S. Barga,,flexscience2010.txt
+1,2010,paper,Seeking supernovae in the clouds: a performance study,Keith R. Jackson; Lavanya Ramakrishnan; Karl J. Runge; Rollin C. Thomas,,flexscience2010.txt
+1,2010,paper,Migrating a (large) science database to the cloud,Ani Thakar; Alexander S. Szalay,,flexscience2010.txt
+1,2010,paper,Reshaping text data for efficient processing on Amazon EC2,Gabriela Turcu; Ian T. Foster; Svetlozar Nestorov,,flexscience2010.txt
+1,2010,paper,Comparison of resource platform selection approaches for scientific workflows,Yogesh L. Simmhan; Lavanya Ramakrishnan,,flexscience2010.txt
+1,2010,paper,A perspective on scientific cloud computing,Craig A. Lee,,flexscience2010.txt
+2,2011,paper,The case for being lazy: how to leverage lazy evaluation in MapReduce,Kristi Morton; Magdalena Balazinska; Dan Grossman; Christopher Olston,,flexscience2011.txt
+2,2011,paper,Cloud resource usage: extreme distributions invalidating traditional capacity planning models,Charles Z. Loboz,,flexscience2011.txt
+2,2011,paper,Experiences using cloud computing for a scientific workflow application,Jens-Sönke Vöckler; Gideon Juve; Ewa Deelman; Mats Rynge; Bruce Berriman,,flexscience2011.txt
+2,2011,paper,Cumulus: an open source storage cloud for science,John Bresnahan; Kate Keahey; David LaBissoniere; Tim Freeman,,flexscience2011.txt
+2,2011,paper,Adaptive rate stream processing for smart grid applications on clouds,Yogesh L. Simmhan; Baohua Cao; Michail Giakkoupis; Viktor K. Prasanna,,flexscience2011.txt
+2,2011,paper,An automated approach to cloud storage service selection,Arkaitz Ruiz-Alvarez; Marty Humphrey,,flexscience2011.txt
+2,2011,paper,Magellan: experiences from a science cloud,Lavanya Ramakrishnan; Piotr T. Zbiegel; Scott Campbell; Rick Bradshaw; Richard Shane Canon; Susan Coghlan; Iwona Sakrejda; Narayan Desai; Tina Declerck; Anping Liu,,flexscience2011.txt
+2,2011,paper,Neptune: a domain specific language for deploying hpc software on cloud platforms,Chris Bunch; Navraj Chohan; Chandra Krintz; Khawaja Shams,,flexscience2011.txt
+3,2012,paper,Cloud computing for social inclusion: keynote talk,Paul Watson,,flexscience2012.txt
+3,2012,paper,Middleware alternatives for storm surge predictions in Windows Azure,Kavitha Chandrasekar; Milinda Pathirage; Saminda Wijeratne; Craig Mattocks; Beth Plale,,flexscience2012.txt
+3,2012,paper,Accelerate large-scale iterative computation through asynchronous accumulative updates,Yanfeng Zhang; Qixin Gao; Lixin Gao; Cuirong Wang,,flexscience2012.txt
+3,2012,paper,Game cloud design with virtualized CPU/GPU servers and initial performance results,Zhou Zhao; Kai Hwang; Jose Villeta,,flexscience2012.txt
+3,2012,paper,Efficient provisioning of bursty scientific workloads on the cloud using adaptive elasticity control,Ahmed Ali-Eldin; Maria Kihl; Johan Tordsson; Erik Elmroth,,flexscience2012.txt
+3,2012,paper,Performance evaluation of Amazon EC2 for NASA HPC applications,Piyush Mehrotra; Jahed Djomehri; Steve Heistand; Robert Hood; Haoqiang Jin; Arthur Lazanoff; Subhash Saini; Rupak Biswas,,flexscience2012.txt
+3,2012,paper,Efficient storage of virtual machine images,Roland Schwarzkopf; Matthias Schmidt; Mathias Rüdiger; Bernd Freisleben,,flexscience2012.txt
+3,2012,paper,"Science clouds experiences: sunny, cloudy or rainy?",Gabriel Antoniu; Götz Brasche; Shane Richard Canon; Geoffrey Fox,,flexscience2012.txt
+3,2012,paper,Projecting disk usage based on historical trends in a cloud environment,Murray Stokely; Amaan Mehrabian; Christoph Albrecht; Francois Labelle; Arif Merchant,,flexscience2012.txt
+4,2013,paper,Science as a service: how on-demand computing can accelerate discovery,Ian T. Foster; Ravi K. Madduri,,flexscience2013.txt
+4,2013,paper,"To cloud my big data or not to?: musings at the intersection of big data, intense computing and clouds",Radu Sion,,flexscience2013.txt
+4,2013,paper,Dimensioning the virtual cluster for parallel scientific workflows in clouds,Daniel de Oliveira; Vitor Viana; Eduardo S. Ogasawara; Kary A. C. S. Ocaña; Marta Mattoso,,flexscience2013.txt
+4,2013,paper,Performance evaluation of a MongoDB and hadoop platform for scientific data analysis,Elif Dede; Madhusudhan Govindaraju; Daniel K. Gunter; Shane Richard Canon; Lavanya Ramakrishnan,,flexscience2013.txt
+4,2013,paper,Rebalancing in a multi-cloud environment,Dmitry Duplyakin; Paul Marshall; Kate Keahey; Henry M. Tufo; Ali Alzabarah,,flexscience2013.txt
+4,2013,paper,StorkCloud: data transfer scheduling and optimization as a service,Tevfik Kosar; Engin Arslan; Brandon Ross; Bing Zhang,,flexscience2013.txt
+4,2013,paper,VIDAS: object-based virtualized data sharing for high performance storage I/O,Pablo Llopis; Javier García Blas; Florin Isaila; Jesus Carretero,,flexscience2013.txt
+4,2013,paper,HTC scientific computing in a distributed cloud environment,Randall J. Sobie; Ashok Agarwal; Ian Gable; Colin Leavett-Brown; Michael Paterson; Ryan Paul Taylor; Andre Charbonneau; Roger Impey; Wayne Podiama,,flexscience2013.txt
+4,2013,paper,High performance risk aggregation: addressing the data processing challenge the hadoop mapreduce way,Zhimin Yao; Blesson Varghese; Andrew Rau-Chaplin,,flexscience2013.txt
+5,2014,paper,Science in the cloud: lessons from three years of research projects on microsoft azure,Dennis Gannon; Dan Fay; Daron Green; Kenji Takeda; Wenming Yi,,flexscience2014.txt
+5,2014,paper,Cloud computing data capsules for non-consumptiveuse of texts,Jiaan Zeng; Guangchen Ruan; Alexander Crowell; Atul Prakash; Beth Plale,,flexscience2014.txt
+5,2014,paper,A cloud computing approach to on-demand and scalable cybergis analytics,Pierre Riteau; Myunghwa Hwang; Anand Padmanabhan; Yizhao Gao; Yan Liu; Kate Keahey; Shaowen Wang,,flexscience2014.txt
+5,2014,paper,Mux-Kmeans: multiplex kmeans for clustering large-scale data set,Chen Li; Yanfeng Zhang; Minghai Jiao; Ge Yu,,flexscience2014.txt
+5,2014,paper,Evaluating storage systems for scientific data in the cloud,Ketan Maheshwari; Justin M. Wozniak; Hao Yang; Daniel S. Katz; Matei Ripeanu; Victor M. Zavala; Michael Wilde,,flexscience2014.txt
+5,2014,paper,HEP computing in a context-aware cloud environment,Frank Berghaus; Ronald J. Desmarais; Ian Gable; Colin Leavett-Brown; Michael Paterson; Ryan Paul Taylor; Andre Charbonneau; Randall J. Sobie,,flexscience2014.txt
+5,2014,paper,Auto-scaling of virtual resources for scientific workflows on hybrid clouds,Younsun Ahn; Yoonhee Kim,,flexscience2014.txt
+5,2014,paper,A distributed architecture for intra- and inter-cloud data management,Ian Kelley,,flexscience2014.txt
+6,2015,keynote,Challenges of Running Scientific Workflows in Cloud Environments,Ewa Deelman,,flexscience2015.txt
+6,2015,paper,Scaling VM Deployment in an Open Source Cloud Stack,Kaveh Razavi; Stefania Costache; Andrea Gardiman; Kees Verstoep; Thilo Kielmann,,flexscience2015.txt
+6,2015,paper,Architecting a Persistent and Reliable Configuration Management System,Dmitry Duplyakin; Matthew Haney; Henry M. Tufo,,flexscience2015.txt
+6,2015,paper,On Performance Resilient Scheduling for Scientific Workflows in HPC Systems with Constrained Storage Resources,Yang Wang; Wei Shi; Eduardo Berrocal,,flexscience2015.txt
+6,2015,paper,A Dynamically Scalable Cloud Data Infrastructure for Sensor Networks,Tonglin Li; Kate Keahey; Ke Wang; Dongfang Zhao; Ioan Raicu,,flexscience2015.txt
+6,2015,paper,Achieving Performance Isolation on Multi-Tenant Networked Clouds Using Advanced Block Storage Mechanisms,Paul Ruth; Anirban Mandal; Claris Castillo; Robert J. Fowler; Jeffrey L. Tilson; Ilya Baldin; Yufeng Xin,,flexscience2015.txt
+6,2015,paper,High-Performance Storage Support for Scientific Applications on the Cloud,Dongfang Zhao; Xu Yang; Iman Sadooghi; Gabriele Garzoglio; Steven Timm; Ioan Raicu,,flexscience2015.txt
+7,2016,keynote,Who is Afraid of I/O?: Exploring I/O Challenges and Opportunities at the Exascale,Michela Taufer,,flexscience2016.txt
+7,2016,paper,Towards Efficient Location and Placement of Dynamic Replicas for Geo-Distributed Data Stores,Pierre Matri; Alexandru Costan; Gabriel Antoniu; Jesús Montes; María S. Pérez,,flexscience2016.txt
+7,2016,paper,Managing Object Versioning in Geo-Distributed Object Storage Systems,João Neto; Vianney Rancurel; Vinh Tao,,flexscience2016.txt
+7,2016,paper,Value-Based Resource Management in High-Performance Computing Systems,Dylan Machovec; Cihan Tunc; Nirmal Kumbhare; Bhavesh Khemka; Ali Akoglu; Salim Hariri; Howard Jay Siegel,,flexscience2016.txt
+7,2016,paper,A Workload Aware Storage Platform for Large Scale Computing Environments: Challenges and Proposed Directions,Benoit Tremblay; Karol Kozubal; Wubin Li; Chakri Padala,,flexscience2016.txt
+8,2017,paper,The Part-Time Cloud: Enabling Balanced Elasticity Between Diverse Computing Environments,Dmitry Duplyakin; David Johnson; Robert Ricci,,flexscience2017.txt
+8,2017,paper,Enabling Interactive Analytics of Secure Data using Cloud Kotta,Yadu N. Babuji; Kyle Chard; Eamon Duede,,flexscience2017.txt
+8,2017,paper,Cloud IaaS for Mass Spectrometry and Proteomics: On-Demand Coupling of Cloud Computing to Experimental Facilities,Brenden Judson; Garret McGrath; Elizabeth H. Peuchen; Matthew M. Champion; Paul Brenner,,flexscience2017.txt
+8,2017,paper,Globus: A Case Study in Software as a Service for Scientists,Bryce Allen; Rachana Ananthakrishnan; Kyle Chard; Ian T. Foster; Ravi K. Madduri; Jim Pruyne; Stephen Rosen; Steve Tuecke,,flexscience2017.txt
+8,2017,paper,AWS EC2 vs. Joyent's Triton: A Comparison of Docker Container-hosting Platforms,Vishaka Balasubramanian Sekar; Vrushali Patil; Michael Giusti; Aishwarya Bhide; Abhishek Gupta,,flexscience2017.txt
+9,2018,paper,Predicting Amazon Spot Prices with LSTM Networks,Matt Baughman; Christian Haas; Rich Wolski; Ian T. Foster; Kyle Chard,,flexscience2018.txt
+9,2018,paper,Libra: Improved Partitioning Strategies for Massive Comparative Metagenomics Analysis,Illyoung Choi; Alise J. Ponsero; Ken Youens-Clark; Matthew Bomhoff; Bonnie L. Hurwitz; John H. Hartman,,flexscience2018.txt
+9,2018,paper,Batch and online anomaly detection for scientific applications in a Kubernetes environment,Sahand Hariri; Matias Carrasco Kind,,flexscience2018.txt
+9,2018,paper,High Availability on Jetstream: Practices and Lessons Learned,John Michael Lowe; Jeremy Fischer; Sanjana Sudarshan; George W. Turner; Craig A. Stewart; David Y. Hancock,,flexscience2018.txt
+9,2018,paper,Early Experience Using Amazon Batch for Scientific Workflows,Kyle M. D. Sweeney; Douglas Thain,,flexscience2018.txt
+9,2018,paper,Partitioning SKA Dataflows for Optimal Graph Execution,Chen Wu; Andreas Wicenec; Rodrigo Tobar,,flexscience2018.txt
+9,2018,paper,Efficient Integration of Containers into Scientific Workflows,Kyle M. D. Sweeney; Douglas Thain,,flexscience2018.txt
+9,2018,paper,Faodel: Data Management for Next-Generation Application Workflows,Craig D. Ulmer; Shyamali Mukherjee; Gary Templet; Scott Levy; Jay F. Lofstead; Patrick M. Widener; Todd Kordenbrock; Margaret Lawson,,flexscience2018.txt
+10,2019,paper,Horizontal or Vertical?: A Hybrid Approach to Large-Scale Distributed Machine Learning,Jinkun Geng; Dan Li; Shuai Wang,,flexscience2019.txt
+10,2019,paper,ElasticPipe: An Efficient and Dynamic Model-Parallel Solution to DNN Training,Jinkun Geng; Dan Li; Shuai Wang,,flexscience2019.txt
+10,2019,paper,"Towards a Smart, Internet-Scale Cache Service for Data Intensive Scientific Applications",Yubo Qin; Anthony Simonet; Philip E. Davis; Azita Nouri; Zhe Wang; Manish Parashar; Ivan Rodero,,flexscience2019.txt
+10,2019,paper,Deconstructing the 2017 Changes to AWS Spot Market Pricing,Matt Baughman; Simon Caton; Christian Haas; Ryan Chard; Rich Wolski; Ian T. Foster; Kyle Chard,,flexscience2019.txt
+12,2022,paper,iSeSA: Towards Migrating HPC and AI Workloads to Serverless Platform,Dheeraj Chahal; Pradeep Gameria; Rajesh Kulkarni; Amit Kalele,,flexscience2022.txt
+12,2022,paper,A Software Ecosystem for Deploying Deep Learning in Gravitational Wave Physics,Alec Gunny; Dylan S. Rankin; Philip C. Harris; Erik Katsavounidis; Ethan Marx; Muhammed Saleem; Michael Coughlin; William Benoit,,flexscience2022.txt
+12,2022,paper,Large Scale Caching and Streaming of Training Data for Online Deep Learning,Jie Liu; Bogdan Nicolae; Dong Li; Justin M. Wozniak; Tekin Bicer; Zhengchun Liu; Ian T. Foster,,flexscience2022.txt
+13,2023,paper,Accelerating AlphaFold2 Inference of Protein Three-Dimensional Structure on the Supercomputer Fugaku,Yosuke Oyama; Akihiro Tabuchi; Atsushi Tokuhisa,,flexscience2023.txt
+13,2023,paper,MPIGDB: A Flexible Debugging Infrastructure for MPI Programs,Robert Underwood; Bogdan Nicolae,,flexscience2023.txt
+13,2023,paper,mSIRM: Cost-Efficient and SLO-aware ML Load Balancing on Fog and Multi-Cloud Network,Chetan Phalak; Dheeraj Chahal; Manju Ramesh; Rekha Singhal,,flexscience2023.txt
+13,2023,paper,Accelerating Performance of GPU-based Workloads Using CXL,Moiz Arif; Avinash Maurya; M. Mustafa Rafique,,flexscience2023.txt
+13,2023,paper,AutoConstruct: Automated Neural Surrogate Model Building and Deployment for HPC Applications,Wenqian Dong; Jie Ren,,flexscience2023.txt
+14,2024,paper,Proteus: Towards Intent-driven Automated Resource Management Framework for Edge Sensor Nodes,Shashikant Ilager; Daniel Balouek; Sidi Mohammed Kaddour; Ivona Brandic,,flexscience2024.txt
+14,2024,paper,Breaking the Memory Wall: A Study of I/O Patterns and GPU Memory Utilization for Hybrid CPU-GPU Offloaded Optimizers,Avinash Maurya; Jie Ye; M. Mustafa Rafique; Franck Cappello; Bogdan Nicolae,,flexscience2024.txt
+14,2024,paper,High-Throughput Computing: Case Study of Medical Image Processing Applications,Maria Predescu; Cosmin-Gabriel Samoila; Emil-Ioan Slusanschi; Ana Gainaru,,flexscience2024.txt
+14,2024,paper,Hydra: Brokering Cloud and HPC Resources to Support the Execution of Heterogeneous Workloads at Scale,Aymen Alsaadi; Matteo Turilli; Shantenu Jha,,flexscience2024.txt
+14,2024,paper,GWLZ: A Group-wise Learning-based Lossy Compression Framework for Scientific Data,Wenqi Jia; Sian Jin; Jinzhen Wang; Wei Niu; Dingwen Tao; Miao Yin,,flexscience2024.txt
+14,2024,paper,Towards Efficient Learning on the Computing Continuum: Advancing Dynamic Adaptation of Federated Learning,Mathis Valli; Alexandru Costan; Cédric Tedeschi; Loïc Cudennec,,flexscience2024.txt
+15,2025,paper,Rusty-Cracker: A Multi-core Connected Components Library in Rust,Davide Rucci; Daniele Sampietro; Emanuele Carlini; Matteo Mordacchini; Patrizio Dazzi,,flexscience2025.txt
+15,2025,paper,Towards a Federated Approach to Complex Digital Twins,Hena Ahmed; Daniel Crawl; Ilkay Altintas,,flexscience2025.txt
+15,2025,paper,RAPTOR: Reconfigurable Advanced Platform for Transdisciplinary Open Research,Hamed Najafi; Pratik Poudel; Kiavash Bahreini; Julio Ibarra; Fahad Saeed; Yuepeng Li; Jayantha Obeysekera; Jason Liu,,flexscience2025.txt
+15,2025,paper,Building Flexible Physics-Informed Neural Networks with Fast Fourier Transform Analysis,Reem Shehayib; Jayden Parker Vap; Peter M. Kogge,,flexscience2025.txt
+15,2025,paper,Efficient and Cost-Effective HPC on the Cloud,Aditya Bhosale; Laxmikant V. Kalé; Sara Kokkila Schumacher,,flexscience2025.txt
+16,2026,session,Session 1,Bogdan Nicolae,,flexscience2026.txt
+16,2026,keynote,Storage challenges for more bandwidth and IOPS,Osamu Tatebe,Session 1,flexscience2026.txt
+16,2026,paper,Fault Tolerance of Accelerated Asynchronous Fixed-Point Iterations on Flexible Computing Infrastructure,Evan Coleman; Masha Sosonkina,Session 1,flexscience2026.txt
+16,2026,session,Session 2,Kento Sato,,flexscience2026.txt
+16,2026,paper,Beyond Fixed Budgets: Characterizing the Inelasticity and Limitations of Tree-of-Thought Reasoning Strategies,Atkia Mahila; Avinash Maurya; M. Mustafa Rafique; Bogdan Nicolae,Session 2,flexscience2026.txt
+16,2026,paper,Momentum-Buffered Local SGD for Zero-Payload Drift Correction in Federated Learning,Aizierjiang Aiersilan,Session 2,flexscience2026.txt
+16,2026,paper,Towards Transparent Checkpointing with AI-driven Code Generation,Hai Duc Nguyen; Tekin Bicer; Kyle Chard; Ian T. Foster; Bogdan Nicolae,Session 2,flexscience2026.txt

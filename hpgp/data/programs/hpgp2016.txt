@@ -1,0 +1,11 @@
+# HPGP 2016 (workshop no. 1), held with HPDC 2016
+# source: https://dblp.org/ (conf/hpdc/2016hpgp; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+A Comparative Study on Exact Triangle Counting Algorithms on the GPU | Leyuan Wang {Leyuan Wang Dblpbgfxheaa}; Yangzihao Wang {Yangzihao Wang Dblpbfhxejdf}; Carl Yang {Carl Yang Dblpcdaxjgbd}; John D. Owens {John D. Owens Dblpjhxbdgh}
+Parallel Shortest-Path Queries in Planar Graphs | Lyudmil Aleksandrov {Lyudmil Aleksandrov Dblpacxbgij}; Guillaume Chapuis {Guillaume Chapuis Dblpbbgxhagi}; Hristo N. Djidjev {Hristo N. Djidjev Dblphcxjdh}
+@keynote Towards Next-Generation Graph Processing and Management Platform | Toyotaro Suzumura {Toyotaro Suzumura Dblpjjxiee}
+NUMA-aware Scalable Graph Traversal on SGI UV Systems | Yuichiro Yasui {Yuichiro Yasui Dblpbdjxecdf}; Katsuki Fujisawa {Katsuki Fujisawa Dblpaexehii}; Eng Lim Goh {Eng Lim Goh Dblpjcxbjbe}; John Baron {John Baron Dblphbxhijb}; Atsushi Sugiura {Atsushi Sugiura Dblpbbxfbbc}; Takashi Uchiyama {Takashi Uchiyama Dblpdbxbcfd}
+Graph Topology Abstraction for Distributed Path Queries | Janani Balaji {Janani Balaji Dblpbhdxjdjb}; Rajshekhar Sunderraman {Rajshekhar Sunderraman Dblpsxrsunderraman}
+Betweenness Centrality in an HSA-enabled System | Shuai Che {Shuai Che Dblpaexbjja}; Marc S. Orr {Marc S. Orr Dblpbeixjjci}; Gregory Rodgers {Gregory Rodgers Dblpbggxjgfc}; Jonathan Gallmeier {Jonathan Gallmeier Dblpbigxbaei}
+BLADYG: A Novel Block-Centric Framework for the Analysis of Large Dynamic Graphs | Sabeur Aridhi {Sabeur Aridhi Dblpajxhidd}; Alberto Montresor {Alberto Montresor Dblpmxalbertomontresor}; Yannis Velegrakis {Yannis Velegrakis Dblpvxyannisvelegrakis}
+Distributed Incremental Pattern Matching on Streaming Graphs | Jyun-Sheng Kao {Jyun-Sheng Kao Dblpbigxbaia}; Jerry Chou {Jerry Chou Dblpiaxjiid}

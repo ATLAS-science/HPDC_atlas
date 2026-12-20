@@ -1,0 +1,7 @@
+# AI4Sys 2025 (workshop no. 3), held with HPDC 2025
+# source: https://dblp.org/ (conf/hpdc/2025; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# The papers are printed in the HPDC 2025 book; the workshop part was found by its pages, read against the workshop programme (see tools/import_workshops.py).
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+XPF: Agentic AI System for Business Workflow Automation | Kunal Rao {Kunal Rao Dblpeexbadgh}; Giuseppe Coviello {Giuseppe Coviello Dblpejxiebj}; Gennaro Mellone {Gennaro Mellone Dblpdcexjgca}; Ciro Giuseppe De Vita {Ciro Giuseppe De Vita Dblpdcexjbhi}; Srimat Chakradhar {Srimat Chakradhar Dblpcixdhjj}
+BanditWare: A Contextual Bandit-based Framework for Hardware Prediction | Tainã Coleman {Tainã Coleman Dblpchexajah}; Hena Ahmed {Hena Ahmed Dblpdiixfbec}; Ravi Shende {Ravi Shende Dblpdiixfbhh}; Ismael Pérez {Ismael Pérez Dblpadxcjdb}; Ilkay Altintas {Ilkay Altintas Dblpjfxgehf}
+Can Large Language Models Predict Parallel Code Performance? | Gregory Bolet {Gregory Bolet Dblpcdcxccij}; Giorgis Georgakoudis {Giorgis Georgakoudis Dblpbbfxfjeg}; Harshitha Menon {Harshitha Menon Dblpbcbxbech}; Konstantinos Parasyris {Konstantinos Parasyris Dblpbfbxeajd}; Niranjan Hasabnis {Niranjan Hasabnis Dblpbbfxeihb}; Hayden Estes {Hayden Estes Dblpeahxhjff}; Kirk W. Cameron {Kirk W. Cameron Dblpfgxdabj}; Gal Oren {Gal Oren Dblpbidxahdf}

@@ -33,10 +33,54 @@ The exact numbers of the current build are in [`data/stats.json`](data/stats.jso
 - **Talks**: the keynotes, invited talks, tutorials and panels printed in the proceedings are shown with a
   label and counted apart from the papers. The one- or two-page texts of 1992-1997 are invited talks
   (there were no poster sessions then); a one-page abstract without page numbers (from 2007) is a keynote.
-- **Workshops**: dblp keeps the workshops held together with HPDC (ScienceCloud, CLADE, SNTA, DIDC ...) under
-  the name HPDC too. They have their own committees and books, so they are not counted as HPDC papers here.
-  In 2010 one book holds the symposium (pages 1-366) and its workshops (pages 367-863); only the first part is
-  HPDC.
+- **Workshops**: dblp keeps the workshops held together with HPDC (ScienceCloud, CLADE, DIDC ...) under
+  the name HPDC too. They have their own organizers, programme committees and books, so they are not counted
+  as HPDC papers here: every workshop is an atlas of its own (see below). In 2010, 2025 and 2026 one book
+  holds the symposium and its workshops; only the symposium part is HPDC.
+
+## Workshops held together with HPDC
+
+Every workshop with its own organizers and programme committee that was always held together with HPDC has
+a small atlas of its own, in a folder of this repository (data in `<folder>/data/`, page in `docs/<folder>/`,
+built with `ATLAS_SUB=<folder> python3 tools/build_atlas.py`). The data are written by
+`tools/import_workshops.py` from dblp, from the HPDC books of 2010, 2025 and 2026 (split by the workshop
+programmes), and, for the books that dblp does not list, from the ACM records in Crossref. In the joint atlas
+of all conferences each workshop is a galaxy of its own inside the HPDC galaxy.
+Workshops that also met with other conferences (VTDC, FTXS, ROSS, WORKS, PECS, REX-IO, SNTA) get atlases of
+their own in other repositories.
+
+| Workshop | Full name | Years | Folder |
+|---|---|---|---|
+| [CLADE](https://zebozebo702.github.io/HPDC_atlas/clade/) | International Workshop on Challenges of Large Applications in Distributed Environments | 2003-2010 | [`clade/`](clade/) |
+| [UPGRADE-CN](https://zebozebo702.github.io/HPDC_atlas/upgradecn/) | Workshop on the Use of P2P, GRID and Agents for the Development of Content Networks | 2006-2009 | [`upgradecn/`](upgradecn/) |
+| [GMW](https://zebozebo702.github.io/HPDC_atlas/gmw/) | Workshop on Grid Monitoring | 2007 | [`gmw/`](gmw/) |
+| [SOCP](https://zebozebo702.github.io/HPDC_atlas/socp/) | Workshop on Service-Oriented Computing Performance: Aspects, Issues, and Approaches | 2007 | [`socp/`](socp/) |
+| [DIDC (DADC)](https://zebozebo702.github.io/HPDC_atlas/didc/) | International Workshop on Data-Intensive Distributed Computing (Data-Aware Distributed Computing until 2009) | 2008-2016 | [`didc/`](didc/) |
+| [LSAP](https://zebozebo702.github.io/HPDC_atlas/lsap/) | Workshop on Large-Scale System and Application Performance | 2009-2012 | [`lsap/`](lsap/) |
+| [ECMLS](https://zebozebo702.github.io/HPDC_atlas/ecmls/) | International Workshop on Emerging Computational Methods for the Life Sciences | 2010-2012 | [`ecmls/`](ecmls/) |
+| [FlexScience (ScienceCloud)](https://zebozebo702.github.io/HPDC_atlas/flexscience/) | Workshop on AI and Scientific Computing at Scale using Flexible Computing Infrastructures (Workshop on Scientific Cloud Computing until 2020) | 2010-2026 | [`flexscience/`](flexscience/) |
+| [MDQCS](https://zebozebo702.github.io/HPDC_atlas/mdqcs/) | Workshop on Managing Data Quality for Collaborative Science | 2010 | [`mdqcs/`](mdqcs/) |
+| [MapReduce](https://zebozebo702.github.io/HPDC_atlas/mapreduce/) | International Workshop on MapReduce and its Applications | 2010-2012 | [`mapreduce/`](mapreduce/) |
+| [3DAPAS](https://zebozebo702.github.io/HPDC_atlas/threedapas/) | Workshop on Dynamic Distributed Data-Intensive Applications, Programming Abstractions, and Systems | 2011 | [`threedapas/`](threedapas/) |
+| [Astro-HPC](https://zebozebo702.github.io/HPDC_atlas/astrohpc/) | Workshop on High-Performance Computing for Astronomy | 2012 | [`astrohpc/`](astrohpc/) |
+| [HPPN](https://zebozebo702.github.io/HPDC_atlas/hppn/) | Workshop on High Performance and Programmable Networking | 2013 | [`hppn/`](hppn/) |
+| [ORMaCloud](https://zebozebo702.github.io/HPDC_atlas/ormacloud/) | Workshop on Optimization Techniques for Resources Management in Clouds | 2013 | [`ormacloud/`](ormacloud/) |
+| [BigSystem](https://zebozebo702.github.io/HPDC_atlas/bigsystem/) | International Workshop on Software-Defined Ecosystems | 2014-2015 | [`bigsystem/`](bigsystem/) |
+| [PFSW](https://zebozebo702.github.io/HPDC_atlas/pfsw/) | International Workshop on Programmable File Systems | 2014 | [`pfsw/`](pfsw/) |
+| [CLHS](https://zebozebo702.github.io/HPDC_atlas/clhs/) | Workshop on Changing Landscapes in HPC Security | 2015 | [`clhs/`](clhs/) |
+| [SCREAM](https://zebozebo702.github.io/HPDC_atlas/scream/) | Workshop on The Science of Cyberinfrastructure: Research, Experience, Applications and Models | 2015 | [`scream/`](scream/) |
+| [HPGP](https://zebozebo702.github.io/HPDC_atlas/hpgp/) | Workshop on High Performance Graph Processing | 2016 | [`hpgp/`](hpgp/) |
+| [SEM4HPC](https://zebozebo702.github.io/HPDC_atlas/sem4hpc/) | Workshop on Software Engineering Methods for Parallel and High Performance Applications | 2016-2017 | [`sem4hpc/`](sem4hpc/) |
+| [AI-Science](https://zebozebo702.github.io/HPDC_atlas/aiscience/) | International Workshop on Autonomous Infrastructure for Science | 2018 | [`aiscience/`](aiscience/) |
+| [MLCS](https://zebozebo702.github.io/HPDC_atlas/mlcs/) | Workshop on Machine Learning for Computing Systems | 2018 | [`mlcs/`](mlcs/) |
+| [P-RECS](https://zebozebo702.github.io/HPDC_atlas/precs/) | International Workshop on Practical Reproducible Evaluation of Computer Systems | 2018-2022 | [`precs/`](precs/) |
+| [FRAME](https://zebozebo702.github.io/HPDC_atlas/frame/) | Workshop on Flexible Resource and Application Management on the Edge | 2021-2025 | [`frame/`](frame/) |
+| [HiPS](https://zebozebo702.github.io/HPDC_atlas/hips/) | Workshop on High Performance Serverless Computing | 2021-2022 | [`hips/`](hips/) |
+| [PERMAVOST](https://zebozebo702.github.io/HPDC_atlas/permavost/) | Workshop on Performance EngineeRing, Modelling, Analysis, and VisualizatiOn STrategy | 2021-2026 | [`permavost/`](permavost/) |
+| [EMOSS](https://zebozebo702.github.io/HPDC_atlas/emoss/) | Workshop on Emerging Open Storage Systems and Solutions for Data Intensive Computing | 2022 | [`emoss/`](emoss/) |
+| [AI4Sys](https://zebozebo702.github.io/HPDC_atlas/ai4sys/) | Workshop on AI for Systems | 2023-2026 | [`ai4sys/`](ai4sys/) |
+| [QUASAR](https://zebozebo702.github.io/HPDC_atlas/quasar/) | Workshop on Quantum Algorithms, Software and Applied Research (Workshop on Quantum Search and Information Retrieval in 2024) | 2024-2026 | [`quasar/`](quasar/) |
+| [SEATED](https://zebozebo702.github.io/HPDC_atlas/seated/) | Workshop on Serverless at the Edge | 2024 | [`seated/`](seated/) |
 
 ## Where the data come from
 
@@ -64,7 +108,8 @@ so that every user of dblp gets the fix.
 ## Not in yet
 
 - The programmes of 1992, 1993, 1998-2001, 2004, 2006, 2010, 2011, 2016 and 2021-2023 (not found yet).
-- The workshops held with HPDC.
+- Some workshops held with HPDC: SocMP and ISDP (2012), LSAP 2012, the first UPGRADE-CN (2006), the papers of
+  ScienceCloud 2021 and P-RECS 2021; the programmes (sessions, keynotes) of most workshops.
 - Affiliations.
 
 ## One of several conference atlases

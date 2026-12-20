@@ -1,0 +1,10 @@
+# LSAP 2010 (workshop no. 2), held with HPDC 2010
+# source: https://dblp.org/ (conf/hpdc/2010; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# The papers are printed in the HPDC 2010 book; the workshop part was found by its pages, read against the workshop programme (see tools/import_workshops.py).
+# programme: http://www.lsap2010.org/program-2010.html (read in web.archive.org, 2026-12-20)
+Netlag: a performance evaluation tool for massively multi-user networked applications | Alexander Ploss {Alexander Ploss Dblpeexch}; Dominik Meiländer {Dominik Meiländer Dblpccxbgcf}; Philipp Möllers {Philipp Möllers Dblpfcxifce}; Frank Glinka {Frank Glinka Dblpffxbfcg}; Sergei Gorlatch {Sergei Gorlatch Dblpiexfccd}
+BTWorld: towards observing the global BitTorrent file-sharing network | Maciej Wojciechowski {Maciej Wojciechowski Dblpgjxifcd}; Mihai Capota {Mihai Capota Dblpaexifce}; Johan A. Pouwelse {Johan A. Pouwelse Dblppxjohanapouwelse}; Alexandru Iosup {Alexandru Iosup Dblpifxceij}
+A hybrid Markov chain model for workload on parallel computers | Anne Krampe {Anne Krampe Dblpdfxeeai}; Joachim Lepping {Joachim Lepping Dblpbfxcicj}; Wiebke Sieben {Wiebke Sieben Dblpaexdbbh}
+LogGOPSim: simulating large-scale applications in the LogGOPS model | Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}; Timo Schneider {Timo Schneider Dblpfcxfgjf}; Andrew Lumsdaine {Andrew Lumsdaine Dblpbdxfgg}
+Fast and scalable simulation of volunteer computing systems using SimGrid | Bruno Donassolo {Bruno Donassolo Dblpaaxifcf}; Henri Casanova {Henri Casanova Dblpcfxggag}; Arnaud Legrand {Arnaud Legrand Dblpgixgjdh}; Pedro Velho {Pedro Velho Dblpafxcgcd}
+@keynote Scaling up to Large (Really Large) Systems | Barton P. Miller {Barton P. Miller Dblpmxbartonpmiller}

@@ -1,0 +1,11 @@
+# UPGRADE-CN 2009 (workshop no. 4), held with HPDC 2009
+# source: https://dblp.org/ (conf/hpdc/2009upgrade; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+The role of virtual organizations in grids: impacts and challenges | Michael Schiffers {Michael Schiffers Dblpdjxhjh}
+Distributed architectures for surrogate clustering in CDNs: a simulation-based analysis | Giancarlo Fortino {Giancarlo Fortino Dblpfxgiancarlofortino}; Alfredo Garro {Alfredo Garro Dblpefxgggf}; Samuele Mascillaro {Samuele Mascillaro Dblpaaxbede}; Wilma Russo {Wilma Russo Dblpdaxcbfd}; Marino Vaccaro {Marino Vaccaro Dblpcfxjada}
+Evaluating the utility of content delivery networks | Konstantinos Stamos {Konstantinos Stamos Dblpgcxfdea}; George Pallis {George Pallis Dblpcbxeega}; Athena Vakali {Athena Vakali Dblpvxathenavakali}; Marios D. Dikaiakos {Marios D. Dikaiakos Dblpagxbhac}
+Automatic titling for international sporting events | Jesús Martínez Barbero {Jesús Martínez Barbero Dblphexjada}; Eugenio Santos Menendez {Eugenio Santos Menendez Dblpcgxjadb}; Abraham Gutierrez Rodriguez {Abraham Gutierrez Rodriguez Dblpfhxhghd}
+Multicast congestion control for content distribution | Oscar Martínez Bonastre {Oscar Martínez Bonastre Dblpaaxifa}; Carlos Enrique Palau {Carlos Enrique Palau Dblpjcxcdij}
+IPTV distribution network access system using WiMAX and WLAN technologies | Miguel Garcia {Miguel Garcia Dblpjbxdgie}; Jaime Lloret {Jaime Lloret Dblplxjaimelloret}; Miguel Edo {Miguel Edo Dblpbdxhhbj}; Raquel Lacuesta Gilaberte {Raquel Lacuesta Gilaberte Dblpdgxbaaf}
+Disaster recovery mechanism using widely distributed networking and secure metadata handling technology | Yoichiro Ueno {Yoichiro Ueno Dblpdcxdgij}; Noriharu Miyaho {Noriharu Miyaho Dblpbfxbhdd}; Shuichi Suzuki {Shuichi Suzuki Dblpecxgihg}
+@keynote Next generation content networks: trends and challenges | Giancarlo Fortino {Giancarlo Fortino Dblpfxgiancarlofortino}; Carlo Mastroianni {Carlo Mastroianni Dblphixebgi}; Mukaddim Pathan {Al-Mukaddim Khan Pathan Dblpbixjadb}; Athena Vakali {Athena Vakali Dblpvxathenavakali}

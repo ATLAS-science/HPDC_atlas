@@ -1,0 +1,31 @@
+edition,year,kind,title,people,session,programme
+1,2010,paper,Parallel processing of data from very large-scale wireless sensor networks,Christine Jardak; Janne Riihijärvi; Frank Oldewurtel; Petri Mähönen,,mapreduce2010.txt
+1,2010,paper,Massive Semantic Web data compression with MapReduce,Jacopo Urbani; Jason Maassen; Henri E. Bal,,mapreduce2010.txt
+1,2010,paper,Very large pattern databases for heuristic search,Alexander Reinefeld; Thorsten Schütt; Robert Maier,,mapreduce2010.txt
+1,2010,paper,Twister: a runtime for iterative MapReduce,Jaliya Ekanayake; Hui Li; Bingjing Zhang; Thilina Gunarathne; Seung-Hee Bae; Judy Qiu; Geoffrey C. Fox,,mapreduce2010.txt
+1,2010,paper,Pydoop: a Python MapReduce and HDFS API for Hadoop,Simone Leo; Gianluigi Zanetti,,mapreduce2010.txt
+1,2010,paper,Pairwise Element Computation with MapReduce,Tim Kiefer; Peter Benjamin Volk; Wolfgang Lehner,,mapreduce2010.txt
+1,2010,paper,Improving the Hadoop map/reduce framework to support concurrent appends through the BlobSeer BLOB management system,Diana Moise; Gabriel Antoniu; Luc Bougé,,mapreduce2010.txt
+1,2010,paper,Multi-GPU volume rendering using MapReduce,Jeff A. Stuart; Cheng-Kai Chen; Kwan-Liu Ma; John D. Owens,,mapreduce2010.txt
+1,2010,paper,MR-scope: a real-time tracing tool for MapReduce,Dachuan Huang; Xuanhua Shi; Shadi Ibrahim; Lu Lu; Hongzhang Liu; Song Wu; Hai Jin,,mapreduce2010.txt
+1,2010,paper,Parallelizing multiple group-by query in share-nothing environment: a MapReduce study case,Jie Pan; Yann Le Biannic; Frédéric Magoulès,,mapreduce2010.txt
+1,2010,keynote,"MapReduce inside Google: Implementation, Applications and Alternatives",Jerry Zhao,,mapreduce2010.txt
+2,2011,paper,Otus: resource attribution in data-intensive clusters,Kai Ren; Julio López; Garth Gibson,,mapreduce2011.txt
+2,2011,paper,Phoenix++: modular MapReduce for shared-memory systems,Justin Talbot; Richard M. Yoo; Christos Kozyrakis,,mapreduce2011.txt
+2,2011,paper,Static type checking of Hadoop MapReduce programs,Jens Dörre; Sven Apel; Christian Lengauer,,mapreduce2011.txt
+2,2011,paper,Beyond MapReduce,Greg Malewicz,,mapreduce2011.txt
+2,2011,paper,Exploring MapReduce efficiency with highly-distributed data,Michael Cardosa; Chenyu Wang; Anshuman Nangia; Abhishek Chandra; Jon Weissman,,mapreduce2011.txt
+2,2011,paper,Parallelizing large-scale data processing applications with data skew: a case study in product-offer matching,Ekaterina Gonina; Anitha Kannan; John Shafer; Mihai Budiu,,mapreduce2011.txt
+2,2011,paper,Tall and skinny QR factorizations in MapReduce architectures,Paul G. Constantine; David F. Gleich,,mapreduce2011.txt
+2,2011,paper,Rapid parallel genome indexing with MapReduce,Rohith K. Menon; Goutham P. Bhat; Michael C. Schatz,,mapreduce2011.txt
+2,2011,paper,Full-text indexing for optimizing selection operations in large-scale data analytics,Jimmy Lin; Dmitriy Ryaboy; Kevin Weil,,mapreduce2011.txt
+2,2011,paper,MapReducing a genomic sequencing workflow,Luca Pireddu; Simone Leo; Gianluigi Zanetti,,mapreduce2011.txt
+2,2011,paper,Future of MapReduce for scientific computing,Gilles Fedak; Geoffrey Fox; Gabriel Antoniu; Haiwu He,,mapreduce2011.txt
+3,2012,paper,C-MR: continuously executing MapReduce workflows on multi-core processors,Nathan Backman; Karthik Pattabiraman; Rodrigo Fonseca; Ugur Cetintemel,,mapreduce2012.txt
+3,2012,paper,MapIterativeReduce: a framework for reduction-intensive data processing on azure clouds,Radu Tudoran; Alexandru Costan; Gabriel Antoniu,,mapreduce2012.txt
+3,2012,paper,Pilot-MapReduce: an extensible and flexible MapReduce implementation for distributed data,Pradeep Kumar Mantha; Andre Luckow; Shantenu Jha,,mapreduce2012.txt
+3,2012,paper,Investigation of data locality and fairness in MapReduce,Zhenhua Guo; Geoffrey Fox; Mo Zhou,,mapreduce2012.txt
+3,2012,paper,Parallel iterative compilation: using MapReduce to speedup machine learning in compilers,Michele Tartara; Stefano Crespi Reghizzi,,mapreduce2012.txt
+3,2012,paper,Improving the diagnosis of mild hypertrophic cardiomyopathy with MapReduce,Pantazis Deligiannis; Hans-Wolfgang Loidl; Evangelia Kouidi,,mapreduce2012.txt
+3,2012,paper,SNP genotype calling with MapReduce,Simone Leo; Luca Pireddu; Gianluigi Zanetti,,mapreduce2012.txt
+3,2012,paper,Scalable regression tree learning on Hadoop using OpenPlanet,Wei Yin; Yogesh Simmhan; Viktor K. Prasanna,,mapreduce2012.txt
