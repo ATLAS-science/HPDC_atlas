@@ -1,0 +1,347 @@
+{
+ "year": 1997,
+ "source": "https://hpdc.sci.utah.edu/1997/program.html",
+ "read": "2026-12-19",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Making the Next Generation Internet Safe at Any Speed",
+     "authors": [
+      "Kenneth P. Birman {Kenneth P. Birman Dblpbxkpbirman}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1A: Applications",
+   "chairs": [
+    "Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallel FFT on ATM-based Networks of Workstations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Hierarchical Global Illumination",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Polyphonic Music Synthesis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1B: Programming Environments I",
+   "chairs": [
+    "Allen D. Malony {Allen D. Malony Dblpdfxehgb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "PARDIS: A Parallel Approach to CORBA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Software Architecture of a Virtual Distributed Computing Environment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Frame-Based Components for Generalized Particle Methods",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2A: Collaborative Computing",
+   "chairs": [
+    "Jon Valente {Jon Valente Dblpbbxdajj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "InVerse: Designing an Interactive Universe Architecture for Scalability and Extensibility",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Argonne Voyager Multimedia Server",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Load-balanced Routing for Collaborative Multimedia Communication",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2B: Modeling and Performance Prediction I",
+   "chairs": [
+    "Phyllis E. Crandall {Phyllis Crandall Dblpcdxgbei}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Predicting Slowdown for Networked Workstations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Speed Up Your Database Client with Adaptable Multithreaded Prefetching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Parallel Workload Model and its Implications for Processor Allocation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3A: Infrastructure for High Performance Distributed Computing I",
+   "chairs": [
+    "Stuart Elby {Stuart Elby Dblpcijxjdfc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Secure Communications Infrastructure for High-Performance Distributed Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Replaying Distributed Programs without Message Logging",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Collective Buffering: Improving Parallel I/O Performance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B: Low-latency Communication I",
+   "chairs": [
+    "Daniel McAuliffe"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Supporting Parallel Applications on Clusters of Workstations: The Intelligent Network Interface Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing Layered Communication Protocols",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote speech",
+     "authors": [
+      "Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 4A: Advanced Strategic Computing Initiative",
+   "chairs": [
+    "Ian T. Foster {Ian T. Foster Dblpfxiantfoster}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ASCI Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B: Infrastructure for Distributed Multimedia",
+   "chairs": [
+    "Jörg Liebeherr {Jörg Liebeherr Dblplxjliebeherr}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Kaleido: An Environment for Composing Networked Multimedia Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Service Paradigm for Remote Video Retrieval Request",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Flexible General Purpose Communication Primitives for Distributed Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6A: Architecture",
+   "chairs": [
+    "Vikram A. Saletore {Vikram A. Saletore Dblphexfcfc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Bus-Efficient Low-Latency Network Interface for the PDSS Multicomputer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance Aspects of Switched SCI Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6B: Low-latency Communication II",
+   "chairs": [
+    "Patrick W. Dowd {Patrick W. Dowd Dblpdixhgh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Packing Messages as a Tool for Boosting the Performance of Total Ordering Protocols",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cut-Through Delivery in Trapeze: An Exercise in Low-Latency Messaging",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7A: Mobile Computing",
+   "chairs": [
+    "Cauligi S. Raghavendra {Cauligi S. Raghavendra Dblprxcsraghavendra}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Cellular Mobile Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Cache Invalidation Methods in Mobile Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Channel Allocation Methods for Data Dissemination in Mobile Computing Environments",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7B: Programming Environments II",
+   "chairs": [
+    "Rick Stevens {Rick L. Stevens Dblpsxricklstevens}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Design Issues in Building Web-Based Programming Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design Patterns for Parallel Computing using a Network of Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lilith: Scalable Execution of User Code for Distributed Computing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8A: Modeling and Performance Prediction II",
+   "chairs": [
+    "Steve J. Chapin {Steve J. Chapin Dblpcxsjchapin}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Forecasting Network Performance to Support Dynamic Scheduling using the Network Weather Service",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Programming in Multi-Paradigm Clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Utilizing Heterogeneous Networks in Distributed Parallel Computing Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8B: Infrastructure for High Performance Distributed Computing II",
+   "chairs": [
+    "Vikram A. Saletore {Vikram A. Saletore Dblphexfcfc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Run-time Support for Scheduling Parallel Applications in Heterogeneous NOWs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed-Thread Scheduling Methods for Reducing Page-Thrashing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Directory Service for Configuring High-Performance Distributed Computations",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbbxdajj": "11/3099",
+  "Dblpbxkpbirman": "b/KPBirman",
+  "Dblpcdxgbei": "23/6148",
+  "Dblpcijxjdfc": "289/9352",
+  "Dblpcxsjchapin": "c/SJChapin",
+  "Dblpdfxehgb": "35/4761",
+  "Dblpdixhgh": "38/767",
+  "Dblpfxiantfoster": "f/IanTFoster",
+  "Dblphexfcfc": "74/5252",
+  "Dblpkxkenkennedy": "k/KenKennedy",
+  "Dblplxjliebeherr": "l/JLiebeherr",
+  "Dblprxcsraghavendra": "r/CSRaghavendra",
+  "Dblpsxkarstenschwan": "s/KarstenSchwan",
+  "Dblpsxricklstevens": "s/RickLStevens"
+ }
+}

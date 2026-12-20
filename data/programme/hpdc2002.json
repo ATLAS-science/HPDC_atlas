@@ -1,0 +1,376 @@
+{
+ "year": 2002,
+ "source": "https://hpdc.sci.utah.edu/2002/hpdc_final_prog2.htm",
+ "read": "2026-12-19",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Malcolm P. Atkinson"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote presentation",
+     "authors": [
+      "Irving Wladawsky-Berger {Irving Wladawsky-Berger Dblpebxcdca}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Data Servers and Grid Storage",
+   "chairs": [
+    "Beth Plale {Beth Plale Dblpfexgedh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Flexibility, Manageability, and Performance in a Grid Storage Appliance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Computing with Load-Managed Active Storage",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Decentralized, Adaptive Replica Location Mechanism",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Adapting To Grid Behavior",
+   "chairs": [
+    "Jennifer M. Schopf {Jennifer M. Schopf Dblpabxgadi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Adaptive Timeout Discovery Using the Network Weather Service",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Right-Sizing in FTP (drsFTP): Enhancing Grid Performance in User-Space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "QoS-Based Resource Discovery in Intermittently Available Environments",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Grid Resource Management",
+   "chairs": [
+    "Reagan Moore {Reagan W. Moore Dblpmxreaganmoore}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Design and Evaluation of a Resource Selection Framework for Grid Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Scalable QoS-Aware Service Aggregation Model for Peer-to-Peer Computing Grids",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Enterprise-Based Grid Resource Management System",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Application Frameworks I",
+   "chairs": [
+    "Satoshi Matsuoka {Satoshi Matsuoka Dblpfhxeege}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Interactive and Descriptor-Based Deployment of Object-Oriented Grid Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Partitionable Services: A Framework for Seamlessly Adapting Distributed Applications to Heterogeneous Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lightweight Self-Organizing Frameworks for Metacomputing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Parallel Application Analysis",
+   "chairs": [
+    "Isaac Lopez {Isaac Lopez Dblpdhxdcgf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using Kernel Couplings to Predict Parallel Application Performance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Semantic Information to Guide Efficient Parallel I/O on Clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multigrain Parallelism for Eigenvalue Computations on Networks of Clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Backtracking and Re-Execution in the Automatic Debugging of Parallelized Programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Optimizing Grid Performance",
+   "chairs": [
+    "Marty Humphrey {Marty Humphrey Dblphxmartyhumphrey}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamic Monitoring of High-Performance Distributed Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Leveraging Run Time Knowledge about Event Rates to Improve Memory Utilization in Wide Area Data Stream Filtering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Predicting Sporadic Grid Data Transfers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote Lecture",
+   "chairs": [
+    "Dennis Gannon {Dennis Gannon Dblpgxdennisgannon}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Herding Cats, Mice and Elephants - Network resource implications for the Grid",
+     "authors": [
+      "Jon Crowcroft {Jon Crowcroft Dblpcxjoncrowcroft}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Invited Talk",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Configuration, Monitoring and Management of Huge-scale Applications with a Varying Number of Application Components",
+     "authors": [
+      "Joe Sventek {Joe Sventek Dblpsxjssventek}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Grid Practice and Experience",
+   "chairs": [
+    "William Feiereisen"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Error Scope on a Computational Grid: Theory and Practice",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design and Implementation of Secured Information Services for the ASCI Grid",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Architecture Requirements for Commercializing Grid Resources",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GriPhyN and LIGO, Building a Virtual Data Grid for Gravitational Wave Scientists",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Communication and RPC Protocols",
+   "chairs": [
+    "Denis Caromel {Denis Caromel Dblpigxcgeh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Evaluating Web Services Based Implementations of GridRPC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Investigating the Limits of SOAP Performance for Scientific Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Evaluation of Object-Based Data Transfers on High Performance Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Comparison of TCP Automatic Tuning Techniques for Distributed Computing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9: Application Frameworks II",
+   "chairs": [
+    "Jim Pool {Jim Pool Dblpbdaxegjd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the Viability of Component Frameworks for High Performance Distributed Computing: A Case Study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Model Coupling Framework",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Coven - A Framework for High Performance Problem Solving Environments",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10: Data Servers and Grid Storage II",
+   "chairs": [
+    "Satoshi Sekiguchi {Satoshi Sekiguchi Dblpebxfaff}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Secure Distributed Search System",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited Talks",
+   "chairs": [
+    "Malcolm P. Atkinson"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Invited talk",
+     "authors": [
+      "Tom Rodden {Tom Rodden Dblprxtomrodden}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Computing in Living Laboratories: A Grand Challenge",
+     "authors": [
+      "Gregory D. Abowd"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 11: Grid Job Submission and Scheduling",
+   "chairs": [
+    "Jennifer M. Schopf {Jennifer M. Schopf Dblpabxgadi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "InfoGram: A Grid Service that Supports Both Information Queries and Job Execution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Metascheduler For The Grid",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Decoupling Computation and Data Scheduling in Distributed Data-Intensive Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Job Scheduling on Computational Grids Using Multiple Simultaneous Requests",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 12: Adaptive Applications and Middleware",
+   "chairs": [
+    "Piyush Mehrotra {Piyush Mehrotra Dblpddxdfe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "IQ-RUDP: Coordinating Application Adaptation with Network Transport",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Online Data Compression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Software Architecture-Based Adaptation for Grid Computing",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpabxgadi": "01/6038",
+  "Dblpbdaxegjd": "130/4693",
+  "Dblpcxjoncrowcroft": "c/JonCrowcroft",
+  "Dblpddxdfe": "33/354",
+  "Dblpdhxdcgf": "37/3265",
+  "Dblpebxcdca": "41/2320",
+  "Dblpebxfaff": "41/5055",
+  "Dblpfexgedh": "54/6437",
+  "Dblpfhxeege": "57/4464",
+  "Dblpgxdennisgannon": "g/DennisGannon",
+  "Dblphxmartyhumphrey": "h/MartyHumphrey",
+  "Dblpigxcgeh": "86/2647",
+  "Dblpmxreaganmoore": "m/ReaganMoore",
+  "Dblprxtomrodden": "r/TomRodden",
+  "Dblpsxjssventek": "s/JSSventek"
+ }
+}

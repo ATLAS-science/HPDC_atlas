@@ -1,0 +1,555 @@
+{
+ "year": 1996,
+ "source": "https://hpdc.sci.utah.edu/1996/",
+ "read": "2026-12-19",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "The Java Programming Language and Environment",
+     "authors": [
+      "Sanjiva Weerawarana {Sanjiva Weerawarana Dblpwxsweerawarana}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Designing and Building Parallel Programs: An Introduction to Parallel Programming",
+     "authors": [
+      "Ian T. Foster {Ian T. Foster Dblpfxiantfoster}",
+      "William Gropp {William Gropp Dblpgxwilliamgropp}",
+      "Carl Kesselman {Carl Kesselman Dblpagxeehh}",
+      "Charles Koelbel {Charles Koelbel Dblpcxcharleskoelbel}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Distributed Multimedia Systems",
+     "authors": [
+      "Jörg Liebeherr {Jörg Liebeherr Dblplxjliebeherr}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "ATM Networking",
+     "authors": [
+      "Patrick W. Dowd {Patrick W. Dowd Dblpdixhgh}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Mobile Computing",
+     "authors": [
+      "Prathima Agrawal {Prathima Agrawal Dblpgfxgabi}",
+      "Cormac J. Sreenan {Cormac J. Sreenan Dblpsxcjsreenan}",
+      "Mani B. Srivastava {Mani B. Srivastava Dblpsxmanibsrivastava}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Internet protocols for networked multimedia applications",
+     "authors": [
+      "Martina Zitterbart {Martina Zitterbart Dblpzxmzitterbart}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote speech",
+     "authors": [
+      "William A. Wulf {William A. Wulf Dblpwxwilliamawulf}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1A: Collaboration Tools (Multimedia Track)",
+   "chairs": [
+    "Jörg Liebeherr {Jörg Liebeherr Dblplxjliebeherr}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Network Video Terminal",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A World-Wide Distributed System Using Java and the Internet",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Virtual Collaborative Simulation Environment for Integrated Product and Process Development",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tools for Distributed Collaborative Environments: A Research Agenda",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1B: Applications I",
+   "chairs": [
+    "Manish Parashar {Manish Parashar Dblppxmanishparashar}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Runtime Support for Parallelization of Data-Parallel Applications on Adaptive and Nonuniform Computational Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "I/O Requirements of Scientific Applications: An Evolutionary View E. Smirni",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1C: Distributed and Parallel Programming",
+   "chairs": [
+    "Jongbaek Park {Jongbaek Park Dblpdcexhcbc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Task Migration Implementation of the Message-Passing Interface",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-Performance Fortran and Possible Extensions to Support Conjugate Gradient Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Source-Level Transformation Framework for RPC-Based Distributed Programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Metacomputing Track",
+   "chairs": [
+    "Vaidy S. Sunderam {Vaidy S. Sunderam Dblpsxvaidyssunderam}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scheduling from the Perspective of the Application",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enabling Technologies for Web-Based Ubiquitious Supercomputing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3A: Multimedia Applications",
+   "chairs": [
+    "Ahmed N. Tantawy {Ahmed N. Tantawy Dblpdjxgehe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "\"Media-on-Demand\" Multimedia Electronic Mail: A Tool for Collaboration on the Web",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Light-Weight Application Sharing Infrastructure for Graphics Intensive Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Broadband Multimedia TeleLearning System",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B: Tools and Practice",
+   "chairs": [
+    "Dick Metzger"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "TOP-C: A Task-Oriented Parallel C Interface",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CNI: A High-Performance Network Interface for Workstation Clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel User Interfaces for Parallel Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3C: Networks for Distributed Applications",
+   "chairs": [
+    "Daniel McAuliffe"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Distributed Supercomputing Using ACTS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mobile Processing in Open Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Employing Logic-Enhanced Memory for High-Performance ATM Network Interfaces",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Hierarchical Shared Memory Distributed Computing Model",
+     "authors": [
+      "Karl-Heinz Winkler {Karl-Heinz Winkler Dblpfixehbj}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 4A: Multimedia Networks",
+   "chairs": [
+    "Rolf Stadler {Rolf Stadler Dblpsxrolfstadler}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multimedia Multiparty Services to Native ATM Desktops",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Programmability and Service Creation for Multimedia Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On-Demand Hypermedia/Multimedia Service over Broadband Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B: Languages and Algorithms",
+   "chairs": [
+    "Abdelaziz Chihoub {Abdelaziz Chihoub Dblpidxjdd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Engineering Parallel Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust and Distributed Genetic Algorithm for Ordering Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Run-Time Statistical Estimation of Task Execution Times for Heterogeneous Distributed Computing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4C: Networks of Workstations I",
+   "chairs": [
+    "Steve J. Chapin {Steve J. Chapin Dblpcxsjchapin}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Performance Comparison of Desktop Multiprocessing and Workstation Cluster Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Customized Dynamic Load Balancing for a Network of Workstations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Commodity Clusters: Performance Comparison Between PC's and Workstations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Metacomputing Track (Invited Papers)",
+   "chairs": [
+    "Andrew S. Grimshaw {Andrew S. Grimshaw Dblpgxandrewsgrimshaw}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "UbiWorld: An Environment Integrating Virtual Reality, Supercomputing and Design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Quality of Service Negotiation Procedure for Distributed Multimedia Presentational Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6A: Quality of Service (Multimedia Track)",
+   "chairs": [
+    "Martina Zitterbart {Martina Zitterbart Dblpzxmzitterbart}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Meeting QoS Guarantees by End-to-End QoS Monitoring and Adaptation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bandwidth Control for Replicated-Stream Multicast Video Distribution",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6B: Applications II",
+   "chairs": [
+    "Vikram A. Saletore {Vikram A. Saletore Dblphexfcfc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Task Partitionings for Parallel Triangular Solver on an MIMD Computer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Prototyping Network Architectures on a Supercomputer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Efficient Clustered Adaptive-Risk Technique for Distributed Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling the Effects of Contention on the Performance of Heterogeneous Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6C: Distributed Shared Memory",
+   "chairs": [
+    "Cauligi S. Raghavendra {Cauligi S. Raghavendra Dblprxcsraghavendra}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamically Controlling False Sharing in Distributed Shared Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multitarget Tracking Algorithm Parallelization for Distributed-Memory Computing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Portable Transparent Checkpointing for Distributed Shared Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Shared Memory NUMA Programming on I-WAY",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7A: Networks and Protocols",
+   "chairs": [
+    "Patrick W. Dowd {Patrick W. Dowd Dblpdixhgh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Study of Caching Proxy Mechanisms Realized on Wide Area Distributed Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NYNET Communication System (NCS): A Multithreaded Message Passing Tool over ATM Network",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7B: I/O Systems and Storage",
+   "chairs": [
+    "Stuart Elby {Stuart Elby Dblpcijxjdfc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Implementation and Performance of a Parallel File System for High Performance Distributed Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Management of CPU and I/O Bottlenecks in Distributed Applications on ATM Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Impact of Delays in Parallel I/O System: An Empirical Study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approaches for a Reliable High-Performance Distributed-Parallel Storage System",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7C: Networks of Workstations II",
+   "chairs": [
+    "Warren Debani"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Parallel Solution to the Cutting Stock Problem for a Cluster of Workstations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Migration Impact on Load Balancing - An Experience on Amoeba",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8A: Wide-Area Distributed Systems",
+   "chairs": [
+    "Marco Annaratone {Marco Annaratone Dblpfbxcbdf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Federated Model for Scheduling in Wide-Area Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Core Legion Object Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Software Infrastructure for the I-WAY Performance Distributed Computing Experiment",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8B: Communications: Design and Architecture",
+   "chairs": [
+    "Pramod K. Varshney {Pramod K. Varshney Dblpvxpkvarshney}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Design of Multicast Packet Swithches for High - speed Multi - Service Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Supporting HPDC Application over ATM Networks with Cell-Based Transport Mechanisms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8C: Parallel Systems",
+   "chairs": [
+    "Rick Metzger"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automatic Exploitation of Dual Level Parallelism on a Network of Multiprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Design Study of Alternative Network Topologies for the Beowulf Parallel Workstation",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpagxeehh": "06/4477",
+  "Dblpcijxjdfc": "289/9352",
+  "Dblpcxcharleskoelbel": "c/CharlesKoelbel",
+  "Dblpcxsjchapin": "c/SJChapin",
+  "Dblpdcexhcbc": "324/7212",
+  "Dblpdixhgh": "38/767",
+  "Dblpdjxgehe": "39/6474",
+  "Dblpfbxcbdf": "51/2135",
+  "Dblpfixehbj": "58/4719",
+  "Dblpfxiantfoster": "f/IanTFoster",
+  "Dblpgfxgabi": "65/6018",
+  "Dblpgxandrewsgrimshaw": "g/AndrewSGrimshaw",
+  "Dblpgxwilliamgropp": "g/WilliamGropp",
+  "Dblphexfcfc": "74/5252",
+  "Dblpidxjdd": "83/933",
+  "Dblplxjliebeherr": "l/JLiebeherr",
+  "Dblppxmanishparashar": "p/ManishParashar",
+  "Dblprxcsraghavendra": "r/CSRaghavendra",
+  "Dblpsxcjsreenan": "s/CJSreenan",
+  "Dblpsxmanibsrivastava": "s/ManiBSrivastava",
+  "Dblpsxrolfstadler": "s/RolfStadler",
+  "Dblpsxvaidyssunderam": "s/VaidySSunderam",
+  "Dblpvxpkvarshney": "v/PKVarshney",
+  "Dblpwxsweerawarana": "w/SWeerawarana",
+  "Dblpwxwilliamawulf": "w/WilliamAWulf",
+  "Dblpzxmzitterbart": "z/MZitterbart"
+ }
+}

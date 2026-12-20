@@ -1,0 +1,35 @@
+# HPDC 2021 (HPDC-30)
+# source: https://dblp.org/db/conf/hpdc/ (conf/hpdc/2021)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-19)
+# checked 2026-12-19 against OpenAlex and Crossref (the records of the IEEE and ACM proceedings): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+@keynote Hardware Specialization for Distributed Computing | Gustavo Alonso {Gustavo Alonso Dblpaxgustavoalonso}
+@keynote Computing Challenges for High Energy Physics | Maria Girone {Maria Girone Dblpbiaxhjjc}
+@keynote Superscalar Programming Models: A Perspective from Barcelona | Rosa M. Badia {Rosa M. Badia Dblpiixjcj}
+A Serverless Framework for Distributed Bulk Metadata Extraction | Tyler J. Skluzacek {Tyler J. Skluzacek Dblpbjexgcii}; Ryan Wong {Ryan Wong Dblpbjixbjbhyc}; Zhuozhao Li {Zhuozhao Li Dblpbeixbjcg}; Ryan Chard {Ryan Chard Dblpbcexcbcc}; Kyle Chard {Kyle Chard Dblpbaxgggb}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}
+File System Semantics Requirements of HPC Applications | Chen Wang {Chen Wang Dblpicxecagye}; Kathryn Mohror {Kathryn Mohror Dblpafxhhc}; Marc Snir {Marc Snir Dblpeaxdaeh}
+DStore: A Fast, Tailless, and Quiescent-Free Object Store for PMEM | Shashank Gugnani {Shashank Gugnani Dblpbfaxeiff}; Xiaoyi Lu {Xiaoyi Lu Dblpchxfggayb}
+Adaptive Configuration of In Situ Lossy Compression for Cosmology Simulations via Fine-Grained Rate-Quality Modeling | Sian Jin {Sian Jin Dblpbhjxccig}; Jesus Pulido {Jesus Pulido Dblpajxihfb}; Pascal Grosset {Pascal Grosset Dblpcgcxdcfi}; Jiannan Tian {Jiannan Tian Dblpcdexiege}; Dingwen Tao {Dingwen Tao Dblpbgcxaiac}; James P. Ahrens {James P. Ahrens Dblpiixcfji}
+ARC: An Automated Approach to Resiliency for Lossy Compressed Data via Error Correcting Codes | Dakota Fulp {Dakota Fulp Dblpcdaxcdgf}; Alexandra Poulos {Alexandra Poulos Dblpcdcxbbbf}; Robert Underwood {Robert Underwood Dblpbhixgcab}; Jon C. Calhoun {Jon C. Calhoun Dblpcfcxhbfg}
+MPI-CorrBench: Towards an MPI Correctness Benchmark Suite | Jan-Patrick Lehr {Jan-Patrick Lehr Dblpbgcxejjh}; Tim Jammer {Tim Jammer Dblpchcxhbdi}; Christian H. Bischof {Christian H. Bischof Dblpbxchristianhbischof}
+Cache-aware Sparse Patterns for the Factorized Sparse Approximate Inverse Preconditioner | Sergi Laut {Sergi Laut Dblpcjfxjdca}; Ricard Borrell {Ricard Borrell Dblpgixjhfa}; Marc Casas {Marc Casas Dblpgixgdfc}
+TEMPI: An Interposed MPI Library with a Canonical Representation of CUDA-aware Datatypes | Carl Pearson {Carl Pearson Dblpbejxffaj}; Kun Wu {Kun Wu Dblpgaxbhceyc}; I-Hsin Chung {I-Hsin Chung Dblphexbhcd}; Jinjun Xiong {Jinjun Xiong Dblpibxbbda}; Wen-Mei Hwu {Wen-Mei Hwu Dblpadxegda}
+SnuRHAC: A Runtime for Heterogeneous Accelerator Clusters with CUDA Unified Memory | Jaehoon Jung {Jaehoon Jung Dblphcxccfe}; Daeyoung Park {Daeyoung Park Dblpgaxbddj}; Gangwon Jo {Gangwon Jo Dblpbbxbajfe}; Jungho Park {Jungho Park Dblpfbxdgjh}; Jaejin Lee {Jaejin Lee Dblpdaxiia}
+Scalable All-pairs Shortest Paths for Huge Graphs on Multi-GPU Clusters | Piyush Sao {Piyush Sao Dblpbecxijhj}; Hao Lu {Hao Lu Dblphcxfeccyb}; Ramakrishnan Kannan {Ramakrishnan Kannan Dblpjixfjjg}; Vijay Thakkar {Vijay Thakkar Dblpcccxcjif}; Richard W. Vuduc {Richard W. Vuduc Dblpvxrvuduc}; Thomas E. Potok {Thomas E. Potok Dblpfcxdjca}
+AITurbo: Unified Compute Allocation for Partial Predictable Training in Commodity Clusters | Laiping Zhao {Laiping Zhao Dblpbhxjaid}; Fangshu Li {Fangshu Li Dblpcjfxjdjg}; Wenyu Qu {Wenyu Qu Dblpbaxbfdb}; Kunlin Zhan {Kunlin Zhan Dblphixjdgg}; Qingman Zhang {Qingman Zhang Dblpcjfxjcde}
+Apollo: : An ML-assisted Real-Time Storage Resource Observer | Neeraj Rajesh {Neeraj Rajesh Dblpcfixccjj}; Hariharan Devarajan {Hariharan Devarajan Dblpccaxhfaf}; Jaime Cernuda Garcia {Jaime Cernuda Garcia Dblpcjfxjhje}; Keith Bateman {Keith Bateman Dblpchixagab}; Luke Logan {Luke Logan Dblpchaxdicj}; Jie Ye {Jie Ye Dblphcxiidi}; Anthony Kougkas {Anthony Kougkas Dblpbgbxggha}; Xian-He Sun {Xian-He Sun Dblpsxxhsun}
+An Oracle for Guiding Large-Scale Model/Hybrid Parallel Training of Convolutional Neural Networks | Albert Njoroge Kahira {Albert Njoroge Kahira Dblpcdexdiif}; Truong Thao Nguyen {Truong Thao Nguyen Dblpcddxbegc}; Leonardo Bautista-Gomez {Leonardo Arturo Bautista-Gomez Dblpeixbaeeb}; Ryousei Takano {Ryousei Takano Dblpecxghj}; Rosa M. Badia {Rosa M. Badia Dblpiixjcj}; Mohamed Wahib {Mohamed Wahib Dblpbaxgbfa}
+DRLPart: A Deep Reinforcement Learning Framework for Optimally Efficient and Robust Resource Partitioning on Commodity Servers | Ruobing Chen {Ruobing Chen Dblpbcdxhijfyc}; Jinping Wu {Jinping Wu Dblpcdxhjcj}; Haosen Shi {Haosen Shi Dblpchgxjhbeyb}; Yusen Li {Yusen Li Dblpcixgcdj}; Xiaoguang Liu {Xiaoguang Liu Dblpcfxbccbyb}; Gang Wang {Gang Wang Dblphbxecjcyb}
+Q-adaptive: A Multi-Agent Reinforcement Learning Based Routing on Dragonfly Network | Yao Kang {Yao Kang Dblpcebxiebi}; Xin Wang {Xin Wang Dblpbaxfgdaybbf}; Zhiling Lan {Zhiling Lan Dblpahxcaah}
+Jigsaw: A High-Utilization, Interference-Free Job Scheduler for Fat-Tree Clusters | Staci A. Smith {Staci A. Smith Dblpccjxhbbi}; David K. Lowenthal {David K. Lowenthal Dblplxdavidklowenthal}
+Towards Exploiting CPU Elasticity via Efficient Thread Oversubscription | Hang Huang {Hang Huang Dblpafxbcf}; Jia Rao {Jia Rao Dblpdixgbi}; Song Wu {Song Wu Dblpcdxbajcyb}; Hai Jin {Hai Jin Dblpjixebfg}; Hong Jiang {Hong Jiang Dblpbgxdgdbyb}; Hao Che {Hao Che Dblpfaxbjge}; Xiaofeng Wu {Xiaofeng Wu Dblpgcxdecgyc}
+DLion: Decentralized Distributed Deep Learning in Micro-Clouds | Rankyung Hong {Rankyung Hong Dblpbfixfjde}; Abhishek Chandra {Abhishek Chandra Dblpjhxdgci}
+LaSS: Running Latency Sensitive Serverless Computations at the Edge | Bin Wang {Bin Wang Dblpbdxbiji}; Ahmed Ali-Eldin {Ahmed Ali-Eldin Dblpcexihhc}; Prashant J. Shenoy {Prashant J. Shenoy Dblpsxprashantjshenoy}
+@session Posters |
+Machine Learning Augmented Hybrid Memory Management | Thaleia Dimitra Doudali {Thaleia Dimitra Doudali Dblpcahxfdhj}; Ada Gavrilovska {Ada Gavrilovska Dblphgxdccj}
+Using Pilot Jobs and CernVM File System for Simplified Use of Containers and Software Distribution | Namratha Urs {Namratha Urs Dblpcjfxjdad}; Marco Mambelli {Marco Mambelli Dblpiexfehi}; Dave Dykstra {Dave Dykstra Dblpbhixdgce}
+Achieving Scalable Consensus by Being Less Writey | Michael Davis {Michael Davis Dblpjcxfbbf}; Hans Vandierendonck {Hans Vandierendonck Dblpdexbdfa}
+Parallel Program Scaling Analysis using Hardware Counters | Shobhit Jagga {Shobhit Jagga Dblpciexeehc}; Preeti Malakar {Preeti Malakar Dblpafxjbdf}
+CharminG: A Scalable GPU-resident Runtime System | Jaemin Choi {Jaemin Choi Dblpjhxeceb}; David F. Richards {David F. Richards Dblphdxefci}; Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}
+Productive Programming of Distributed Systems with the SHAD C++ Library | Vito Giovanni Castellana {Vito Giovanni Castellana Dblpbbfxhdea}; Marco Minutoli {Marco Minutoli Dblpbgfxeegh}

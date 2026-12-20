@@ -1,0 +1,234 @@
+{
+ "year": 2018,
+ "source": "https://hpdc.sci.utah.edu/2018/program/ (Google calendar of the page)",
+ "read": "2026-12-19",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Lavanya Ramakrishnan {Lavanya Ramakrishnan Dblpiaxbgja}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reproducibility in computational and data-enabled science",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Operating Systems",
+   "chairs": [
+    "Jay F. Lofstead {Jay F. Lofstead Dblpdexgicd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "PicoDriver: fast-path device drivers for multi-kernel operating systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hard real-time scheduling for parallel run-time systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Fault Tolerance I",
+   "chairs": [
+    "Douglas Thain {Douglas Thain Dblpidxbihb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ABFR: convenient management of latent error resilience using application knowledge",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Desh: deep learning for system health prediction of lead times to failure in HPC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving performance of iterative methods by lossy checkponting",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Massively Multicore Systems",
+   "chairs": [
+    "Frank Mueller {Frank Mueller Dblpegxcjddyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient sparse-matrix multi-vector product on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CommAnalyzer: automated estimation of communication cost and scalability on HPC clusters from sequential code",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A high-performance connected components implementation for GPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Ming Zhao {Ming Zhao Dblpzxmingzhaoc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Cambrian explosion of computing and big data in the post-moore era",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Runtime Systems",
+   "chairs": [
+    "Kamil Iskra {Kamil Iskra Dblphexggcc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "PShifter: feedback-based dynamic power shifting within HPC jobs for performance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ADAPT: an event-based adaptive collective communication framework",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Process-in-process: techniques for practical address-space sharing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Fault Tolerance II",
+   "chairs": [
+    "Özcan Öztürk {Ozcan Ozturk Dblpijxbhjfyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Thread-local concurrency: a technique to handle data race detection at programming model abstraction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LADR: low-cost application-level detector for reducing silent output corruptions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Profiling distributed systems in lightweight virtualized environments with logs and resource metrics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Performance Modeling and Analysis",
+   "chairs": [
+    "Yong Chen {Yong Chen Dblpghxgdfbyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Tuyere: enabling scalable memory workloads for system exploration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance analysis and optimization of in-situ integration of simulation with data analysis: zipping applications up",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ForkTail: a black-box fork-join tail latency prediction model for user-facing datacenter workloads",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Abhishek Chandra {Abhishek Chandra Dblpjhxdgci}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The biology of software",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Storage and I/O",
+   "chairs": [
+    "Gabriel Antoniu {Gabriel Antoniu Dblpaxgabrielantoniu}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hermes: a heterogeneous-aware multi-tiered distributed I/O buffering system",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NVStream: accelerating HPC workflows with NVRAM-based transport for streaming objects",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallelizing garbage collection with I/O to improve flash resource utilization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Big Data",
+   "chairs": [
+    "Alexandru Costan {Alexandru Costan Dblpibxcjbg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Transparent speculation in geo-replicated transactional data stores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cross-geography scientific data transferring trends and behavior",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaxgabrielantoniu": "a/GabrielAntoniu",
+  "Dblpdexgicd": "34/6823",
+  "Dblpegxcjddyb": "46/2933-1",
+  "Dblpghxgdfbyb": "67/6351-1",
+  "Dblphexggcc": "74/6622",
+  "Dblpiaxbgja": "80/1690",
+  "Dblpibxcjbg": "81/2916",
+  "Dblpidxbihb": "83/1871",
+  "Dblpijxbhjfyb": "89/1795-1",
+  "Dblpjhxdgci": "97/3628",
+  "Dblpzxmingzhaoc": "z/MingZhao2"
+ }
+}

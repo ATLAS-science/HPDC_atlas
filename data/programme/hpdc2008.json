@@ -1,0 +1,253 @@
+{
+ "year": 2008,
+ "source": "https://hpdc.sci.utah.edu/2008/program.html",
+ "read": "2026-12-19",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Jon B. Weissman {Jon B. Weissman Dblpfcxeccf}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Clouds and ManyCore: The Revolution",
+     "authors": [
+      "Daniel A. Reed {Daniel A. Reed Dblpihxcbab}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fault Tolerance and Security",
+   "chairs": [
+    "Thomas M. Stricker {Thomas Stricker Dblphcxcifj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FaTLease: scalable fault-tolerant lease negotiation with paxos",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Securing stateful grid servers through virtual server rotation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performability modeling for scheduling and fault tolerance strategies for scientific workflows",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Cloud Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Cloud panel",
+     "authors": [
+      "Geoffrey C. Fox {Geoffrey C. Fox Dblpfxgeoffreyfox} [moderator]",
+      "Randal E. Bryant {Randal E. Bryant Dblpbxrebryant}",
+      "Ian T. Foster {Ian T. Foster Dblpfxiantfoster}",
+      "Gregory F. Pfister {Gregory F. Pfister Dblpfjxebai}",
+      "Dennis Quan {Dennis Quan Dblpjfxidb}",
+      "Daniel A. Reed {Daniel A. Reed Dblpihxcbab}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Data Intensive Computing",
+   "chairs": [
+    "Renato J. O. Figueiredo {Renato J. O. Figueiredo Dblphdxcefa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Evaluating the usefulness of content addressable storage for high-performance data intensive applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "File grouping for scientific data management: lessons from experimenting with real traces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Eliminating the middleman: peer-to-peer dataflow",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Manish Parashar {Manish Parashar Dblppxmanishparashar}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Web-scale Computing: The Power of Infrastructure as a Service",
+     "authors": [
+      "Peter Vosshall {Peter Vosshall Dblpjhxhaah}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Reservations, Leasing, and Scheduling",
+   "chairs": [
+    "Matei Ripeanu {Matei Ripeanu Dblpjdxce}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scheduling mixed-parallel applications with advance reservations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "VARQ: virtual advance reservations for queues",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combining batch execution and leasing using virtual machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The performance of bags-of-tasks in large-scale distributed systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Hot Topics",
+   "chairs": [
+    "Douglas Thain {Douglas Thain Dblpidxbihb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Facilitating the deployment of ad-hoc virtual organizations with integrated social and overlay networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ontological framework for a free-form query based grid search engine",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An unstructured peer-to-peer approach to aggregate node selection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "enabling cross-layer optimizations in storage systems with custom metadata",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Harmony: an execution model and runtime for heterogeneous many core systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Virtual Machines",
+   "chairs": [
+    "Dick H. J. Epema {Dick H. J. Epema Dblpexdickhjepema}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "XenLoop: a transparent high performance inter-vm network loopback",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Vpm tokens: virtual machine-aware power budgeting in datacenters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving peer connectivity in wide-area overlays of virtual workstations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The impact of paravirtualized memory hierarchy on linear algebra computational kernels and software",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Michael J. Lewis {Michael J. Lewis Dblpbbxdcje}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Why Grids Have Failed to Cross the Chasm?",
+     "authors": [
+      "Andrew S. Grimshaw {Andrew S. Grimshaw Dblpgxandrewsgrimshaw}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Storage and I/O",
+   "chairs": [
+    "Allen B. Downey {Allen B. Downey Dblpgcxghdf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Toward automatic parallelization of spatial computation for computing clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "StoreGPU: exploiting graphics processing units to accelerate distributed storage systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semantic-based distributed i/o with the paramedic framework",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FARMER: a novel approach to file access correlation mining and evaluation reference model for optimizing peta-scale file system performance",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbbxdcje": "11/3294",
+  "Dblpbxrebryant": "b/REBryant",
+  "Dblpexdickhjepema": "e/DickHJEpema",
+  "Dblpfcxeccf": "52/4225",
+  "Dblpfjxebai": "59/4108",
+  "Dblpfxgeoffreyfox": "f/GeoffreyFox",
+  "Dblpfxiantfoster": "f/IanTFoster",
+  "Dblpgcxghdf": "62/6735",
+  "Dblpgxandrewsgrimshaw": "g/AndrewSGrimshaw",
+  "Dblphcxcifj": "72/2859",
+  "Dblphdxcefa": "73/2450",
+  "Dblpidxbihb": "83/1871",
+  "Dblpihxcbab": "87/2101",
+  "Dblpjdxce": "93/24",
+  "Dblpjfxidb": "95/831",
+  "Dblpjhxhaah": "97/7007",
+  "Dblppxmanishparashar": "p/ManishParashar"
+ }
+}

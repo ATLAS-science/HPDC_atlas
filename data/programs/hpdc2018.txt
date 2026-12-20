@@ -1,0 +1,54 @@
+# HPDC 2018 (HPDC-27)
+# source: https://dblp.org/db/conf/hpdc/ (conf/hpdc/2018, conf/hpdc/2018p)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-19)
+# checked 2026-12-19 against OpenAlex and Crossref (the records of the IEEE and ACM proceedings): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# listed twice, kept once: Hermes: A Heterogeneous-Aware Multi-Tiered Distributed I/O Buffering System
+# listed twice, kept once: Profiling Distributed Systems in Lightweight Virtualized Environments with Logs and Resource Metrics
+# programme: https://hpdc.sci.utah.edu/2018/program/ (Google calendar of the page) (read 2026-12-19)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 25 papers of the proceedings placed in their sessions, 0 talks only in the programme, 8 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynote | Lavanya Ramakrishnan {Lavanya Ramakrishnan Dblpiaxbgja}
+@keynote Reproducibility in computational and data-enabled science | Victoria Stodden {Victoria Stodden Dblpedxeghf}
+@session Session 1: Operating Systems | Jay F. Lofstead {Jay F. Lofstead Dblpdexgicd}
+PicoDriver: fast-path device drivers for multi-kernel operating systems | Balazs Gerofi {Balazs Gerofi Dblpjcxbaacd}; Aram Santogidis {Aram Santogidis Dblpcahxccje}; Dominique Martinet {Dominique Martinet Dblpccaxhfdd}; Yutaka Ishikawa {Yutaka Ishikawa Dblpjhxgcbh}
+Hard real-time scheduling for parallel run-time systems | Peter A. Dinda {Peter A. Dinda Dblpjfxcaea}; Xiaoyang Wang {Xiaoyang Wang Dblpibxbidc}; Jinghang Wang {Jinghang Wang Dblpccaxhehh}; Chris Beauchene {Chris Beauchene Dblpccaxhgcc}; Conor Hetland {Conor Hetland Dblpbiaxifgb}
+@session Session 2: Fault Tolerance I | Douglas Thain {Douglas Thain Dblpidxbihb}
+ABFR: convenient management of latent error resilience using application knowledge | Aiman Fang {Aiman Fang Dblpbgexfdhb}; Andrew A. Chien {Andrew A. Chien Dblpcxaachien}
+Desh: deep learning for system health prediction of lead times to failure in HPC | Anwesha Das {Anwesha Das Dblpbbixjgagyb}; Frank Mueller {Frank Mueller Dblpegxcjddyb}; Charles Siegel {Charles Siegel Dblpbhhxjcfj}; Abhinav Vishnu {Abhinav Vishnu Dblpjcxcfib}
+Improving performance of iterative methods by lossy checkponting | Dingwen Tao {Dingwen Tao Dblpbgcxaiac}; Sheng Di {Sheng Di Dblphgxgeej}; Xin Liang {Xin Liang Dblpdbxhehfyb}; Zizhong Chen {Zizhong Chen Dblpggxfehe}; Franck Cappello {Franck Cappello Dblpcxfranckcappello}
+@session Session 3: Massively Multicore Systems | Frank Mueller {Frank Mueller Dblpegxcjddyb}
+Efficient sparse-matrix multi-vector product on GPUs | Changwan Hong {Changwan Hong Dblpbhgxjbhh}; Aravind Sukumaran-Rajam {Aravind Sukumaran-Rajam Dblpbdcxgjgf}; Bortik Bandyopadhyay {Bortik Bandyopadhyay Dblpbifxbdbd}; Jinsung Kim {Jinsung Kim Dblphexdecd}; Süreyya Emre Kurt {Süreyya Emre Kurt Dblpcbexcdbb}; Israt Nisa {Israt Nisa Dblpbjixihdi}; Shivani Sabhlok {Shivani Sabhlok Dblpccaxheih}; Ümit V. Çatalyürek {Ümit V. Çatalyürek Dblpcxumitvcatalyurek}; Srinivasan Parthasarathy {Srinivasan Parthasarathy Dblppxsparathasarathy}; P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}
+CommAnalyzer: automated estimation of communication cost and scalability on HPC clusters from sequential code | Ahmed E. Helal {Ahmed E. Helal Dblpbgdxdhbh}; Changhee Jung {Changhee Jung Dblpifxcdai}; Wu-chun Feng {Wu-chun Feng Dblpicxgifd}; Yasser Y. Hanafy {Yasser Y. Hanafy Dblpbfxcffg}
+A high-performance connected components implementation for GPUs | Jayadharini Jaiganesh {Jayadharini Jaiganesh Dblpcafxagfi}; Martin Burtscher {Martin Burtscher Dblpjdxjad}
+@session Keynote | Ming Zhao {Ming Zhao Dblpzxmingzhaoc}
+@keynote Cambrian explosion of computing and big data in the post-moore era | Satoshi Matsuoka {Satoshi Matsuoka Dblpfhxeege}
+@session Session 4: Runtime Systems | Kamil Iskra {Kamil Iskra Dblphexggcc}
+PShifter: feedback-based dynamic power shifting within HPC jobs for performance | Neha Gholkar {Neha Gholkar Dblpbidxifcg}; Frank Mueller {Frank Mueller Dblpegxcjddyb}; Barry Rountree {Barry Rountree Dblpjcxcgg}; Aniruddha Marathe {Aniruddha Marathe Dblpfbxbabab}
+ADAPT: an event-based adaptive collective communication framework | Xi Luo {Xi Luo Dblpgjxheej}; Wei Wu {Wei Wu Dblpjfxgjifybg}; George Bosilca {George Bosilca Dblpddxfgcd}; Thananon Patinyasakdikul {Thananon Patinyasakdikul Dblpcaexjffg}; Linnan Wang {Linnan Wang Dblpbgjxjhei}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
+Process-in-process: techniques for practical address-space sharing | Atsushi Hori {Atsushi Hori Dblpibxhabh}; Min Si {Min Si Dblpbbixffdb}; Balazs Gerofi {Balazs Gerofi Dblpjcxbaacd}; Masamichi Takagi {Masamichi Takagi Dblpajxcefa}; Jai Dayal {Jai Dayal Dblpfixhghb}; Pavan Balaji {Pavan Balaji Dblphaxcejb}; Yutaka Ishikawa {Yutaka Ishikawa Dblpjhxgcbh}
+@session Session 5: Fault Tolerance II | Özcan Öztürk {Ozcan Ozturk Dblpijxbhjfyb}
+Thread-local concurrency: a technique to handle data race detection at programming model abstraction | Joachim Protze {Joachim Protze Dblpbbixfdca}; Martin Schulz {Martin Schulz Dblpahxgffj}; Dong H. Ahn {Dong H. Ahn Dblphgxgjbb}; Matthias S. Müller {Matthias S. Müller Dblpbdxbiai}
+LADR: low-cost application-level detector for reducing silent output corruptions | Chao Chen {Chao Chen Dblpggxdabjyce}; Greg Eisenhauer {Greg Eisenhauer Dblpdcxfbe}; Matthew Wolf {Matthew Wolf Dblpbfxede}; Santosh Pande {Santosh Pande Dblpaixgice}
+Profiling distributed systems in lightweight virtualized environments with logs and resource metrics | Aidi Pi {Aidi Pi Dblpcagxefbj}; Wei Chen {Wei Chen Dblpcxweichendi}; Xiaobo Zhou {Xiaobo Zhou Dblpbdxgdjfyc}; Mike Ji {Mike Ji Dblpcbaxijgc}
+@session Session 6: Performance Modeling and Analysis | Yong Chen {Yong Chen Dblpghxgdfbyb}
+Tuyere: enabling scalable memory workloads for system exploration | Ivy Bo Peng {Ivy Bo Peng Dblpbgfxaaid}; Jeffrey S. Vetter {Jeffrey S. Vetter Dblpbdxfcia}; Shirley V. Moore {Shirley V. Moore Dblpbjbxdhfe}; Seyong Lee {Seyong Lee Dblpedxbeii}
+Performance analysis and optimization of in-situ integration of simulation with data analysis: zipping applications up | Yuankun Fu {Yuankun Fu Dblpbicxabhg}; Feng Li {Feng Li Dblpjcxcjfeycf}; Fengguang Song {Fengguang Song Dblpjfxgjei}; Zizhong Chen {Zizhong Chen Dblpggxfehe}
+ForkTail: a black-box fork-join tail latency prediction model for user-facing datacenter workloads | Minh Nguyen {Minh Nguyen Dblpidxciddyd}; Sami Alesawi {Sami Alesawi Dblpccaxheee}; Ning Li {Ning Li Dblpbexfebayba}; Hao Che {Hao Che Dblpfaxbjge}; Hong Jiang {Hong Jiang Dblpbgxdgdbyb}
+@session Keynote | Abhishek Chandra {Abhishek Chandra Dblpjhxdgci}
+@keynote The biology of software | Stephanie Forrest {Stephanie Forrest Dblpcexcbee}
+@session Session 7: Storage and I/O | Gabriel Antoniu {Gabriel Antoniu Dblpaxgabrielantoniu}
+Hermes: a heterogeneous-aware multi-tiered distributed I/O buffering system | Anthony Kougkas {Anthony Kougkas Dblpbgbxggha}; Hariharan Devarajan {Hariharan Devarajan Dblpccaxhfaf}; Xian-He Sun {Xian-He Sun Dblpsxxhsun}
+NVStream: accelerating HPC workflows with NVRAM-based transport for streaming objects | Pradeep Fernando {Pradeep Fernando Dblpcgxegad}; Ada Gavrilovska {Ada Gavrilovska Dblphgxdccj}; Sudarsun Kannan {Sudarsun Kannan Dblpicxjjdg}; Greg Eisenhauer {Greg Eisenhauer Dblpdcxfbe}
+Parallelizing garbage collection with I/O to improve flash resource utilization | Wonil Choi {Wonil Choi Dblpihxdbg}; Myoungsoo Jung {Myoungsoo Jung Dblpbbfxgchj}; Mahmut T. Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}; Chita R. Das {Chita R. Das Dblpdxchitardas}
+@session Session 8: Big Data | Alexandru Costan {Alexandru Costan Dblpibxcjbg}
+Transparent speculation in geo-replicated transactional data stores | Zhongmiao Li {Zhongmiao Li Dblpbfaxdaie}; Peter Van Roy {Peter Van Roy Dblprxpvroy}; Paolo Romano {Paolo Romano Dblprxpaoloromanoa}
+Cross-geography scientific data transferring trends and behavior | Zhengchun Liu {Zhengchun Liu Dblpbdixieie}; Rajkumar Kettimuthu {Rajkumar Kettimuthu Dblpjdxhfg}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Nageswara S. V. Rao {Nageswara S. V. Rao Dblpbdxdaae}
+@session Posters |
+An Intelligent Framework to Parallelize Hadoop Phases | Neda Maleki {Neda Maleki Dblpcdixefgf}; Amir Masoud Rahmani {Amir Masoud Rahmani Dblpcexbfgd}; Mauro Conti {Mauro Conti Dblpicxedig}
+ATF: A Generic Auto-Tuning Framework | Ari Rasch {Ari Rasch Dblpcaexhbaf}; Sergei Gorlatch {Sergei Gorlatch Dblpiexfccd}
+Performance Evaluation of a Toolkit for Sparse Tensor Decomposition | Yiyu Tan {Yiyu Tan Dblpicxdhcg}; Toshiyuki Imamura {Toshiyuki Imamura Dblpfgxecif}
+Making Profit with ALBATROSS: A Runtime System for Heterogeneous High-Performance-Computing Clusters | Timo Hönig {Timo Hönig Dblphfxbaigi}; Christopher Eibel {Christopher Eibel Dblpefxbaiha}; Adam Wagenhäuser {Adam Wagenhäuser Dblpcdcxaahi}; Maximilian Wagner {Maximilian Wagner Dblpajxiggi}; Wolfgang Schröder-Preikschat {Wolfgang Schröder-Preikschat Dblpcgxgeii}
+Lightweight Authentication for Fault-Tolerant Topic-Channels in Ad Hoc Distributed Systems | Hans Walter Behrens {Hans Walter Behrens Dblpccexghhf}; K. Selçuk Candan {K. Selçuk Candan Dblpcxkselcukcandan}
+Are Existing Knowledge Transfer Techniques Effective For Deep Learning on Edge Devices? | Ragini Sharma {Ragini Sharma Dblpcchxbfef}; Saman Biookaghazadeh {Saman Biookaghazadeh Dblpbhdxjcgc}; Ming Zhao {Ming Zhao Dblpzxmingzhaoc}
+Exploring the Capabilities of Mobile Devices Supporting Deep Learning | Yitao Chen {Yitao Chen Dblpaaxjici}; Saman Biookaghazadeh {Saman Biookaghazadeh Dblpbhdxjcgc}; Ming Zhao {Ming Zhao Dblpzxmingzhaoc}
+Locality-driven MRC Construction and Cache Allocation | Jianyu Fu {Jianyu Fu Dblpbhaxdeec}; Dulcardo Arteaga {Dulcardo Arteaga Dblpcixbabgd}; Ming Zhao {Ming Zhao Dblpzxmingzhaoc}

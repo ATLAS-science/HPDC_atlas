@@ -1,0 +1,330 @@
+{
+ "year": 2024,
+ "source": "https://hpdc.sci.utah.edu/2024/program.html (+ eu-track.html, phd-symposium.html)",
+ "read": "2026-12-19",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Rosa M. Badia {Rosa M. Badia Dblpiixjcj}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Migratable Objects: The evolution and journey of an idea",
+     "authors": [
+      "Laxmikant V. Kale {Laxmikant V. Kalé Dblpkxlaxmikantvkale}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Compression and AI",
+   "chairs": [
+    "Domenico Talia {Domenico Talia Dblpeexfdhd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CereSZ: Enabling and Scaling Error-bounded Lossy Compression on Cerebras CS-2",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Portable, Fast, DCT-based Compressor for AI Accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ADTopk: All-Dimension Top-k Compression for High-Performance Data-Parallel DNN Training",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GNNOne: A Unified System Optimizations for GNN Kernels",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Resilience",
+   "chairs": [
+    "Changhee Jung {Changhee Jung Dblpifxcdai}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DataStates-LLM: Lazy Asynchronous Checkpointing for Large Language Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPBOXer: Efficient Input-Generation for Targeting Floating-Point Exceptions in GPU Programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reinforcement Learning-based Adaptive Mitigation of Uncorrected DRAM Errors in the Field",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Patrizio Dazzi {Patrizio Dazzi Dblpdxpatriziodazzi}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Resource Consumption & Service Demand Forecasting",
+     "authors": [
+      "Theodora A. Varvarigou {Theodora A. Varvarigou Dblpacxfeij}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Serverless Computing",
+   "chairs": [
+    "Lixian Ma {Lixian Ma Dblpdajxeded}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FaaSKeeper: Learning from Building Serverless Services with ZooKeeper as an Example",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FaaSRail: Employing Real Workloads to Generate Representative Load for Serverless Research",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Faast: An Efficient Serverless Framework Made Snapshot-based Function Response Fast",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Software Systems & Workflows",
+   "chairs": [
+    "Massimo Coppola {Massimo Coppola Dblpbexhaca}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "IDT: Intelligent Data Placement for Multi-tiered Main Memory with Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DLHT: A Non-blocking Resizable Hashtable with Fast Deletes and Memory-awareness",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerating Function-Centric Applications by Discovering, Distributing, and Retaining Reusable Context in Workflow Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "PhD Symposium",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards a Comprehensive Approach to Resource and Conflict Management in Cloud-Edge Settings",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A runtime infrastructure for the Continuum of Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Trade-off Analysis between Knowledge Distillation and Federated Learning in Distributed Edge System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Full-Stack Revision of Memory and Data Management in PDES on Multi-Core Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Stream Join Processing: Novel Approaches and Challenges",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semantic-Aware Log Understanding and Analysis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "EU Track",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Seamless HW-accelerated AI serving in heterogeneous MEC Systems with AI@EDGE",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TEACHING Platform for Human-Centric Autonomous Applications: Design and Overview",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "EMPYREAN: Trustworthy, Cognitive and AI-driven Collaborative Associations of IoT Devices and Edge Resources for Data Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast, Accurate and Distributed Simulation of novel HPC systems incorporating ARM and RISC-V CPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "EDGELESS: A Software Architecture for Stateful FaaS at the Edge",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance modeling & LLMs",
+   "chairs": [
+    "Ignacio Laguna {Ignacio Laguna Dblphixfdac}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ETS: Deep Learning Training Iteration Time Prediction based on Execution Trace Sliding Window",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Can Large Language Models Write Parallel Code?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FASOP: Fast yet Accurate Automated Search for Optimal Parallelization of Transformers on Heterogeneous GPU Clusters",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Gabriele Mencagli {Gabriele Mencagli Dblpifxffeb}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Future of Parallel Code Development: Will AI Lead the Way?",
+     "authors": [
+      "Abhinav Bhatele {Abhinav Bhatele Dblpicxgeeb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Accelerators & Scientific applications",
+   "chairs": [
+    "Raffaele Montella {Raffaele Montella Dblpbfxgfdd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Extending Sparse Patterns to Improve Inverse Preconditioning on GPU Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SIMCoV-GPU: Accelerating an Agent-Based Model for Exascale",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HAM-SpMSpV: an Optimized Parallel Algorithm for Masked Sparse Matrix-Sparse Vector Multiplications on multi-core CPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Resource Management",
+   "chairs": [
+    "Kento Sato {Kento Sato Dblphbxdagj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Loki: A System for Serving ML Inference Pipelines with Hardware and Accuracy Scaling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ESG: Pipeline-Conscious Efficient Scheduling of DNN Workflows on Serverless Platforms with Shareable GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ElasticRoom: Multi-Tenant DNN Inference Engine via Co-design with Resource-constrained Compilation and Strong Priority Scheduling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Communication & Storage",
+   "chairs": [
+    "Bogdan Nicolae {Bogdan Nicolae Dblpifxeffd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Near-Optimal Wafer-Scale Reduce",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient all-to-all Collective Communication Schedules for Direct-connect Topologies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ScaleDFS: Accelerating Decentralized and Private File Sharing via Scaling Directed Acyclic Graph Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "EvoStore: Towards Scalable Storage of Evolving Learning Models",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpacxfeij": "02/5489",
+  "Dblpbexhaca": "14/7020",
+  "Dblpbfxgfdd": "15/6533",
+  "Dblpdajxeded": "309/4343",
+  "Dblpdxpatriziodazzi": "d/PatrizioDazzi",
+  "Dblpeexfdhd": "44/5373",
+  "Dblphbxdagj": "71/3069",
+  "Dblphixfdac": "78/5302",
+  "Dblpicxgeeb": "82/6441",
+  "Dblpifxcdai": "85/2308",
+  "Dblpifxeffd": "85/4553",
+  "Dblpifxffeb": "85/5541",
+  "Dblpiixjcj": "88/929",
+  "Dblpkxlaxmikantvkale": "k/LaxmikantVKale"
+ }
+}

@@ -1,0 +1,265 @@
+{
+ "year": 2014,
+ "source": "https://hpdc.sci.utah.edu/2014/program/",
+ "read": "2026-12-19",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Should we break the contract with accuracy at Exascale and beyond? Inexactness for extremely energy-efficient high-performance computing",
+     "authors": [
+      "Krishna V. Palem {Krishna V. Palem Dblpebxeeei}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Data-intensive High End Applications: Challenging Future Systems and Platforms",
+     "authors": [
+      "Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "HPDC Achievement Award talk",
+     "authors": [
+      "Rich Wolski {Rich Wolski Dblpwxrichardwolski}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Checkpointing and Migration",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Snapify: capturing snapshots of offload applications on xeon phi manycore processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transparent checkpoint-restart over infiniband",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ConCORD: easily exploiting memory content redundancy through the content-aware service command",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Fault Tolerance",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fault tolerance for remote memory access programming models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FT-ScaLAPACK: correcting soft errors on-line for ScaLAPACK cholesky, QR, and LU factorization routines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "When paxos meets erasure code: reduce network and storage cost in state machine replication",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Memory Management",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CMCP: a novel page replacement policy for system level hierarchical memory management on many-cores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TOP-PIM: throughput-oriented programmable processing in memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving energy efficiency of embedded DRAM caches for high-end computing systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short Paper Session 1: Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Next generation job management systems for extreme-scale ensemble computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "OpenARC: open accelerator research compiler for directive-based, efficient heterogeneous computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MIC-Check: a distributed check pointing framework for the intel many integrated cores architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Communication-driven scheduling for virtual clusters in cloud",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Scheduling and Mapping",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient task placement and routing of nearest neighbor exchanges in dragonfly networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analysis of dynamic scheduling strategies for matrix multiplication on heterogeneous platforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design and evaluation of the gemtc framework for GPU-enabled many-task computing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5: BigData and MapReduce",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "MRONLINE: MapReduce online performance tuning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable matrix inversion using MapReduce",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Supporting correlation analysis on scientific datasets in parallel and distributed settings",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A methodology for evaluating the impact of data compression on climate simulation data",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Graph Processing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Computation and communication efficient graph processing with distributed immutable view",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Seraph: an efficient, low-cost system for concurrent graph processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CuSha: vertex-centric graph processing on GPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short Paper Session 2: I/O",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improving parallel I/O autotuning with performance modeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SLAM: scalable locality-aware middleware for I/O in scientific analysis and visualization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SOR-HDFS: a SEDA-based approach to maximize overlapping in RDMA-enhanced HDFS",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Cloud and Virtualization",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Squirrel: scatter hoarding VM image contents on IaaS compute nodes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting redundancy for cost-effective, time-constrained execution of HPC applications on amazon EC2",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short Paper Session 3: Data-Intensive Computing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Domino: an incremental computing framework in cloud with eventual synchronization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CBL: exploiting community based locality for efficient content search in online social networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data filtering for scalable high-dimensional k-NN search on multicore systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bobolang: a language for parallel streaming applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A scalable distributed skip list for range queries",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpebxeeei": "41/4448",
+  "Dblpsxkarstenschwan": "s/KarstenSchwan",
+  "Dblpwxrichardwolski": "w/RichardWolski"
+ }
+}

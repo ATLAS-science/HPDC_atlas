@@ -1,0 +1,59 @@
+# HPDC 2012 (HPDC-21)
+# source: https://dblp.org/db/conf/hpdc/ (conf/hpdc/2012)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-19)
+# checked 2026-12-19 against OpenAlex and Crossref (the records of the IEEE and ACM proceedings): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# programme: https://hpdc.sci.utah.edu/2012/program/conference-program/ (read 2026-12-19)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 27 papers of the proceedings placed in their sessions, 5 talks only in the programme, 5 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+A hybrid local storage transfer scheme for live migration of I/O intensive workloads | Bogdan Nicolae {Bogdan Nicolae Dblpifxeffd}; Franck Cappello {Franck Cappello Dblpcxfranckcappello}
+@session Session 1: Keynote 1 | Matei Ripeanu {Matei Ripeanu Dblpjdxce}
+@keynote Putting a "big-data" platform to good use: training kinect | Mihai Budiu {Mihai Budiu Dblpbxmihaibudiu}
+@session Session 2: Virtualization | Beth Plale {Beth Plale Dblpfexgedh}
+vSlicer: latency-aware virtual machine scheduling via differentiated-frequency CPU slicing | Cong Xu {Cong Xu Dblpehxeiaeyba}; Sahan Gamage {Sahan Gamage Dblpbixfceh}; Pawan N. Rao {Pawan N. Rao Dblpbbfxfjej}; Ardalan Kangarlou {Ardalan Kangarlou Dblpeaxhijc}; Ramana Rao Kompella {Ramana Rao Kompella Dblpjixcdch}; Dongyan Xu {Dongyan Xu Dblpfjxffdj}
+Singleton: system-wide page deduplication in virtual environments | Prateek Sharma {Prateek Sharma Dblpiixijadyb}; Purushottam Kulkarni {Purushottam Kulkarni Dblpeixcdad}
+Locality-aware dynamic VM reconfiguration on MapReduce clouds | Jongse Park {Jongse Park Dblpbbfxfjfc}; DaeWoo Lee {DaeWoo Lee Dblpjgxcbae}; Bokyeong Kim {Bokyeong Kim Dblpjbxhcab}; Jaehyuk Huh {Jaehyuk Huh Dblpidxfcea}; Seungryoul Maeng {Seungryoul Maeng Dblpmxseungryoulmaeng}
+Achieving application-centric performance targets via consolidation on multicores: myth or reality? | Lydia Y. Chen {Lydia Y. Chen Dblpjdxcijg}; Danilo Ansaloni {Danilo Ansaloni Dblpbgxjjd}; Evgenia Smirni {Evgenia Smirni Dblpsxevgeniasmirni}; Akira Yokokawa {Akira Yokokawa Dblpadxbbdgg}; Walter Binder {Walter Binder Dblpafxdgjf}
+@session Session 3: I/O | Dongyan Xu {Dongyan Xu Dblpfjxffdj}
+Enabling event tracing at leadership-class scale through I/O forwarding middleware | Thomas Ilsche {Thomas Ilsche Dblpgdxjije}; Joseph Schuchart {Joseph Schuchart Dblpcdxihha}; Jason Cope {Jason Cope Dblpabxfgcc}; Dries Kimpe {Dries Kimpe Dblphdxfjdh}; Terry R. Jones {Terry R. Jones Dblpbbixfded}; Andreas Knüpfer {Andreas Knüpfer Dblpdcxggei}; Kamil Iskra {Kamil Iskra Dblphexggcc}; Robert B. Ross {Robert B. Ross Dblprxrbross}; Wolfgang E. Nagel {Wolfgang E. Nagel Dblpggxeabd}; Stephen Poole {Stephen Poole Dblpeixddhh}
+ISOBAR hybrid compression-I/O interleaving for large-scale parallel I/O optimization | Eric R. Schendel {Eric R. Schendel Dblphixibgd}; Saurabh V. Pendse {Saurabh V. Pendse Dblpbbfxfjfh}; John Jenkins {John Jenkins Dblpefxcijd}; David A. Boyuka II {David A. Boyuka II Dblpbbfxfjff}; Zhenhuan Gong {Zhenhuan Gong Dblpjexhhgd}; Sriram Lakshminarasimhan {Sriram Lakshminarasimhan Dblpfbxjjha}; Qing Liu {Qing Liu Dblpfdxeeibyc}; Hemanth Kolla {Hemanth Kolla Dblpgfxbadgh}; Jackie Chen {Jackie Chen Dblpgdxbaeeb}; Scott Klasky {Scott Klasky Dblpedxbhfd}; Robert B. Ross {Robert B. Ross Dblprxrbross}; Nagiza F. Samatova {Nagiza F. Samatova Dblpggxbegg}
+QBox: guaranteeing I/O performance on black box storage systems | Dimitris Skourtis {Dimitris Skourtis Dblpbbfxfjei}; Shinpei Kato {Shinpei Kato Dblpihxhaee}; Scott A. Brandt {Scott A. Brandt Dblpbxscottabrandt}
+@session Session 4: Industry Session | Alexandru Iosup {Alexandru Iosup Dblpifxceij}
+@talk Parallelization of C Programs through Dependency Analysis | Jos van Eijndhoven {Jos T. J. van Eijndhoven Dblpexjostjvaneijndhoven}
+@talk Parallel Programming for the Masses | Vincent Hindriksen
+@session Session 5: GPUs | Ana Lucia Varbanescu {Ana Lucia Varbanescu Dblpgcxddba}
+A virtual memory based runtime to support multi-tenancy in clusters with GPUs | Michela Becchi {Michela Becchi Dblpgfxjid}; Kittisak Sajjapongse {Kittisak Sajjapongse Dblpbbfxfjfe}; Ian Graves {Ian Graves Dblpjaxeeef}; Adam M. Procter {Adam M. Procter Dblpadxdecj}; Vignesh T. Ravi {Vignesh T. Ravi Dblphbxhgie}; Srimat T. Chakradhar {Srimat T. Chakradhar Dblpcixdhjj}
+Interference-driven resource management for GPU-based heterogeneous clusters | Rajat Phull {Rajat Phull Dblpbbfxfjfg}; Cheng-Hong Li {Cheng-Hong Li Dblpgbxehhi}; Kunal Rao {Kunal Rao Dblpeexbadgh}; Srihari Cadambi {Srihari Cadambi Dblpjjxghbj}; Srimat T. Chakradhar {Srimat T. Chakradhar Dblpcixdhjj}
+@session Session 6: Poster Presentations | Ana Lucia Varbanescu {Ana Lucia Varbanescu Dblpgcxddba}
+Dynamic binary rewriting and migration for shared-ISA asymmetric, multicore processors: summary | Giorgis Georgakoudis {Giorgis Georgakoudis Dblpbbfxfjeg}; Spyros Lalis {Spyros Lalis Dblpjfxeiji}; Dimitrios S. Nikolopoulos {Dimitrios S. Nikolopoulos Dblpfaxbcdf}
+Exploring the performance and mapping of HPC applications to platforms in the cloud | Abhishek Gupta {Abhishek Gupta Dblpbixgeaeyc}; Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}; Dejan S. Milojicic {Dejan S. Milojicic Dblpfdxhcg}; Paolo Faraboschi {Paolo Faraboschi Dblpjjxeibi}; Richard Kaufmann {Richard Kaufmann Dblpgfxbehg}; Verdi March {Verdi March Dblpiixcgbg}; Filippo Gioachin {Filippo Gioachin Dblpigxcjhj}; Chun Hui Suen {Chun Hui Suen Dblphfxifad}; Bu-Sung Lee {Bu-Sung Lee Dblplxbusunglee}
+Performance evaluation of interthread communicationmechanisms on multicore/multithreaded architectures | Davide Pasetto {Davide Pasetto Dblpeaxdii}; Massimiliano Meneghin {Massimiliano Meneghin Dblpbdxhebc}; Hubertus Franke {Hubertus Franke Dblpbhxdefd}; Fabrizio Petrini {Fabrizio Petrini Dblpibxfbcd}; Jimi Xenidis {Jimi Xenidis Dblpbhxbfdh}
+@session Session 8: Keynote 2 | Thilo Kielmann {Thilo Kielmann Dblpkxthilokielmann}
+@keynote Leveraging renewable energy in data centers: present and future | Ricardo Bianchini {Ricardo Bianchini Dblpifxchcc}
+@session Session 9: Applications and Resources | Alexandru Iosup {Alexandru Iosup Dblpifxceij}
+Work stealing and persistence-based load balancers for iterative overdecomposed applications | Jonathan Lifflander {Jonathan Lifflander Dblpgaxbahgb}; Sriram Krishnamoorthy {Sriram Krishnamoorthy Dblpkxsriramkrishnamoorthy}; Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}
+Highly scalable graph search for the Graph500 benchmark | Koji Ueno {Koji Ueno Dblpbgxbhjc}; Toyotaro Suzumura {Toyotaro Suzumura Dblpjjxiee}
+PonD: dynamic creation of HTC pool on demand using a decentralized resource discovery system | Kyungyong Lee {Kyungyong Lee Dblpjjxhiabyb}; David Wolinsky {David Wolinsky Dblpbdxfich}; Renato J. O. Figueiredo {Renato J. O. Figueiredo Dblphdxcefa}
+SpeQuloS: a QoS service for BoT applications using best effort distributed computing infrastructures | Simon Delamare {Simon Delamare Dblpfhxieaj}; Gilles Fedak {Gilles Fedak Dblpdexdigc}; Derrick Kondo {Derrick Kondo Dblpgexjdd}; Oleg Lodygensky {Oleg Lodygensky Dblpjbxgjge}
+@session Session 10: MapReduce | Carlos Maltzahn {Carlos Maltzahn Dblpidxcbde}
+Understanding the effects and implications of compute node related failures in hadoop | Florin Dinu {Florin Dinu Dblpaaxidda}; T. S. Eugene Ng {T. S. Eugene Ng Dblpdfxcgid}
+Optimizing MapReduce for GPUs with effective shared memory usage | Linchuan Chen {Linchuan Chen Dblpbbfxfjeh}; Gagan Agrawal {Gagan Agrawal Dblpaxgagrawal}
+CAM: a topology aware minimum cost flow based resource manager for MapReduce applications in the cloud | Min Li {Min Li Dblpicxa}; Dinesh Subhraveti {Dinesh Subhraveti Dblpgixdggj}; Ali Raza Butt {Ali Raza Butt Dblpbxalirazabutt}; Aleksandr Khasymski {Aleksandr Khasymski Dblpbbfxfjef}; Prasenjit Sarkar {Prasenjit Sarkar Dblpadxcigg}
+Distributed approximate spectral clustering for large-scale datasets | Mohamed Hefeeda {Mohamed Hefeeda Dblphxmohamedhefeeda}; Fei Gao {Fei Gao Dblpbgxhcc}; Wael Abd-Almageed {Wael Abd-Almageed Dblpjjxccc}
+@session Session 11: Energy | Henri E. Bal {Henri E. Bal Dblpbxhenriebal}
+Exploring cross-layer power management for PGAS applications on the SCC platform | Marc Gamell {Marc Gamell Dblpfhxjhcg}; Ivan Rodero {Ivan Rodero Dblpifxbdci}; Manish Parashar {Manish Parashar Dblppxmanishparashar}; Rajeev Muralidhar {Rajeev Muralidhar Dblpcjxjej}
+Dynamic adaptive virtual core mapping to improve power, energy, and performance in multi-socket multicores | Chang Bae {Chang Bae Dblpeaxhiad}; Lei Xia {Lei Xia Dblpdgxbjhyb}; Peter A. Dinda {Peter A. Dinda Dblpjfxcaea}; John R. Lange {John R. Lange Dblpgfxdhea}
+@session Session 12: Panel on Energy Efficiency | 
+@panel Panel on Energy Efficiency | Matei Ripeanu {Matei Ripeanu Dblpjdxce} [moderator]; Ricardo Bianchini {Ricardo Bianchini Dblpifxchcc}; Arthur B. Maccabe {Arthur B. Maccabe Dblpmxarthurbmaccabe}; Manish Parashar {Manish Parashar Dblppxmanishparashar}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+@session Session 13: Achievement Award Talk | Dick H. J. Epema {Dick H. J. Epema Dblpexdickhjepema}
+@keynote Reflections on 20 Years of Grid Computing | Ian T. Foster {Ian T. Foster Dblpfxiantfoster}
+@session Session 14: Networked Systems | Renato J. O. Figueiredo {Renato J. O. Figueiredo Dblphdxcefa}
+VNET/P: bridging the cloud and high performance computing through fast overlay networking | Lei Xia {Lei Xia Dblpdgxbjhyb}; Zheng Cui {Zheng Cui Dblpjdxjae}; John R. Lange {John R. Lange Dblpgfxdhea}; Yuan Tang {Yuan Tang Dblpbhxcia}; Peter A. Dinda {Peter A. Dinda Dblpjfxcaea}; Patrick G. Bridges {Patrick G. Bridges Dblpjhxdghh}
+Massively-parallel stream processing under QoS constraints with Nephele | Björn Lohrmann {Björn Lohrmann Dblpjaxedh}; Daniel Warneke {Daniel Warneke Dblpdbxcfha}; Odej Kao {Odej Kao Dblpcexcgfg}
+A resiliency model for high performance infrastructure based on logical encapsulation | James J. Moore {James J. Moore Dblpbbfxfjfa}; Carl Kesselman {Carl Kesselman Dblpagxeehh}
+@session Session 15: Panel on the Value of HPDC | 
+@panel On the Value of HPDC | Henri E. Bal {Henri E. Bal Dblpbxhenriebal} [moderator]; Renato J. O. Figueiredo {Renato J. O. Figueiredo Dblphdxcefa}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Rob V. van Nieuwpoort {Rob van Nieuwpoort Dblpnxrvnieuwpoort}; Jon B. Weissman {Jon B. Weissman Dblpfcxeccf}
+@session Posters |
+Towards a common model for pilot-jobs | André Luckow {André Luckow Dblpdbxgjef}; Mark Santcroos {Mark Santcroos Dblpebxhfih}; Ole Weidner {Ole Weidner Dblpijxdhca}; André Merzky {André Merzky Dblpfixdjib}; Sharath Maddineni {Sharath Maddineni Dblpadxidbi}; Shantenu Jha {Shantenu Jha Dblpfcxeeah}
+A system-aware optimized data organization for efficient scientific analytics | Yuan Tian {Yuan Tian Dblpdjxfecdye}; Scott Klasky {Scott Klasky Dblpedxbhfd}; Weikuan Yu {Weikuan Yu Dblpfaxbifj}; Hasan Abbasi {Hasan Abbasi Dblphjxecgb}; Bin Wang {Bin Wang Dblpbdxbijiybj}; Norbert Podhorszki {Norbert Podhorszki Dblpcixcha}; Ray W. Grout {Ray W. Grout Dblphfxicdj}; Matthew Wolf {Matthew Wolf Dblpbfxede}
+Coupling scheduler for MapReduce/Hadoop | Jian Tan {Jian Tan Dblpfbxcgchyb}; Xiaoqiao Meng {Xiaoqiao Meng Dblpagxcfh}; Li Zhang {Li Zhang Dblpijxfjjcyc}
+Fault tolerant parallel data-intensive algorithms | Mücahid Kutlu {Mücahid Kutlu Dblpchxhgfi}; Gagan Agrawal {Gagan Agrawal Dblpaxgagrawal}; Oguz Kurt {Oguz Kurt Dblpbbfxfjfb}

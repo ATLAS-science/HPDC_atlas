@@ -1,0 +1,289 @@
+{
+ "year": 2025,
+ "source": "https://hpdc.sci.utah.edu/2025/program.html",
+ "read": "2026-12-19",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Robert Wisniewski {Robert W. Wisniewski Dblpabxgbdh}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Has HPC Changed Forever? And What Is Next?",
+     "authors": [
+      "Andrew Jones"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Numerical Methods",
+   "chairs": [
+    "Jay Lofstead {Jay F. Lofstead Dblpdexgicd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Virtualization So Light, it Floats! Accelerating Floating Point Virtualization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FloatGuard: Efficient Whole-Program Detection of Floating-Point Exceptions in AMD GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LiteForm: Lightweight and Automatic Format Composition for Sparse Matrix-Matrix Multiplication on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimization of GNN Training Through Half-precision",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Model Training",
+   "chairs": [
+    "Ali Jannesari {Ali Jannesari Dblphexbchh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SAFusion: Efficient Tensor Fusion with Sparsification Ahead for High-Performance Distributed DNN Training",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ModelX : A Novel Transfer Learning Approach Across Heterogeneous Datasets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FT2: First-Token-Inspired Online Fault Tolerance on Critical Layers for Generative Large Language Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing Data Distribution and Kernel Performance for Efficient Training of Chemistry Foundation Models: A Case Study with MACE",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Storage Systems",
+   "chairs": [
+    "Hariharan Devarajan {Hariharan Devarajan Dblpccaxhfaf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "TSUE: A Two-Stage Data Update Method for an Erasure Coded Cluster File System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AutoSSD: CXL-Enhanced Autonomous SSDs for Low Tail Latency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DPU-KV: On the Benefits of DPU Offloading for In-Memory Key-Value Stores at the Edge",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Devesh Tiwari {Devesh Tiwari Dblphgxjaid}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Physics-Aware, Full-Stack Software to Accelerate Practical Quantum Computing",
+     "authors": [
+      "Fred Chong {Fred Chong Dblpcxftchong}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Efficiency and Sustainability",
+   "chairs": [
+    "Jarek Nabrzyski {Jarek Nabrzyski Dblpnxjareknabrzyski}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CarbonEdge: Leveraging Mesoscale Spatial Carbon-Intensity Variations for Low Carbon Edge Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Advancing Scientific Data Compression via Cross-Field Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parameterized Algorithms for Non-uniform All-to-all",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Top-Down SBP: Turning Graph Clustering Upside Down",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Industry Talks",
+   "chairs": [
+    "Jarek Nabrzyski {Jarek Nabrzyski Dblpnxjareknabrzyski}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "The HPC Revolution: Accelerating the Future of Science and AI",
+     "authors": [
+      "Charles Elliot {Charles Elliot Dblpicxbgfj}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Unified Data Engine for Accelerated Research: Modernizing Scientific Data Lakes for the AI Era",
+     "authors": [
+      "Kyle Lamb"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Tomorrow's HPC/HPDC: Golden Age, Cambrian Explosion, Both, Something Else?",
+     "authors": [
+      "Peter Kogge {Peter M. Kogge Dblpdaxgfea} [moderator]",
+      "Michela Taufer {Michela Taufer Dblpfcxeade}",
+      "Tom Conte {Thomas M. Conte Dblpjbxbffh}",
+      "Siddarth Joshi",
+      "Scott Pakin {Scott Pakin Dblpabxdjh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Clouds and FaaS",
+   "chairs": [
+    "Hao Wang {Hao Wang Dblpwxhaowangycc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "F3: An FPGA-accelerated FaaS Framework",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PathFence: Reducing Cross-Path Dependencies in Microservices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FluidFaaS: A Dynamic Pipelined Solution for Serverless Computing with Strong Isolation-based GPU Sharing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "HPDC Achievement Award Keynote",
+   "chairs": [
+    "Manish Parashar {Manish Parashar Dblppxmanishparashar}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Designing for Trust, Transparency, and Efficiency in Scientific Computing",
+     "authors": [
+      "Michela Taufer {Michela Taufer Dblpfcxeade}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tuning and Performance",
+   "chairs": [
+    "Jay Lofstead {Jay F. Lofstead Dblpdexgicd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Grudon: A System for Deploying Graph Workloads on Disaggregated Architectures with Near-Data Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HYPERF: End-to-End Autotuning Framework for High-Performance Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bringing Differential Privacy to HPC: Privacy-Preserving Transformations of HPC Traces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Weight-Sharing NAS with Architecture-Agnostic Intermediate Representation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Best Paper and Best Student Paper Finalists",
+   "chairs": [
+    "Robert Wisniewski {Robert W. Wisniewski Dblpabxgbdh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Out-of-Core Parallel Spatial Join Outperforming In-Memory Systems: A BFS-DFS Hybrid Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "IPComp: Interpolation Based Progressive Lossy Compression for Scientific Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LegoIndex: A Scalable and Modular Indexing Framework for Efficient Analysis of Extreme-Scale Particle Data",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpabxdjh": "01/397",
+  "Dblpabxgbdh": "01/6137",
+  "Dblpccaxhfaf": "220/7505",
+  "Dblpcxftchong": "c/FTChong",
+  "Dblpdaxgfea": "30/6540",
+  "Dblpdexgicd": "34/6823",
+  "Dblpfcxeade": "52/4034",
+  "Dblphexbchh": "74/1277",
+  "Dblphgxjaid": "76/9083",
+  "Dblpicxbgfj": "82/1659",
+  "Dblpjbxbffh": "91/1557",
+  "Dblpnxjareknabrzyski": "n/JarekNabrzyski",
+  "Dblppxmanishparashar": "p/ManishParashar",
+  "Dblpwxhaowangycc": "w/HaoWang-22"
+ }
+}

@@ -1,0 +1,61 @@
+# HPDC 1995 (HPDC-4)
+# source: https://dblp.org/db/conf/hpdc/ (conf/hpdc/1995)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-19)
+# checked 2026-12-19 against OpenAlex and Crossref (the records of the IEEE and ACM proceedings): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# programme: https://hpdc.sci.utah.edu/1995/program.html (read 2026-12-19)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 29 papers of the proceedings placed in their sessions, 8 talks only in the programme, 1 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@invited Distributed Computing on Clusters of Share' d-Memory Multiprocessors to Simulate Unsteady Turbulent Flows | Paul R. Woodward {Paul R. Woodward Dblpgixigg}
+@session Tutorials | 
+@talk Interactive Web based HPDC Technologies for Distance Education | Geoffrey C. Fox {Geoffrey C. Fox Dblpfxgeoffreyfox}; Wojtek Furmanski {Wojtek Furmanski Dblpafxcjb}; Marek Podgorny {Marek Podgorny Dblpaixdcab}
+@talk Introduction to Message Passing and Programming with PVM | D. N. Jayasimha
+@talk Affordable High-Performance Computing via ATM | Patrick W. Dowd {Patrick W. Dowd Dblpdixhgh}; Saragur M. Srinidhi {Saragur M. Srinidhi Dblpfbxbiba}
+@talk CORBA/HPC | Dennis Gannon {Dennis Gannon Dblpgxdennisgannon}; Kate Ksiazek
+@session Keynote | 
+@keynote Keynote speech | Lionel Skipwith Johns
+@session Session 1: Invited Papers | Dick Metzger
+@invited NOWs, MMPs, and Scalable Parallel Systems | Jamshed H. Mirza {Jamshed H. Mirza Dblpdgxgcca}
+@invited Overview of the MAGIC Project - Challenges and Accomplishments | Ira Richer {Ira Richer Dblpcbxfdgb}
+@session Session 2A: Applications | Ira Pramanick {Ira Pramanick Dblpgcxfdhg}
+Parallel Simulation of Subsonic Fluid Dynamics on a Cluster of Workstations | Panayotis Skordos {Panayotis Skordos Dblpcjxggij}
+A Portable Distributed Implementation of the Parallel Multipole Tree Algorithm | William T. Rankin {William T. Rankin Dblpiaxbejh}; John A. Board Jr. {John A. Board Jr. Dblpchxbage}
+Communication Overhead for Space Science Applications on the Beowulf Parallel Workstation | Thomas L. Sterling {Thomas L. Sterling Dblpdexcgdf}; Daniel Savarese {Daniel Savarese Dblpbbxgcg}; Donald J. Becker {Donald J. Becker Dblpjgxbffg}; Bruce Fryxell {Bruce Fryxell Dblpaexcjbd}; Kevin Olson {Kevin Olson Dblpbixdibj}
+@session Session 2B: Distributed Shared Memory | Cauligi S. Raghavendra {Cauligi S. Raghavendra Dblprxcsraghavendra}
+A Proposal for a DSM Architecture Suitable for a Widely Distributed Environment and its Evaluation | Masato Oguchi {Masato Oguchi Dblphaxcijf}; Hitoshi Aida {Hitoshi Aida Dblpjfxehci}; Tadao Saito {Tadao Saito Dblpghxbdfe}
+Hybrid Media Access Protocols for a DSM System Based on Optical WDM Networks | Krishna M. Sivalingam {Krishna M. Sivalingam Dblpafxbbha}
+Network Shared Memory: A New Approach for Clustering Workstations for Parallel Processing | Ranga S. Ramanujan {Ranga S. Ramanujan Dblphexcbjc}; Jordan Bonney {Jordan Bonney Dblpeexbajb}; Kenneth J. Thurber {Kenneth J. Thurber Dblpebxbaei}
+@session Session 3A: Tools and Theory | Satish K. Tripathi {Satish K. Tripathi Dblptxsatishktripathi}
+A Spanning Tree Based Recursive Refinement Algorithm for Fast Task Mapping | Joseph C. Jacob {Joseph C. Jacob Dblpaixbijg}; Soo-Young Lee {Soo-Young Lee Dblpdjxgdhi}
+The Performance Impact of Scheduling for Cache Affinity in Parallel Network Processing | James D. Salehi {James D. Salehi Dblpfdxbiai}; James F. Kurose {James F. Kurose Dblpkxjamesfkurose}; Donald F. Towsley {Donald F. Towsley Dblptxdonaldftowsley}
+Loop Scheduling for Heterogeneity | Michal Cierniak {Michal Cierniak Dblpdgxecea}; Wei Li {Wei Li Dblpgexgacfybf}; Mohammed Javeed Zaki {Mohammed Javeed Zaki Dblpzxmohammedjaveedzaki}
+@session Session 3B: Communication and Practice I | T. V. Lakshman
+TCP/ATM Experiences in the MAGIC Testbed | Benjamin J. Ewy {Benjamin J. Ewy Dblpjdxcfdh}; Joseph B. Evans {Joseph B. Evans Dblpexjbevans}; Victor Frost {Victor Frost Dblpfxvictorsfrost}; Gary J. Minden {Gary J. Minden Dblpchxgajj}
+A High Speed Implementation of Adaptive Shaping for Dynamic Bandwidth Allocation | Cameron Braun {Cameron Braun Dblpajxedga}; Vinai Sirkay {Vinai Sirkay Dblpcijxehdh}; Hugo Uriona {Hugo Uriona Dblpcijxeabc}; Srini W. Seetharam {Srini W. Seetharam Dblpjcxccab}; Esmaell Yousefi {Esmaell Yousefi Dblpbcixjaaj}; David W. Petr {David W. Petr Dblpfjxjch}; Douglas Niehaus {Douglas Niehaus Dblpfbxbjjc}; Victor Frost {Victor Frost Dblpfxvictorsfrost}; Joseph B. Evans {Joseph B. Evans Dblpexjbevans}; Gary J. Minden {Gary J. Minden Dblpchxgajj}
+The Limited Applicability of Block Decomposition in Cluster Computing | Phyllis Crandall {Phyllis Crandall Dblpcdxgbei}
+@session Keynote | 
+@keynote Keynote speech | Walter Johnston
+@session Session 4A: Tools and Practice | Michael J. Quinn {Michael J. Quinn Dblpccxgbea}
+Nimrod: A Tool for Performing Parameterised Simulations Using Distributed Workstations | David Abramson {David Abramson Dblpajxgcad}; Rok Sosic {Rok Sosic Dblpsxroksosic}; Jonathan Giddy {Jonathan Giddy Dblpfhxgddi}; B. Hall {B. Hall Dblpjjxfaig}
+CALYPSO: A Novel Software System for Fault-Tolerant Parallel Processing on Distributed Platforms | Arash Baratloo {Arash Baratloo Dblpeaxdefh}; Partha Dasgupta {Partha Dasgupta Dblpdxparthadasgupta}; Zvi M. Kedem {Zvi M. Kedem Dblpkxzvimkedem}
+Indigo: User-Level Support for Building Distributed Shared Abstractions | Prince Kohli {Prince Kohli Dblpghxgfia}; Mustaque Ahamad {Mustaque Ahamad Dblphdxdbgc}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+@session Session 4B: Communication and Theory | Daniel McAuliffe
+Efficient Causally Ordered Communications for Multimedia Real-Time Applications | Roberto Baldoni {Roberto Baldoni Dblpbxrbaldoni}; Achour Mostéfaoui {Achour Mostéfaoui Dblpmxachourmostefaoui}; Michel Raynal {Michel Raynal Dblprxmichelraynal}
+A Versatile Packet Multiplexer for Quality-of-Service Networks | Jörg Liebeherr {Jörg Liebeherr Dblplxjliebeherr}; Dallas E. Wrege {Dallas E. Wrege Dblpdjxded}
+@session Luncheon talk | 
+@talk Luncheon talk | R. M. Greenberg
+@session Panel | 
+@panel Concordance or Discordance between Parallel, Distributed Computing and Web Technologies | Geoffrey C. Fox {Geoffrey C. Fox Dblpfxgeoffreyfox} [moderator]; Daniel M. Dias {Daniel B. Dias Dblpfbxiaah}; Vaidy S. Sunderam {Vaidy S. Sunderam Dblpsxvaidyssunderam}; Andrew S. Grimshaw {Andrew S. Grimshaw Dblpgxandrewsgrimshaw}; Marina C. Chen {Marina C. Chen Dblpcxmarinacchen}
+@session Session 5A: High Performance I/O Systems | Martin Davis {Martin Davis Dblpdxmartinddavis}
+Disk-Directed I/O for an Out-of-Core Computation | David Kotz {David Kotz Dblpkxdavidkotz}
+A Performance Comparison of RAID-5 and Log-Structured Arrays | Jai Menon {Jai Menon Dblpijxgfbcyb}
+@session Session 5B: Multi-Media and Recovery Protocols | Salim Hariri {Salim Hariri Dblpdixccic}
+Multimedia Intra-Group Communication Protocol | Takayuki Tachikawa {Takayuki Tachikawa Dblpjixggai}; Makoto Takizawa {Makoto Takizawa Dblptxmakototakizawa}
+Portable Checkpointing and Recovery | Luís Moura Silva {Luís Moura Silva Dblpjexehde}; João Gabriel Silva {João Gabriel Silva Dblpbcxecd}; Simon Chapple {Simon Chapple Dblpjgxfead}; Lyndon Clarke {Lyndon Clarke Dblpjixejdc}
+@session Session 6A: Tools and Practice II | Nita Sharma {Nita Sharma Dblpjaxdddd}
+Performance Benefits of Optimistic Programming: A Measure of HOPE | Crispin Cowan {Crispin Cowan Dblpcxcrispincowan}; Hanan Lutfiyya {Hanan Lutfiyya Dblplxhananlutfiyya}; Michael A. Bauer {Michael A. Bauer Dblpbxmichaelabauer}
+Network-Specific Performance Enhancements for PVM | Gregory Davies {Gregory Davies Dblpddxeieb}; Norman S. Matloff {Norman S. Matloff Dblpedxghid}
+TPVM: Distributed Concurrent Computing with Lighweight Processes | Adam Ferrari {Adam Ferrari Dblpafxdgdb}; Vaidy S. Sunderam {Vaidy S. Sunderam Dblpsxvaidyssunderam}
+@session Session 6B: Communication and Practice II | Abdelaziz Chihoub {Abdelaziz Chihoub Dblpidxjdd}
+LIGHTNING: A Scalable Dynamically Reconfigurable Hierarchical WDM Network for High-Performance Clustering | Patrick W. Dowd {Patrick W. Dowd Dblpdixhgh}; James A. Perreault {James A. Perreault Dblphaxgega}; John C. Chu {John C. Chu Dblpfixfbgi}; David C. Hoffmeister {David C. Hoffmeister Dblpdcgxefeb}; Dan Crouse {Dan Crouse Dblpdcgxdibd}
+An ATM-Based Multimedia Integrated Manufacturing System  | Jean-Francois Guillaud {Jean-Francois Guillaud Dblpccxcabe}; Max Roger Pokam {Max Roger Pokam Dblpcixedg}; Gérard Michel {Gérard Michel Dblpffxbahj}
+A Multithreaded Message Passing Environment for ATM LAN/WAN  | Rajesh Yadav {Rajesh Yadav Dblpgcxffae}; Rajashekar Reddy {Rajashekar Reddy Dblpgfxgecc}; Salim Hariri {Salim Hariri Dblpdixccic}

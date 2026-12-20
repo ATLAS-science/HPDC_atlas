@@ -1,0 +1,289 @@
+{
+ "year": 2013,
+ "source": "https://hpdc.sci.utah.edu/2013/program/conference-program/ (+ keynote-speakers/, industry-session/)",
+ "read": "2026-12-19",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote and Achievement Award talk",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Concurrent Write Sharing: Overcoming the Bane of File Systems",
+     "authors": [
+      "Garth A. Gibson {Garth A. Gibson Dblpgxgarthagibson}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "From Principles to Capabilities - the Birth and Evolution of High Throughput Computing",
+     "authors": [
+      "Miron Livny {Miron Livny Dblplxmironlivny}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 2: I/O and Data-Intensive Computing",
+   "chairs": [
+    "Douglas Thain {Douglas Thain Dblpidxbihb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scalable in situ scientific data encoding for analytical query processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Taming massive distributed datasets: data sampling using bitmap indices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "I/O acceleration with pattern detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MTC envelope: defining the capability of large scale computers in the context of parallel scripting applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Networks",
+   "chairs": [
+    "Kartik Gopalan {Kartik Gopalan Dblpghxdjcd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Virtual TCP offload: optimizing ethernet overlay performance on advanced interconnects",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalanytics: a declarative multi-core platform for scalable composable traffic analytics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CamCubeOS: a key-based network stack for 3D torus cluster topologies",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Communication",
+   "chairs": [
+    "Matthew Wolf {Matthew Wolf Dblpbfxede}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "NUMA-aware shared-memory collective communication for MPI",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling communication in cache-coherent SMP systems: a case-study with Xeon Phi",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Poster Presentations",
+   "chairs": [
+    "Ivan Rodero {Ivan Rodero Dblpifxbdci}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "IBIS: interposed big-data I/O scheduler",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ACIC: automatic cloud I/O configurator for parallel applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ElastMan: autonomic elasticity manager for cloud-based key-value stores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Supporting parallel soft real-time applications in virtualized environment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Building and scaling virtual clusters with residual resources from interactive clouds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SCDA: SLA-aware cloud datacenter architecture for efficient content storage and retrieval",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Load balancing in large-scale epidemiological simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient analytics on ordered datasets using MapReduce",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A framework for auto-tuning HDF5 applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Keynote 2",
+   "chairs": [
+    "Andrew A. Chien {Andrew A. Chien Dblpcxaachien}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Anton: a special-purpose machine that achieves a hundred-fold speedup in biomolecular simulations",
+     "authors": [
+      "David E. Shaw {David E. Shaw Dblphaxggc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Checkpointing, Bugs and Errors",
+   "chairs": [
+    "Naoya Maruyama {Naoya Maruyama Dblpjjxffcj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "WuKong: automatically detecting and localizing bugs that manifest at large system scales",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 1 PB/s file system to checkpoint three million MPI tasks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AI-Ckpt: leveraging memory access patterns for adaptive asynchronous incremental checkpointing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Correcting soft errors online in LU factorization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9: Industry Session",
+   "chairs": [
+    "Manish Parashar {Manish Parashar Dblppxmanishparashar}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "From Academia to Industry: Perspectives on research directions in large scale computation geared to industrial impact",
+     "authors": [
+      "Oscar Boykin"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Exploring the Capabilities of a Massively Scalable, Compute-in-Storage Architecture by Close Integration of Solid State Storage (Flash) into the IBM Blue Gene/Q System",
+     "authors": [
+      "Blake G. Fitch {Blake G. Fitch Dblpddxdeed}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Bridging the Gap Between Applications and Networks in Data Centers",
+     "authors": [
+      "Paolo Costa {Paolo Costa Dblpehxgbbj}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 10: Multicore and GPUs",
+   "chairs": [
+    "Henri E. Bal {Henri E. Bal Dblpbxhenriebal}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A preemption-based runtime to efficiently schedule multi-process applications on heterogeneous clusters with GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the efficacy of GPU-integrated MPI for scientific applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "VGRIS: virtualized GPU resource isolation and scheduling in cloud gaming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "COSMIC: middleware for high performance and reliable multiprocessing on xeon phi coprocessors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 12: Virtualization and Clouds",
+   "chairs": [
+    "Peter A. Dinda {Peter A. Dinda Dblpjfxcaea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Interference and locality-aware task scheduling for MapReduce applications in virtual clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A comparative study of high-performance computing on the cloud",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "kMemvisor: flexible system wide memory mirroring in virtual environments",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbfxede": "15/434",
+  "Dblpbxhenriebal": "b/HenriEBal",
+  "Dblpcxaachien": "c/AAChien",
+  "Dblpddxdeed": "33/3443",
+  "Dblpehxgbbj": "47/6119",
+  "Dblpghxdjcd": "67/3923",
+  "Dblpgxgarthagibson": "g/GarthAGibson",
+  "Dblphaxggc": "70/662",
+  "Dblpidxbihb": "83/1871",
+  "Dblpifxbdci": "85/1328",
+  "Dblpjfxcaea": "95/2040",
+  "Dblpjjxffcj": "99/5529",
+  "Dblplxmironlivny": "l/MironLivny",
+  "Dblppxmanishparashar": "p/ManishParashar"
+ }
+}

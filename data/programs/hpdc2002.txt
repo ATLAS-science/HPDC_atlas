@@ -1,0 +1,84 @@
+# HPDC 2002 (HPDC-11)
+# source: https://dblp.org/db/conf/hpdc/ (conf/hpdc/2002)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-19)
+# checked 2026-12-19 against OpenAlex and Crossref (the records of the IEEE and ACM proceedings): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# programme: https://hpdc.sci.utah.edu/2002/hpdc_final_prog2.htm (read 2026-12-19)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 38 papers of the proceedings placed in their sessions, 5 talks only in the programme, 17 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+GridMapper: A Tool for Visualizing the Behavior of Large-Scale Distributed Systems | William E. Allcock {William E. Allcock Dblpaxwilliameallcock}; Joseph Bester {Joseph Bester Dblpehxedfe}; John Bresnahan {John Bresnahan Dblpbfxfaea}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Jarek Gawor {Jarek Gawor Dblpeexgdda}; Joseph A. Insley {Joseph A. Insley Dblpbaxjjh}; Joseph M. Link {Joseph M. Link Dblpghxejed}; Michael E. Papka {Michael E. Papka Dblpcbxfgcd}
+MySRB & SRB: Components of a Data Grid | Arcot Rajasekar {Arcot Rajasekar Dblphaxbfji}; Michael Wan {Michael Wan Dblpiexeged}; Reagan W. Moore {Reagan W. Moore Dblpmxreaganmoore}
+A High-Performance Cluster Storage Server | Keith Bell {Keith Bell Dblpgfxgib}; Andrew A. Chien {Andrew A. Chien Dblpcxaachien}; Mario Lauria {Mario Lauria Dblplxmariolauria}
+Local Discovery of System Architecture - Application Parameter Sensitivity: An Empirical Technique for Adaptive Grid Applications | Ivan Corey {Ivan Corey Dblphcxeedc}; John R. Johnson {John R. Johnson Dblpcexfcie}; Jeffrey S. Vetter {Jeffrey S. Vetter Dblpbdxfcia}
+@session Keynote | Malcolm P. Atkinson
+@keynote Keynote presentation | Irving Wladawsky-Berger {Irving Wladawsky-Berger Dblpebxcdca}
+@session Session 1: Data Servers and Grid Storage | Beth Plale {Beth Plale Dblpfexgedh}
+Flexibility, Manageability, and Performance in a Grid Storage Appliance | John Bent {John Bent Dblphhxehdd}; Venkateshwaran Venkataramani {Venkateshwaran Venkataramani Dblpfhxeiec}; Nick LeRoy {Nick LeRoy Dblphbxdicb}; Alain Roy {Alain Roy Dblprxalanjroy}; Joseph Stanley {Joseph Stanley Dblpfcxcbic}; Andrea C. Arpaci-Dusseau {Andrea C. Arpaci-Dusseau Dblpaxandreacarpacidusseau}; Remzi H. Arpaci-Dusseau {Remzi H. Arpaci-Dusseau Dblpaxremziharpacidusseau}; Miron Livny {Miron Livny Dblplxmironlivny}
+Distributed Computing with Load-Managed Active Storage | Rajiv Wickremesinghe {Rajiv Wickremesinghe Dblpegxfhjg}; Jeffrey S. Chase {Jeffrey S. Chase Dblpcxjschase}; Jeffrey Scott Vitter {Jeffrey Scott Vitter Dblpvxjeffreyscottvitter}
+A Decentralized, Adaptive Replica Location Mechanism | Matei Ripeanu {Matei Ripeanu Dblpjdxce}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}
+@session Session 2: Adapting To Grid Behavior | Jennifer M. Schopf {Jennifer M. Schopf Dblpabxgadi}
+Adaptive Timeout Discovery Using the Network Weather Service | Matthew S. Allen {Matthew S. Allen Dblpeixebdg}; Richard Wolski {Richard Wolski Dblpwxrichardwolski}; James S. Plank {James S. Plank Dblpahxdaaf}
+Dynamic Right-Sizing in FTP (drsFTP): Enhancing Grid Performance in User-Space | Mark K. Gardner {Mark K. Gardner Dblpdbxecca}; Wu-chun Feng {Wu-chun Feng Dblpicxgifd}; Mike Fisk {Mike Fisk Dblpfxmikefisk}
+QoS-Based Resource Discovery in Intermittently Available Environments | Yun Huang {Yun Huang Dblpddxfdjcyd}; Nalini Venkatasubramanian {Nalini Venkatasubramanian Dblpggxbihf}
+@session Session 3: Grid Resource Management | Reagan Moore {Reagan W. Moore Dblpmxreaganmoore}
+Design and Evaluation of a Resource Selection Framework for Grid Applications | Chuang Liu {Chuang Liu Dblpfcxbiaayg}; Lingyun Yang {Lingyun Yang Dblpbgxbcjc}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Dave Angulo {Dave Angulo Dblpfaxecj}
+A Scalable QoS-Aware Service Aggregation Model for Peer-to-Peer Computing Grids | Xiaohui Gu {Xiaohui Gu Dblpffxgiei}; Klara Nahrstedt {Klara Nahrstedt Dblpefxdcce}
+An Enterprise-Based Grid Resource Management System | Quinn Snell {Quinn Snell Dblpjexgdbf}; Kevin Tew {Kevin Tew Dblpdhxddja}; Joseph J. Ekstrom {Joseph J. Ekstrom Dblpexjosephjekstrom}; Mark J. Clement {Mark J. Clement Dblpihxgjbi}
+@session Session 4: Application Frameworks I | Satoshi Matsuoka {Satoshi Matsuoka Dblpfhxeege}
+Interactive and Descriptor-Based Deployment of Object-Oriented Grid Applications | Françoise Baude {Françoise Baude Dblpadxbbgf}; Denis Caromel {Denis Caromel Dblpigxcgeh}; Fabrice Huet {Fabrice Huet Dblpcexdffd}; Lionel Mestre {Lionel Mestre Dblpebxcfej}; Julien Vayssière {Julien Vayssière Dblpgdxdhgf}
+Partitionable Services: A Framework for Seamlessly Adapting Distributed Applications to Heterogeneous Environments | Anca-Andreea Ivan {Anca-Andreea Ivan Dblpaixefhd}; Josh Harman {Josh Harman Dblpacxecac}; Michael Allen {Michael Allen Dblpcdxdcib}; Vijay Karamcheti {Vijay Karamcheti Dblplxvijaykaramcheti}
+Lightweight Self-Organizing Frameworks for Metacomputing | Vaidy S. Sunderam {Vaidy S. Sunderam Dblpsxvaidyssunderam}; Dawid Kurzyniec {Dawid Kurzyniec Dblpjixddf}
+@session Session 5: Parallel Application Analysis | Isaac Lopez {Isaac Lopez Dblpdhxdcgf}
+Using Kernel Couplings to Predict Parallel Application Performance | Valerie E. Taylor {Valerie E. Taylor Dblpfaxbdia}; Xingfu Wu {Xingfu Wu Dblpwxxingfuwu}; Jonathan Geisler {Jonathan Geisler Dblpfjxgade}; Rick L. Stevens {Rick L. Stevens Dblpsxricklstevens}
+Using Semantic Information to Guide Efficient Parallel I/O on Clusters | Martin Schulz {Martin Schulz Dblpahxgffj}
+Multigrain Parallelism for Eigenvalue Computations on Networks of Clusters | James R. McCombs {James R. McCombs Dblphhxeicc}; Andreas Stathopoulos {Andreas Stathopoulos Dblpcbxdgbc}
+Backtracking and Re-Execution in the Automatic Debugging of Parallelized Programs | Gregory Matthews {Gregory Matthews Dblpgaxhfg}; Robert Hood {Robert Hood Dblpaixgfdb}; Stephen Johnson {Stephen Johnson Dblphfxfigc}; P. F. Leggett {P. F. Leggett Dblpjexgjhd}
+@session Session 6: Optimizing Grid Performance | Marty Humphrey {Marty Humphrey Dblphxmartyhumphrey}
+Dynamic Monitoring of High-Performance Distributed Applications | Dan Gunter {Dan Gunter Dblpbjxfdcd}; Brian Tierney {Brian Tierney Dblpgaxghjf}; Keith R. Jackson {Keith R. Jackson Dblpgexgigd}; Jason Lee {Jason Lee Dblpedxdibd}; Martin Stoufer {Martin Stoufer Dblpibxfhhj}
+Leveraging Run Time Knowledge about Event Rates to Improve Memory Utilization in Wide Area Data Stream Filtering | Beth Plale {Beth Plale Dblpfexgedh}
+Predicting Sporadic Grid Data Transfers | Sudharshan Vazhkudai {Sudharshan Vazhkudai Dblpvxsudharshansvazhkudai}; Jennifer M. Schopf {Jennifer M. Schopf Dblpabxgadi}
+@session Keynote Lecture | Dennis Gannon {Dennis Gannon Dblpgxdennisgannon}
+@keynote Herding Cats, Mice and Elephants - Network resource implications for the Grid | Jon Crowcroft {Jon Crowcroft Dblpcxjoncrowcroft}
+@session Invited Talk | 
+@invited Configuration, Monitoring and Management of Huge-scale Applications with a Varying Number of Application Components | Joe Sventek {Joe Sventek Dblpsxjssventek}
+@session Session 7: Grid Practice and Experience | William Feiereisen
+Error Scope on a Computational Grid: Theory and Practice | Douglas Thain {Douglas Thain Dblpidxbihb}; Miron Livny {Miron Livny Dblplxmironlivny}
+Design and Implementation of Secured Information Services for the ASCI Grid | Wilbur R. Johnson {Wilbur R. Johnson Dblpidxbaeh}
+Architecture Requirements for Commercializing Grid Resources | Chris M. Kenyon {Chris M. Kenyon Dblpbfaxafdc}; Giorgos Cheliotis {Giorgos Cheliotis Dblpcgxcdba}
+GriPhyN and LIGO, Building a Virtual Data Grid for Gravitational Wave Scientists | Ewa Deelman {Ewa Deelman Dblpdxewadeelman}; Carl Kesselman {Carl Kesselman Dblpagxeehh}; Gaurang Mehta {Gaurang Mehta Dblpmxgaurangmehta}; Leila Meshkat {Leila Meshkat Dblpgjxgdej}; Laura Pearlman {Laura Pearlman Dblphdxicb}; Kent Blackburn {Kent Blackburn Dblpcaxbcjd}; Phil Ehrens {Phil Ehrens Dblpifxgdf}; Albert Lazzarini {Albert Lazzarini Dblpahxgiaf}; Roy Williams {Roy Williams Dblpwxroywilliams}; Scott Koranda {Scott Koranda Dblpigxfdbi}
+@session Session 8: Communication and RPC Protocols | Denis Caromel {Denis Caromel Dblpigxcgeh}
+Evaluating Web Services Based Implementations of GridRPC | Satoshi Shirasuna {Satoshi Shirasuna Dblpbexgadf}; Hidemoto Nakada {Hidemoto Nakada Dblpcexgied}; Satoshi Matsuoka {Satoshi Matsuoka Dblpfhxeege}; Satoshi Sekiguchi {Satoshi Sekiguchi Dblpebxfaff}
+Investigating the Limits of SOAP Performance for Scientific Computing | Kenneth Chiu {Kenneth Chiu Dblpgfxecdi}; Madhusudhan Govindaraju {Madhusudhan Govindaraju Dblpacxhadi}; Randall Bramley {Randall Bramley Dblpfexfhjh}
+An Evaluation of Object-Based Data Transfers on High Performance Networks | Phillip M. Dickens {Phillip M. Dickens Dblpegxdfea}; William Gropp {William Gropp Dblpgxwilliamgropp}
+A Comparison of TCP Automatic Tuning Techniques for Distributed Computing | Eric Weigle {Eric Weigle Dblpedxcaie}; Wu-chun Feng {Wu-chun Feng Dblpicxgifd}
+@session Session 9: Application Frameworks II | Jim Pool {Jim Pool Dblpbdaxegjd}
+On the Viability of Component Frameworks for High Performance Distributed Computing: A Case Study | Dawid Kurzyniec {Dawid Kurzyniec Dblpjixddf}; Vaidy S. Sunderam {Vaidy S. Sunderam Dblpsxvaidyssunderam}; Mauro Migliardi {Mauro Migliardi Dblpadxgggg}
+Distributed Model Coupling Framework | Matthew T. Bettencourt {Matthew T. Bettencourt Dblpagxdcfd}
+Coven - A Framework for High Performance Problem Solving Environments | Nathan DeBardeleben {Nathan DeBardeleben Dblpigxidd}; Walter B. Ligon III {Walter B. Ligon III Dblpbbxcdci}; Sourabh Pandit {Sourabh Pandit Dblpedxgcah}; Daniel C. Stanzione Jr. {Daniel C. Stanzione Jr. Dblpiixgjac}
+@session Session 10: Data Servers and Grid Storage II | Satoshi Sekiguchi {Satoshi Sekiguchi Dblpebxfaff}
+A Secure Distributed Search System | Yinglian Xie {Yinglian Xie Dblpgcxfhgh}; David R. O'Hallaron {David R. O'Hallaron Dblpcjxbgga}; Michael K. Reiter {Michael K. Reiter Dblprxmichaelkreiter}
+@session Invited Talks | Malcolm P. Atkinson
+@invited Invited talk | Tom Rodden {Tom Rodden Dblprxtomrodden}
+@invited Computing in Living Laboratories: A Grand Challenge | Gregory D. Abowd
+@session Session 11: Grid Job Submission and Scheduling | Jennifer M. Schopf {Jennifer M. Schopf Dblpabxgadi}
+InfoGram: A Grid Service that Supports Both Information Queries and Job Execution | Gregor von Laszewski {Gregor von Laszewski Dblpcfxbbia}; Jarek Gawor {Jarek Gawor Dblpeexgdda}; Carlos J. Peña {Carlos J. Peña Dblpbhxccaj}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}
+A Metascheduler For The Grid | Sathish S. Vadhiyar {Sathish S. Vadhiyar Dblpvxsathishsvadhiyar}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
+Decoupling Computation and Data Scheduling in Distributed Data-Intensive Applications | Kavitha Ranganathan {Kavitha Ranganathan Dblpefxfejd}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}
+Distributed Job Scheduling on Computational Grids Using Multiple Simultaneous Requests | Vijay Subramani {Vijay Subramani Dblpgexbejh}; Rajkumar Kettimuthu {Rajkumar Kettimuthu Dblpjdxhfg}; Srividya Srinivasan {Srividya Srinivasan Dblpgbxehdj}; P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}
+@session Session 12: Adaptive Applications and Middleware | Piyush Mehrotra {Piyush Mehrotra Dblpddxdfe}
+IQ-RUDP: Coordinating Application Adaptation with Network Transport | Qi He {Qi He Dblpfbxgjhcyb}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+Adaptive Online Data Compression | Emmanuel Jeannot {Emmanuel Jeannot Dblpegxfhbh}; Björn Knutsson {Björn Knutsson Dblpkxbjornknutsson}; Mats Björkman {Mats Björkman Dblpabxecfd}
+Software Architecture-Based Adaptation for Grid Computing | Shang-Wen Cheng {Shang-Wen Cheng Dblpabxedag}; David Garlan {David Garlan Dblpabxccab}; Bradley R. Schmerl {Bradley R. Schmerl Dblpbfxdefd}; Peter Steenkiste {Peter Steenkiste Dblpsxpetersteenkiste}; Ningning Hu {Ningning Hu Dblpadxdbhe}
+@session Posters |
+The GridLab Grid Application Toolkit | Gabrielle Allen {Gabrielle Allen Dblphaxehff}; Kelly Davis {Kelly Davis Dblpjgxbbcf}; Thomas Dramlitsch {Thomas Dramlitsch Dblpffxdigd}; Tom Goodale {Tom Goodale Dblpgdxeadg}; Ian Kelley {Ian Kelley Dblpaaxeffa}; Gerd Lanfermann {Gerd Lanfermann Dblpffxfede}; Jason Novotny {Jason Novotny Dblpiexcbae}; Thomas Radke {Thomas Radke Dblpjaxcifc}; Kashif Rasul {Kashif Rasul Dblpiaxfhgj}; Michael Russell {Michael Russell Dblpcfxgcff}; Edward Seidel {Edward Seidel Dblpffxegac}; Oliver Wehrens {Oliver Wehrens Dblpbhxghah}
+BioGRID - An European Grid for Molecular Biology | Piotr Bala {Piotr Bala Dblphcxhii}; Jaroslaw Pytlinski {Jaroslaw Pytlinski Dblpfdxjdc}; Miroslaw Nazaruk {Miroslaw Nazaruk Dblpjfxbgad}; Victor Alessandrini {Victor Alessandrini Dblpcfxidb}; Denis Girou {Denis Girou Dblpgjxehja}; Dietmar W. Erwin {Dietmar W. Erwin Dblpjfxfbaj}; Daniel Mallmann {Daniel Mallmann Dblpfgxgfci}; Jon MacLaren {Jon MacLaren Dblpfcxfbjd}; John Brooke {John Brooke Dblpbixceda}; Jan Frode Myklebust {Jan Frode Myklebust Dblpaixcgbc}
+Grid Services in Action: Grid Enabled Optimisation and Design Search | Simon J. Cox {Simon J. Cox Dblphgxfdfhyb}; Richard P. Boardman {Richard P. Boardman Dblpcgxhja}; Liming Chen {Liming Chen Dblpdcxhacjyb}; Mihai C. Duta {Mihai C. Duta Dblpijxedjf}; Murat Hakki Eres {Murat Hakki Eres Dblpafxhaea}; Matt J. Fairman {Matt J. Fairman Dblpigxbegh}; Zhuoan Jiao {Zhuoan Jiao Dblpahxccff}; Michael B. Giles {Michael B. Giles Dblpaaxhcha}; Carole A. Goble {Carole A. Goble Dblpgxcaroleagoble}; Graeme E. Pound {Graeme E. Pound Dblpiixfdai}; Andy J. Keane {Andy J. Keane Dblpfexghgj}; Mark Scott {Mark Scott Dblpgdxcbej}; Nigel Shadbolt {Nigel Shadbolt Dblpsxnigelshadbolt}; Barry Tao {Barry Tao Dblptxfengtao}; Jasmin L. Wason {Jasmin L. Wason Dblpdaxbeif}; Gang Xue {Gang Xue Dblpigxbjb}
+The Performance of Processor Co-Allocation in Multicluster Systems | Anca I. D. Bucur {Anca I. D. Bucur Dblpicxjfb}; Dick H. J. Epema {Dick H. J. Epema Dblpexdickhjepema}
+A Case for Proactivity in Directory Services | Fabián E. Bustamante {Fabián E. Bustamante Dblpbxfabianebustamante}; Patrick M. Widener {Patrick M. Widener Dblpjexhedg}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+Grid-Based Knowledge Discovery Services for High Throughput Informatics | Moustafa Ghanem {Moustafa Ghanem Dblpeaxdcfb}; Yike Guo {Yike Guo Dblpgxyikeguo}; Anthony Rowe {Anthony Rowe Dblpacxgdayc}; Patrick Wendel {Patrick Wendel Dblpjhxccai}
+Bringing the Grid to the Biomedical Workbench | Robert M. Baxter {Robert M. Baxter Dblpjexeddd}; Neil P. Chue Hong {Neil P. Chue Hong Dblphexddbj}; Richard A. Baldock {Richard A. Baldock Dblpgbxffde}; Bill Hill {Bill Hill Dblpaixcfhb}; James Sharpe {James Sharpe Dblpdixgbjf}
+Location-Transparent Naming in Grid Computing Using Legion-G | Marty Humphrey {Marty Humphrey Dblphxmartyhumphrey}; Shaun Arnold {Shaun Arnold Dblpgdxedhi}; Glenn S. Wasson {Glenn S. Wasson Dblpbdxgaja}
+A Peer-to-Peer Approach to Resource Location in Grid Environments | Adriana Iamnitchi {Adriana Iamnitchi Dblpddxfjbg}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Daniel Nurmi {Daniel Nurmi Dblpbexbeij}
+Virtual Services in Data Grids | Arun Jagatheesan {Arun Jagatheesan Dblpgbxgjfg}; Reagan W. Moore {Reagan W. Moore Dblpmxreaganmoore}; Arcot Rajasekar {Arcot Rajasekar Dblphaxbfji}; Bing Zhu {Bing Zhu Dblphbxeebayb}
+A Batch Script Generator Web Service for Computational Portals | Stephen A. Mock {Stephen A. Mock Dblpfhxhgie}; Choon-Han Youn {Choon-Han Youn Dblpagxcfcg}; Marlon E. Pierce {Marlon E. Pierce Dblphcxiid}; Geoffrey C. Fox {Geoffrey C. Fox Dblpfxgeoffreyfox}; Mary P. Thomas {Mary P. Thomas Dblpbbixcfgi}
+UNICORE - Globus Interoperability: Getting the Best of Both Worlds | Michael Rambadt {Michael Rambadt Dblpdcxbhgf}; Philipp Wieder {Philipp Wieder Dblpjdxegbj}
+Scalability of a Distributed Neural Information Retrieval System | Michael Weeks {Michael Weeks Dblpgdxgfjgyb}; Victoria J. Hodge {Victoria J. Hodge Dblpeixghaj}; Jim Austin {Jim Austin Dblpaxjimaustin}

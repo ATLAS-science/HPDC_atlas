@@ -1,0 +1,54 @@
+# HPDC 2003 (HPDC-12)
+# source: https://dblp.org/db/conf/hpdc/ (conf/hpdc/2003)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-19)
+# checked 2026-12-19 against OpenAlex and Crossref (the records of the IEEE and ACM proceedings): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# programme: https://hpdc.sci.utah.edu/2003/Preliminary%20Program.html (read 2026-12-19)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 25 papers of the proceedings placed in their sessions, 8 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynote | Andrew A. Chien {Andrew A. Chien Dblpcxaachien}
+@keynote A Blueprint for Introducing Disruptive Technology into the Internet | Larry L. Peterson
+@session Paper Session I: Fast Communication and Data Grids | Mario Lauria {Mario Lauria Dblplxmariolauria}
+Zero-Copy for CORBA - Efficient Communication for Distributed Object Middleware | Christian Kurmann {Christian Kurmann Dblpgbxfjjc}; Thomas Stricker {Thomas Stricker Dblphcxcifj}
+Optimizing GridFTP through Dynamic Right-Sizing | Sunil Thulasidasan {Sunil Thulasidasan Dblpajxdfah}; Wu-chun Feng {Wu-chun Feng Dblpicxgifd}; Mark K. Gardner {Mark K. Gardner Dblpdbxecca}
+Impact of High Performance Sockets on Data Intensive Applications | Pavan Balaji {Pavan Balaji Dblphaxcejb}; Jiesheng Wu {Jiesheng Wu Dblpgexcbeg}; Tahsin M. Kurç {Tahsin M. Kurç Dblpcgxgaii}; Ümit V. Çatalyürek {Ümit V. Çatalyürek Dblpcxumitvcatalyurek}; Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}; Joel H. Saltz {Joel H. Saltz Dblpsxjoelhsaltz}
+Performance Analysis of Scheduling and Replication Algorithms on Grid Datafarm Architecture for High-Energy Physics Applications | Atsuko Takefusa {Atsuko Takefusa Dblphixdffe}; Osamu Tatebe {Osamu Tatebe Dblpfbxdiac}; Satoshi Matsuoka {Satoshi Matsuoka Dblpfhxeege}; Youhei Morita {Youhei Morita Dblpibxdjfj}
+@session Keynote | Ian T. Foster {Ian T. Foster Dblpfxiantfoster}
+@keynote Taking Stock of Grid Technologies - Accomplishments and Challenges | Miron Livny {Miron Livny Dblplxmironlivny}
+@session Paper Session II: Security and Novel Applications | Marty Humphrey {Marty Humphrey Dblphxmartyhumphrey}
+Security for Grid Services | Von Welch {Von Welch Dblpcbxddb}; Frank Siebenlist {Frank Siebenlist Dblpahxbige}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; John Bresnahan {John Bresnahan Dblpbfxfaea}; Karl Czajkowski {Karl Czajkowski Dblpgcxfjbc}; Jarek Gawor {Jarek Gawor Dblpeexgdda}; Carl Kesselman {Carl Kesselman Dblpagxeehh}; Sam Meder {Sam Meder Dblpjdxcaff}; Laura Pearlman {Laura Pearlman Dblphdxicb}; Steven Tuecke {Steven Tuecke Dblpgdxfgaf}
+Distributed Pagerank for P2P Systems | Karthikeyan Sankaralingam {Karthikeyan Sankaralingam Dblpccxifi}; Simha Sethumadhavan {Simha Sethumadhavan Dblpegxgfc}; James C. Browne {James C. Browne Dblpbdxbacc}
+@session Paper Session III: Resource Management | Henri Casanova {Henri Casanova Dblpcfxggag}
+Trace-Based Simulations of Processor Co-Allocation Policies in Multiclusters | Anca I. D. Bucur {Anca I. D. Bucur Dblpicxjfb}; Dick H. J. Epema {Dick H. J. Epema Dblpexdickhjepema}
+Policy Driven Heterogeneous Resource Co-Allocation with Gangmatching | Rajesh Raman {Rajesh Raman Dblpadxghae}; Miron Livny {Miron Livny Dblplxmironlivny}; Marvin H. Solomon {Marvin H. Solomon Dblpsxmarvinhsolomon}
+Dynamic Virtual Clusters in a Grid Site Manager | Jeffrey S. Chase {Jeffrey S. Chase Dblpcxjschase}; David E. Irwin {David E. Irwin Dblpcixhgayb}; Laura E. Grit {Laura E. Grit Dblphhxbdib}; Justin D. Moore {Justin D. Moore Dblpchxbfhj}; Sara Sprenkle {Sara Sprenkle Dblpjcxbdie}
+@session Invited Talks I | Andrew A. Chien {Andrew A. Chien Dblpcxaachien}
+@invited Grid Services as Research Enabler | Ian T. Foster {Ian T. Foster Dblpfxiantfoster}
+@invited GEON: Cyberinfrastructure for the Geosciences | Chaitanya K. Baru
+@invited Structured Data and the Grid: Access and Integration | Malcolm P. Atkinson
+@session Paper Session IV: Application Scheduling | Vijay Karamcheti {Vijay Karamcheti Dblplxvijaykaramcheti}
+Policies for Swapping MPI Processes | Otto Sievert {Otto Sievert Dblpdgxbffh}; Henri Casanova {Henri Casanova Dblpcfxggag}
+RUMR: Robust Scheduling for Divisible Workloads | Yang Yang {Yang Yang Dblpeixefa}; Henri Casanova {Henri Casanova Dblpcfxggag}
+@session Paper Session V: Fault Tolerance | Piyush Mehrotra {Piyush Mehrotra Dblpddxdfe}
+GridWorkflow: A Flexible Failure Handling Framework for the Grid | Soonwook Hwang {Soonwook Hwang Dblpifxjii}; Carl Kesselman {Carl Kesselman Dblpagxeehh}
+The Ethernet Approach to Grid Computing | Douglas Thain {Douglas Thain Dblpidxbihb}; Miron Livny {Miron Livny Dblplxmironlivny}
+@session Panel | 
+@panel Is the Web Services-based OGSA an architecture for all Grids? | Brian Tierney {Brian Tierney Dblpgaxghjf} [moderator]
+@session Paper Session VI: Workload Characterization | 
+Pipeline and Batch Sharing in Grid Workloads | Douglas Thain {Douglas Thain Dblpidxbihb}; John Bent {John Bent Dblphhxehdd}; Andrea C. Arpaci-Dusseau {Andrea C. Arpaci-Dusseau Dblpaxandreacarpacidusseau}; Remzi H. Arpaci-Dusseau {Remzi H. Arpaci-Dusseau Dblpaxremziharpacidusseau}; Miron Livny {Miron Livny Dblplxmironlivny}
+Quelling Queue Storms | Stephen D. Kleban {Stephen D. Kleban Dblpfbxfbcg}; Scott H. Clearwater {Scott H. Clearwater Dblpddxgaff}
+@session Paper Session VII: Interactive Grids and Quality of Service | Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+SODA: A Service-On-Demand Architecture for Application Service Hosting Utility Platforms | Xuxian Jiang {Xuxian Jiang Dblpiaxgjii}; Dongyan Xu {Dongyan Xu Dblpfjxffdj}
+An Environment for Enabling Interactive Grids | Vanish Talwar {Vanish Talwar Dblpfjxdfba}; Sujoy Basu {Sujoy Basu Dblpfbxgbch}; Raj Kumar {Raj Kumar Dblpbdxeeed}
+Using Views for Customizing Reusable Components in Component-Based Frameworks | Anca-Andreea Ivan {Anca-Andreea Ivan Dblpaixefhd}; Vijay Karamcheti {Vijay Karamcheti Dblplxvijaykaramcheti}
+QoS-Aware Middleware for Cluster-Based Servers to support Interactive and Resource-Adaptive Applications | S. Senapathi {S. Senapathi Dblpdcxbbbg}; B. Chandrasekaran {B. Chandrasekaran Dblpcxbchandrasekaran}; Don Stredney {Don Stredney Dblpbaxgdfi}; Han-Wei Shen {Han-Wei Shen Dblpgbxgicj}; Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}
+@session Paper Session VIII: Resource Discovery | Ann L. Chervenak {Ann L. Chervenak Dblpbhxbgej}
+XenoSearch: Distributed Resource Discovery in the XenoServer Open Platform | David Spence {David Spence Dblpdjxgii}; Tim Harris {Tim Harris Dblpgbxdide}
+Flexible Information Discovery in Decentralized Distributed Systems | Cristina Schmidt {Cristina Schmidt Dblpibxdecc}; Manish Parashar {Manish Parashar Dblppxmanishparashar}
+PlanetP: Using Gossiping to Build Content Addressable Peer-to-Peer Information Sharing Communities | Francisco Matias Cuenca-Acuna {Francisco Matias Cuenca-Acuna Dblphhxffbc}; Christopher Peery {Christopher Peery Dblpfcxgdeg}; Richard P. Martin {Richard P. Martin Dblpffxdjec}; Thu D. Nguyen {Thu D. Nguyen Dblpnxthudnguyen}
+@session Invited Talks II | Ian T. Foster {Ian T. Foster Dblpfxiantfoster}
+@invited European Union Data Grid | Erwin Laure {Erwin Laure Dblpbfxecca}
+@invited NEESGrid: The National Virtual Collaboratory for Earthquake Engineering | Carl Kesselman {Carl Kesselman Dblpagxeehh}
+@session Paper Session IX: Resource Monitoring | Peter A. Dinda {Peter A. Dinda Dblpjfxcaea}
+Resource-Aware Stream Management with the Customizable dproc Distributed Monitoring Mechanisms | Sandip Agarwala {Sandip Agarwala Dblpihxfjj}; Christian Poellabauer {Christian Poellabauer Dblpeixcdjj}; Jiantao Kong {Jiantao Kong Dblpddxdag}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}; Matthew Wolf {Matthew Wolf Dblpbfxede}
+Adaptive Polling of Grid Resource Monitors Using a Slacker Coherence Model | Radhakrishnan Sundaresan {Radhakrishnan Sundaresan Dblpeexdejb}; Mario Lauria {Mario Lauria Dblplxmariolauria}; Tahsin M. Kurç {Tahsin M. Kurç Dblpcgxgaii}; Srinivasan Parthasarathy {Srinivasan Parthasarathy Dblppxsparathasarathy}; Joel H. Saltz {Joel H. Saltz Dblpsxjoelhsaltz}
+A Performance Study of Monitoring and Information Services for Distributed Systems | Xuehai Zhang {Xuehai Zhang Dblpaexbggc}; Jeffrey L. Freschl {Jeffrey L. Freschl Dblpbaxfdba}; Jennifer M. Schopf {Jennifer M. Schopf Dblpabxgadi}
