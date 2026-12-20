@@ -3,41 +3,66 @@
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-19)
 # checked 2026-12-19 against OpenAlex and Crossref (the records of the IEEE and ACM proceedings): dblp lists every paper.
 # All papers of the proceedings, in the order of their first pages.
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://hpdc.sci.utah.edu/1994/program.txt (read 2026-12-19)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 32 papers of the proceedings placed in their sessions, 7 talks only in the programme, 5 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+Performance Analysis of a New Implementation Efficient Capacity Allocation Protocol for Multimedia Traffic in ATM Networks | Anthony Burrell {Anthony Burrell Dblpagxbbdh}; Dimitrios Makrakis {Dimitrios Makrakis Dblpchxfcg}; P. Papantoni-Kazakos {P. Papantoni-Kazakos Dblppxppapantonikazakos}
+Investigating Weak Memories Using Maya | Divyakant Agrawal {Divyakant Agrawal Dblpaxdivyakantagrawal}; Manhoi Choy {Manhoi Choy Dblpccxgcii}; Hong Va Leong {Hong Va Leong Dblplxhongvaleong}; Ambuj K. Singh {Ambuj K. Singh Dblpsxambujksingh}
+Program Analysis and Transformations for Fast Data Sharing | Ai Li {Ai Li Dblpbjxcjda}; Gudjon Hermannsson {Gudjon Hermannsson Dblpbdxfcic}; Larry D. Wittie {Larry D. Wittie Dblpdhxbbbi}
+Mapping Parallel Interactive Algorithms onto Workstation Networks | Abdelsalam Heddaya {Abdelsalam Heddaya Dblphxabdelsalamheddaya}; Kihong Park {Kihong Park Dblppxkihongpark}
+Design of a Header Processor for the PSi Implementation of the Logical Link Control Protocol in LANs | Fernando A. Morales {Fernando A. Morales Dblpjexgdfa}; Hosame Abu-Amara {Hosame Abu-Amara Dblpbbxdeeh}
+@session Tutorials | 
+@talk Software Systems and Tools for High Performance Distributed Computing | Anand R. Tripathi {Anand R. Tripathi Dblptxanandrtripathi}
+@talk Interfacing to High Speed Networks: Adapter Design and Operating System Issues | K. K. Ramakrishnan {K. K. Ramakrishnan Dblprxkkramakrishnan}
+@talk Message Passing Using MPI: from Fundamentals to Applications | David W. Walker
+@talk High Performance Distributed Computing in a Supercomputing Environment | William T. C. Kramer {William T. C. Kramer Dblpcixfcae}; Horst D. Simon {Horst D. Simon Dblpjaxfaf}
+@session Keynote | 
+@keynote Keynote speech | Robert E. Kahn {Robert E. Kahn Dblpifxccjf}
+@session Session 1: Invited Papers | William E. Johnston {William E. Johnston Dblpeexbahe}
 @invited Multimedia Supercomputing: The Use of Supercomputers to Drive High-Performance Multimedia Systems and Virtual Environments | Rick Stevens {Rick L. Stevens Dblpsxricklstevens}
 @invited Constructing Numerical Software Libraries for HPCC Environments | Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
 @invited Overview of RWC Massively Parallel Computer Project | Shuichi Sakai {Shuichi Sakai Dblpfgxccgd}
+@session Session 2A: Software Tools and Environments I | Marco Annaratone {Marco Annaratone Dblpfbxcbdf}
 The Virtual Computing Environment | Philip Rousselle {Philip Rousselle Dblpfhxciaf}; Paul Tymann {Paul Tymann Dblpicxbedc}; Salim Hariri {Salim Hariri Dblpdixccic}; Geoffrey C. Fox {Geoffrey C. Fox Dblpfxgeoffreyfox}
 The Use of Frameworks for Scientific Computation in a Parallel Distributed Environment | Robert C. Armstrong {Robert C. Armstrong Dblpcgxjhb}; Jane MacFarlane {Jane MacFarlane Dblphgxbhii}
 Falcon - Toward Interactive Parallel Programs: The On-line Steering of a Molecular Dynamics Application | Greg Eisenhauer {Greg Eisenhauer Dblpdcxfbe}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}; Weiming Gu {Weiming Gu Dblpeixbdgh}; Niru Mallavarupu {Niru Mallavarupu Dblpcexfjbj}
+@session Session 2B: High-Speed Networks and Applications | Walid Dabbous {Walid Dabbous Dblpggxfadh}
 High-Performance TCP/IP and UDP/IP Networking in DEC OSF/1 for Alpha AXP | Chran-Ham Chang {Chran-Ham Chang Dblpiixffab}; Richard Flower {Richard Flower Dblpaixeggh}; John Forecast {John Forecast Dblpebxbdb}; Heather Gray {Heather Gray Dblpdbfxaiaa}; William R. Hawe {William R. Hawe Dblpddxcgg}; Ashok P. Nadkarni {Ashok P. Nadkarni Dblpdhxchjg}; K. K. Ramakrishnan {K. K. Ramakrishnan Dblprxkkramakrishnan}; Uttam N. Shikarpur {Uttam N. Shikarpur Dblpacxdbdh}; Kathleen M. Wilde {Kathleen M. Wilde Dblpccxeafd}
 Design and Implementation of Global Reduction Operations Across ATM Networks | Chengchang Huang {Chengchang Huang Dblphjxcjjg}; Philip K. McKinley {Philip K. McKinley Dblpmxphilipkmckinley}
-Performance Analysis of a New Implementation Efficient Capacity Allocation Protocol for Multimedia Traffic in ATM Networks | Anthony Burrell {Anthony Burrell Dblpagxbbdh}; Dimitrios Makrakis {Dimitrios Makrakis Dblpchxfcg}; P. Papantoni-Kazakos {P. Papantoni-Kazakos Dblppxppapantonikazakos}
+@session Session 3A: Software Tools and Environments II | Anthony Skjellum {Anthony Skjellum Dblpeaxgffi}
 WAVE Processing of Networks and Distributed Simulation | Peter M. Borst {Peter M. Borst Dblpjhxgebe}; Malcolm Corbin {Malcolm Corbin Dblpiexbifb}; Peter Sapaty {Peter Sapaty Dblpjbxbcda}
 Providing High Performance Distributed Computing Through Scalable Computation Servers | Orly Kremien {Orly Kremien Dblpeexdgea}; Jeff Kramer {Jeff Kramer Dblpkxjeffkramer}
+@session Session 3B: HPDC Applications I | Daniel McAuliffe
 Running a Climate Model in a Heterogeneous, Distributed Computer Environment | Carlos R. Mechoso {Carlos R. Mechoso Dblpjhxccdi}; John D. Farrara {John D. Farrara Dblpjixfcei}; Joseph A. Spahr {Joseph A. Spahr Dblpbixcdd}
 Distributed Computation of Electromagnetic Scattering Problems Using Finite-Difference Time-Domain Decompositions | Sandy Nguyen {Sandy Nguyen Dblpbaxbhj}; Brian J. Zook {Brian J. Zook Dblphcxgec}; Xiaodong Zhang {Xiaodong Zhang Dblpdhxedfgyb}
+@session Keynote | 
+@keynote System Architectures for High Performance Computing in the 1990's | Tilak Agerwala {Tilak Agerwala Dblpaxtilakagerwala}
+@session Session 4A: Mapping and Scheduling I | Andrew S. Grimshaw {Andrew S. Grimshaw Dblpgxandrewsgrimshaw}
 Scheduling Large-Scale Parallel Computations on Networks of Workstations | Robert D. Blumofe {Robert D. Blumofe Dblpbdxdfch}; David S. Park {David S. Park Dblpeixggaa}
 Scheduling a Metacomputer by an Implicit Voting System | Friedhelm Ramme {Friedhelm Ramme Dblpchxgab}; Kurt Kremer {Kurt Kremer Dblpfcxdejc}
 A Decomposition Advisory System for Heterogeneous Data-Parallel Processing | Phyllis Crandall {Phyllis Crandall Dblpcdxgbei}; Michael J. Quinn {Michael J. Quinn Dblpccxgbea}
-Investigating Weak Memories Using Maya | Divyakant Agrawal {Divyakant Agrawal Dblpaxdivyakantagrawal}; Manhoi Choy {Manhoi Choy Dblpccxgcii}; Hong Va Leong {Hong Va Leong Dblplxhongvaleong}; Ambuj K. Singh {Ambuj K. Singh Dblpsxambujksingh}
-Program Analysis and Transformations for Fast Data Sharing | Ai Li {Ai Li Dblpbjxcjda}; Gudjon Hermannsson {Gudjon Hermannsson Dblpbdxfcic}; Larry D. Wittie {Larry D. Wittie Dblpdhxbbbi}
+@session Session 4B: Distributed Shared-Memory Systems | T. V. Lakshman
 An Experimental Active-Memory-Based Network Environment | Abhaya Asthana {Abhaya Asthana Dblpiixifj}; Mark Cravatts {Mark Cravatts Dblpjbxehi}; Paul Krzyzanowski {Paul Krzyzanowski Dblpjjxeebi}
+@session Panel | 
+@panel Government Strategies for High-Performance Distributed Computing | J. A. Graniero [moderator]; Hank Dardy; Andrew B. White; Richard F. Freund {Richard F. Freund Dblpiexccah}; John Toole; Larry Davis; Ray Kline
+@session Session 5A: Partitioning and Load Balancing | Ronald H. Perrott {Ronald H. Perrott Dblppxrhperrott}
 Network Partitioning of Data Parallel Computations | Jon B. Weissman {Jon B. Weissman Dblpfcxeccf}; Andrew S. Grimshaw {Andrew S. Grimshaw Dblpgxandrewsgrimshaw}
 Exploiting Inter-Task Dependencies for Dynamic Load Balancing | Wolfgang Becker {Wolfgang Becker Dblpjexgieh}; Gerlinde Waldmann {Gerlinde Waldmann Dblpaaxghdi}
 Automatic Generation of Parallel Programs with Dynamic Load Balancing | Bruce S. Siegell {Bruce S. Siegell Dblpddxfbij}; Peter Steenkiste {Peter Steenkiste Dblpsxpetersteenkiste}
+@session Session 5B: HPDC Applications II | J. Patterson
 Distributed Solutions to the Delay Fault Test Quality Evaluation Problem | Ira Pramanick {Ira Pramanick Dblpgcxfdhg}; Ankan K. Pramanick {Ankan K. Pramanick Dblpdcxfbd}
 Design and Implementation of Parallel Algorithms for Gene-Finding | James Puthukattukaran {James Puthukattukaran Dblpddxfbbe}; Suresh Chalasani {Suresh Chalasani Dblpbjxfcbi}; Periannan Senapathy {Periannan Senapathy Dblpbexgeci}
 Solving Partial Differential Equations on a Network of Workstations | Chi-Chung Hui {Chi-Chung Hui Dblpiexfjjd}; Gary Ka-Keung Chan {Gary Ka-Keung Chan Dblphaxejb}; Michelle Man-Sheung Yuen {Michelle Man-Sheung Yuen Dblpcixdajg}; Mounir Hamdi {Mounir Hamdi Dblpdixgicd}; Ishfaq Ahmad {Ishfaq Ahmad Dblpfbxgbabyb}
+@session Session 6A: Mapping and Scheduling II | Ardsher Ahmed {Ardsher Ahmed Dblpjexfgff}
 Parallel Computations on the CHARM Heterogeneous Workstation Cluster | Vikram A. Saletore {Vikram A. Saletore Dblphexfcfc}; J. Jacob {J. Jacob Dblpffxdcig}; M. Padala {M. Padala Dblphaxdibc}
-Mapping Parallel Interactive Algorithms onto Workstation Networks | Abdelsalam Heddaya {Abdelsalam Heddaya Dblphxabdelsalamheddaya}; Kihong Park {Kihong Park Dblppxkihongpark}
 A Task Graph Centroid | Chokchai Leangsuksun {Chokchai Leangsuksun Dblplxcleangsuksun}; Jerry L. Potter {Jerry L. Potter Dblpcjxgjaf}; Stephen L. Scott {Stephen L. Scott Dblpifxfffc}
+@session Session 6B: Fault-Tolerance and I/O in Distributed Systems | Ishfaq Ahmad {Ishfaq Ahmad Dblpfbxgbabyb}
 Data Reshuffling in Support of Fast I/O for Distributed-Memory Machines | Claudson F. Bornstein {Claudson F. Bornstein Dblpjdxgfje}; Peter Steenkiste {Peter Steenkiste Dblpsxpetersteenkiste}
 Process-Replication Technique for Fault Tolerance and Performance Improvement in Distributed Computing Systems | Jane-Ferng Chiu {Jane-Ferng Chiu Dblpjfxdaed}; Ge-Ming Chiu {Ge-Ming Chiu Dblpibxdgfh}
 Performance Evaluation of a Partial Dynamic Declustering Disk Array System | Vincenzo Catania {Vincenzo Catania Dblpbcxfcj}; Antonio Puliafito {Antonio Puliafito Dblpbfxhaaj}; Salvatore Riccobene {Salvatore Riccobene Dblpfjxcdjb}; Lorenzo Vita {Lorenzo Vita Dblpccxebah}
+@session Session 7A: Network Protocols and Interfaces | Ian F. Akyildiz
 Large-Scale Group Communication Protocol on High-Speed Channel | Masaoki Takamura {Masaoki Takamura Dblpeaxggej}; Makoto Takizawa {Makoto Takizawa Dblptxmakototakizawa}
 Deciding Boundedness for Systems of Two Communicating Finite State Machines | Abderrahim Benslimane {Abderrahim Benslimane Dblpifxjge}
-Design of a Header Processor for the PSi Implementation of the Logical Link Control Protocol in LANs | Fernando A. Morales {Fernando A. Morales Dblpjexgdfa}; Hosame Abu-Amara {Hosame Abu-Amara Dblpbbxdeeh}
+@session Session 7B: Performance Evaluation and Resource Management | J. J. Garcia-Luna-Aceves {J. J. Garcia-Luna-Aceves Dblpgxjjgarcialunaaceves}
 PMT: A Tool to Monitor Performances in Distributed Systems | Vincenzo Catania {Vincenzo Catania Dblpbcxfcj}; O. Granato {O. Granato Dblpcjxbgie}; Antonio Puliafito {Antonio Puliafito Dblpbfxhaaj}; Lorenzo Vita {Lorenzo Vita Dblpccxebah}
 Reducing Variations in Parallel Efficiency for Unstructured Grid Computations | Bernhard Wörner {Bernhard Wörner Dblpigxgagj}; Uwe Geuder {Uwe Geuder Dblpbexdcgf}; Monika Härdtner {Monika Härdtner Dblpfixegga}; Roland Zink {Roland Zink Dblpbdxdadb}
 Performance Prediction for Different Consistency Schemes in Distributed Shared Memory Systems | Sinisa Srbljic {Sinisa Srbljic Dblpgbxhadb}; Zvonko G. Vranesic {Zvonko G. Vranesic Dblpvxzvonkogvranesic}; Leo Budin {Leo Budin Dblpdhxfhef}

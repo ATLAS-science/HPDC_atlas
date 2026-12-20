@@ -1,0 +1,220 @@
+{
+ "year": 2020,
+ "source": "https://hpdc.sci.utah.edu/2020/program/",
+ "read": "2026-12-19",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [
+    "Dimitrios S. Nikolopoulos {Dimitrios S. Nikolopoulos Dblpfaxbcdf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Cognitive Discovery: Accelerating Technical R&D with AI",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "High Performance is All about Minimizing Data Movement",
+     "authors": [
+      "Mary W. Hall {Mary W. Hall Dblphxmarywhall}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Improving Accuracy and Efficiency",
+   "chairs": [
+    "Kirk W. Cameron {Kirk W. Cameron Dblpfgxdabj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "High Accuracy Matrix Computations on Neural Engines: A Study of QR Factorization and its Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Space-Efficient k-d Tree-Based Storage Format for Sparse Tensors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Practical Distributed Programming in C++",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Spying on the Floating Point Behavior of Existing, Unmodified Scientific Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Exploiting GPUs",
+   "chairs": [
+    "Shuaiwen Leon Song {Shuaiwen Leon Song Dblpcdxhfbc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "KubeShare: A Framework to Manage GPUs as First-Class and Shared Resources in Container Cloud",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "gRemote: API-Forwarding Powered Cloud Rendering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient GPU Memory Management for Nonlinear DNNs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Efficient Technique for Large Mini-batch Challenge of DNNs Training on Large Scale Cluster",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed Learning",
+   "chairs": [
+    "Tian Guo"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FFT-based Gradient Sparsification for the Distributed Training of Deep Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TiFL: A Tier-based Federated Learning System",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Big Data Management (Part 1)",
+   "chairs": [
+    "Jay F. Lofstead {Jay F. Lofstead Dblpdexgicd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DCDB Wintermute: Enabling Online and Holistic Operational Data Analytics on HPC Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Significantly Improving Lossy Compression for HPC Datasets with Second-Order Prediction and Parameter Optimization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Enabling Adaptivity (Part 1)",
+   "chairs": [
+    "Ana Gainaru {Ana Gainaru Dblpfhxibjf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "PAC: Paged Adaptive Coalescer for 3D-Stacked Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ASA - The Adaptive Scheduling Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Aquila: Adaptive Parallel Computation of Graph Connectivity Queries",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Big Data Management (Part 2)",
+   "chairs": [
+    "Jay F. Lofstead {Jay F. Lofstead Dblpdexgicd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards HPC I/O Performance Prediction through Large-scale Log Analysis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "High Performance Networking",
+   "chairs": [
+    "Swaroop Pophale {Swaroop Pophale Dblpbdaxccaj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "RECANS: Low-Latency Network Function Chains with Hierarchical State Sharing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Boosting FIB Caching Performance with Aggregation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Up in the Clouds",
+   "chairs": [
+    "Jeff Chase {Jeff Chase Dblpjixgcfh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Modeling The Temporally Constrained Preemptions of Transient Cloud VMs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cloud-scale VM-deflation for Running Interactive Applications On Transient Servers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "funcX: A Federated Function Serving Fabric for Science",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Enabling Adaptivity (Part 2)",
+   "chairs": [
+    "Ana Gainaru {Ana Gainaru Dblpfhxibjf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Orchestrating Fault Prediction with Live Migration and Checkpointing",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbdaxccaj": "130/2209",
+  "Dblpcdxhfbc": "23/7512",
+  "Dblpdexgicd": "34/6823",
+  "Dblpfaxbcdf": "50/1235",
+  "Dblpfgxdabj": "56/3019",
+  "Dblpfhxibjf": "57/8195",
+  "Dblphxmarywhall": "h/MaryWHall",
+  "Dblpjixgcfh": "98/6257"
+ }
+}

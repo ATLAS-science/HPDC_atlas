@@ -1,0 +1,370 @@
+{
+ "year": 1994,
+ "source": "https://hpdc.sci.utah.edu/1994/program.txt",
+ "read": "2026-12-19",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Software Systems and Tools for High Performance Distributed Computing",
+     "authors": [
+      "Anand R. Tripathi {Anand R. Tripathi Dblptxanandrtripathi}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Interfacing to High Speed Networks: Adapter Design and Operating System Issues",
+     "authors": [
+      "K. K. Ramakrishnan {K. K. Ramakrishnan Dblprxkkramakrishnan}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Message Passing Using MPI: from Fundamentals to Applications",
+     "authors": [
+      "David W. Walker"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "High Performance Distributed Computing in a Supercomputing Environment",
+     "authors": [
+      "William T. C. Kramer {William T. C. Kramer Dblpcixfcae}",
+      "Horst D. Simon {Horst D. Simon Dblpjaxfaf}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote speech",
+     "authors": [
+      "Robert E. Kahn {Robert E. Kahn Dblpifxccjf}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Invited Papers",
+   "chairs": [
+    "William E. Johnston {William E. Johnston Dblpeexbahe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multimedia Supercomputing: The Use of Supercomputers to Drive High-Performance Multimedia Systems and Virtual Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Constructing Numerical Software Libraries for HPCC Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Overview of RWC Massively Parallel Computer Project",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2A: Software Tools and Environments I",
+   "chairs": [
+    "Marco Annaratone {Marco Annaratone Dblpfbxcbdf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Virtual Computing Environment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Use of Frameworks for Scientific Computation in a Parallel Distributed Environment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Falcon - Toward Interactive Parallel Programs: The On-line Steering of a Molecular Dynamics Application",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2B: High-Speed Networks and Applications",
+   "chairs": [
+    "Walid Dabbous {Walid Dabbous Dblpggxfadh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "High-Performance TCP/IP and UDP/IP Networking in DEC OSF/1 for Alpha AXP",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design and Implementation of Global Reduction Operations Across ATM Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3A: Software Tools and Environments II",
+   "chairs": [
+    "Anthony Skjellum {Anthony Skjellum Dblpeaxgffi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "WAVE Processing of Networks and Distributed Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Providing High Performance Distributed Computing Through Scalable Computation Servers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B: HPDC Applications I",
+   "chairs": [
+    "Daniel McAuliffe"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Running a Climate Model in a Heterogeneous, Distributed Computer Environment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Computation of Electromagnetic Scattering Problems Using Finite-Difference Time-Domain Decompositions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "System Architectures for High Performance Computing in the 1990's",
+     "authors": [
+      "Tilak Agerwala {Tilak Agerwala Dblpaxtilakagerwala}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 4A: Mapping and Scheduling I",
+   "chairs": [
+    "Andrew S. Grimshaw {Andrew S. Grimshaw Dblpgxandrewsgrimshaw}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scheduling Large-Scale Parallel Computations on Networks of Workstations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling a Metacomputer by an Implicit Voting System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Decomposition Advisory System for Heterogeneous Data-Parallel Processing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B: Distributed Shared-Memory Systems",
+   "chairs": [
+    "T. V. Lakshman"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Experimental Active-Memory-Based Network Environment",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Government Strategies for High-Performance Distributed Computing",
+     "authors": [
+      "J. A. Graniero [moderator]",
+      "Hank Dardy",
+      "Andrew B. White",
+      "Richard F. Freund {Richard F. Freund Dblpiexccah}",
+      "John Toole",
+      "Larry Davis",
+      "Ray Kline"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 5A: Partitioning and Load Balancing",
+   "chairs": [
+    "Ronald H. Perrott {Ronald H. Perrott Dblppxrhperrott}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Network Partitioning of Data Parallel Computations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Inter-Task Dependencies for Dynamic Load Balancing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Generation of Parallel Programs with Dynamic Load Balancing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5B: HPDC Applications II",
+   "chairs": [
+    "J. Patterson"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Distributed Solutions to the Delay Fault Test Quality Evaluation Problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design and Implementation of Parallel Algorithms for Gene-Finding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Solving Partial Differential Equations on a Network of Workstations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6A: Mapping and Scheduling II",
+   "chairs": [
+    "Ardsher Ahmed {Ardsher Ahmed Dblpjexfgff}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallel Computations on the CHARM Heterogeneous Workstation Cluster",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Task Graph Centroid",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6B: Fault-Tolerance and I/O in Distributed Systems",
+   "chairs": [
+    "Ishfaq Ahmad {Ishfaq Ahmad Dblpfbxgbabyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Data Reshuffling in Support of Fast I/O for Distributed-Memory Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Process-Replication Technique for Fault Tolerance and Performance Improvement in Distributed Computing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance Evaluation of a Partial Dynamic Declustering Disk Array System",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7A: Network Protocols and Interfaces",
+   "chairs": [
+    "Ian F. Akyildiz"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Large-Scale Group Communication Protocol on High-Speed Channel",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deciding Boundedness for Systems of Two Communicating Finite State Machines",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7B: Performance Evaluation and Resource Management",
+   "chairs": [
+    "J. J. Garcia-Luna-Aceves {J. J. Garcia-Luna-Aceves Dblpgxjjgarcialunaaceves}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "PMT: A Tool to Monitor Performances in Distributed Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing Variations in Parallel Efficiency for Unstructured Grid Computations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance Prediction for Different Consistency Schemes in Distributed Shared Memory Systems",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaxtilakagerwala": "a/TilakAgerwala",
+  "Dblpcixfcae": "28/5204",
+  "Dblpeaxgffi": "40/6558",
+  "Dblpeexbahe": "44/1074",
+  "Dblpfbxcbdf": "51/2135",
+  "Dblpfbxgbabyb": "51/6101-1",
+  "Dblpggxfadh": "66/5037",
+  "Dblpgxandrewsgrimshaw": "g/AndrewSGrimshaw",
+  "Dblpgxjjgarcialunaaceves": "g/JJGarciaLunaAceves",
+  "Dblpiexccah": "84/2207",
+  "Dblpifxccjf": "85/2295",
+  "Dblpjaxfaf": "90/505",
+  "Dblpjexfgff": "94/5655",
+  "Dblppxrhperrott": "p/RHPerrott",
+  "Dblprxkkramakrishnan": "r/KKRamakrishnan",
+  "Dblptxanandrtripathi": "t/AnandRTripathi"
+ }
+}

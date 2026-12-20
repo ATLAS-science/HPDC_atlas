@@ -3,27 +3,40 @@
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-19)
 # checked 2026-12-19 against OpenAlex and Crossref (the records of the IEEE and ACM proceedings): dblp lists every paper.
 # All papers of the proceedings, in the order of their first pages.
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://hpdc.sci.utah.edu/2017/program/ (read 2026-12-19)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 23 papers of the proceedings placed in their sessions, 1 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynote | 
 @keynote Building Secure Platforms for Research on Human Subjects: The Importance of Computer Scientists | Julia Ingrid Lane {Julia Ingrid Lane Dblpdexgaif}
+@session Session 1: Scheduling | Dick H. J. Epema {Dick H. J. Epema Dblpexdickhjepema}
 Enabling Workflow-Aware Scheduling on HPC Systems | Gonzalo Pedro Rodrigo Álvarez {Gonzalo Pedro Rodrigo Álvarez Dblpbgdxffdi}; Erik Elmroth {Erik Elmroth Dblpdgxcgja}; Per-Olov Östberg {Per-Olov Östberg Dblpcfxgeei}; Lavanya Ramakrishnan {Lavanya Ramakrishnan Dblpiaxbgja}
 Parallel Stream Processing Against Workload Skewness and Variance | Junhua Fang {Junhua Fang Dblpbgdxaiaa}; Rong Zhang {Rong Zhang Dblpbdxfdggyc}; Tom Z. J. Fu {Tom Z. J. Fu Dblpijxggcc}; Zhenjie Zhang {Zhenjie Zhang Dblpjdxeaif}; Aoying Zhou {Aoying Zhou Dblpzxaoyingzhou}; Junhua Zhu {Junhua Zhu Dblpchxchei}
 @keynote Caches All the Way Down: Infrastructure for Data Intensive Science | David Abramson {David Abramson Dblpajxgcad}
+@session Session 2: Data Management | Ian T. Foster {Ian T. Foster Dblpfxiantfoster}
 NICE: Network-Integrated Cluster-Efficient Storage | Samer Al-Kiswany {Samer Al-Kiswany Dblpghxefga}; Suli Yang {Suli Yang Dblpbebxjbjg}; Andrea C. Arpaci-Dusseau {Andrea C. Arpaci-Dusseau Dblpaxandreacarpacidusseau}; Remzi H. Arpaci-Dusseau {Remzi H. Arpaci-Dusseau Dblpaxremziharpacidusseau}
 MaDaTS: Managing Data on Tiered Storage for Scientific Workflows | Devarshi Ghoshal {Devarshi Ghoshal Dblpbgxjgdg}; Lavanya Ramakrishnan {Lavanya Ramakrishnan Dblpiaxbgja}
 ArrayUDF: User-Defined Scientific Data Analysis on Arrays | Bin Dong {Bin Dong Dblpbbxgaceyc}; Kesheng Wu {Kesheng Wu Dblpdaxedjf}; Surendra Byna {Surendra Byna Dblpifxbhie}; Jialin Liu {Jialin Liu Dblpdcxfafayc}; Weijie Zhao {Weijie Zhao Dblpbdfxgfjhyb}; Florin Rusu {Florin Rusu Dblphdxded}
+@session Keynote | 
 @keynote Deep Learning in Cancer and Infectious Disease: Novel Driver Problems for Future HPC Architecture | Rick Stevens {Rick L. Stevens Dblpsxricklstevens}
+@session Session 3: Parallel Methods and Algorithms | Douglas Thain {Douglas Thain Dblpidxbihb}
 knor: A NUMA-Optimized In-Memory, Distributed and Semi-External-Memory k-means Library | Disa Mhembere {Disa Mhembere Dblpbdjxahgf}; Da Zheng {Da Zheng Dblpbbgxhfhhye}; Carey E. Priebe {Carey E. Priebe Dblpdcxcghh}; Joshua T. Vogelstein {Joshua T. Vogelstein Dblpaexhaa}; Randal C. Burns {Randal C. Burns Dblpbxrandalcburns}
 CuMF_SGD: Parallelized Stochastic Gradient Descent for Matrix Factorization on GPUs | Xiaolong Xie {Xiaolong Xie Dblpidxjaeh}; Wei Tan {Wei Tan Dblphdxgfcayb}; Liana L. Fong {Liana L. Fong Dblpidxedic}; Yun Liang {Yun Liang Dblpidxccgf}
 To Push or To Pull: On Reducing Communication and Synchronization in Graph Computations | Maciej Besta {Maciej Besta Dblpbdgxhjfd}; Michal Podstawski {Michal Podstawski Dblpcabxhidf}; Linus Groner {Linus Groner Dblpbjjxgbgc}; Edgar Solomonik {Edgar Solomonik Dblpfjxijgf}; Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}
+@session Funding Panel | 
+@panel Funding Panel | Irene Qualters {Irene Qualters Dblpcdhxbgjh}; Richard Carlson {Richard Carlson Dblpfgxfigf}; Sukarno Mertoguno
+@session Session 4: Fault Tolerance | Jay F. Lofstead {Jay F. Lofstead Dblpdexgicd}
 Better Safe than Sorry: Grappling with Failures of In-Memory Data Analytics Frameworks | Bogdan Ghit {Bogdan Ghit Dblpgjxiibe}; Dick H. J. Epema {Dick H. J. Epema Dblpexdickhjepema}
 LetGo: A Lightweight Continuous Framework for HPC Applications Under Failures | Bo Fang {Bo Fang Dblpigxdiiyc}; Qiang Guan {Qiang Guan Dblpcaxbcff}; Nathan DeBardeleben {Nathan DeBardeleben Dblpigxidd}; Karthik Pattabiraman {Karthik Pattabiraman Dblpjbxfdee}; Matei Ripeanu {Matei Ripeanu Dblpjdxce}
 Towards a More Complete Understanding of SDC Propagation | Jon Calhoun {Jon C. Calhoun Dblpcfcxhbfg}; Marc Snir {Marc Snir Dblpeaxdaeh}; Luke N. Olson {Luke N. Olson Dblpagxifgb}; William D. Gropp {William Gropp Dblpgxwilliamgropp}
+@session Session 5: Performance Modeling and Analysis | H. Howie Huang {Hang Huang Dblpafxbcf}
 Diagnosing Machine Learning Pipelines with Fine-grained Lineage | Zhao Zhang {Zhao Zhang Dblpihxgifdyh}; Evan Randall Sparks {Evan Randall Sparks Dblpbdgxfhgf}; Michael J. Franklin {Michael J. Franklin Dblpfxmjfranklin}
 COS: A Parallel Performance Model for Dynamic Variations in Processor Speed, Memory Speed, and Thread Concurrency | Bo Li {Bo Li Dblpfaxdeacydc}; Edgar A. León {Edgar A. León Dblpeexgaah}; Kirk W. Cameron {Kirk W. Cameron Dblpfgxdabj}
 Explaining Wide Area Data Transfer Performance | Zhengchun Liu {Zhengchun Liu Dblpbdixieie}; Prasanna Balaprakash {Prasanna Balaprakash Dblpfbxdgjg}; Rajkumar Kettimuthu {Rajkumar Kettimuthu Dblpjdxhfg}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}
+@session Keynote | 
 @keynote Using Scientific Computing to Advance Wildland Fire Monitoring and Prediction | Janice L. Coen {Janice L. Coen Dblpebxgacf}
+@session Session 6: Performance and Concurrency | Ming Zhao {Ming Zhao Dblpzxmingzhaoc}
 Predicting Output Performance of a Petascale Supercomputer | Bing Xie {Bing Xie Dblpjexcedi}; Yezhou Huang {Yezhou Huang Dblpeexicef}; Jeffrey S. Chase {Jeffrey S. Chase Dblpcxjschase}; Jong Youl Choi {Jong Youl Choi Dblpfexeigb}; Scott Klasky {Scott Klasky Dblpedxbhfd}; Jay F. Lofstead {Jay F. Lofstead Dblpdexgicd}; Sarp Oral {Sarp Oral Dblpgbxfbhi}
 TCP Throughput Profiles Using Measurements over Dedicated Connections | Nageswara S. V. Rao {Nageswara S. V. Rao Dblpbdxdaae}; Qiang Liu {Qiang Liu Dblpgbxdcdeyh}; Satyabrata Sen {Satyabrata Sen Dblpdaxhafb}; Don Towsley {Donald F. Towsley Dblptxdonaldftowsley}; Gayane Vardoyan {Gayane Vardoyan Dblpbeixgggd}; Rajkumar Kettimuthu {Rajkumar Kettimuthu Dblpjdxhfg}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}
 AllConcur: Leaderless Concurrent Atomic Broadcast | Marius Poke {Marius Poke Dblpbdgxhjhf}; Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}; Colin W. Glass {Colin W. Glass Dblpgbxbaid}
+@session Session 7: Data Partitioning | Alexandru Iosup {Alexandru Iosup Dblpifxceij}
 IOGP: An Incremental Online Graph Partitioning Algorithm for Distributed Graph Databases | Dong Dai {Dong Dai Dblpffxgcgayb}; Wei Zhang {Wei Zhang Dblpbaxeggbyjh}; Yong Chen {Yong Chen Dblpghxgdfbyb}
 Machine and Application Aware Partitioning for Adaptive Mesh Refinement Applications | Milinda Fernando {Milinda Fernando Dblpbgjxbaig}; Dmitry Duplyakin {Dmitry Duplyakin Dblpbfbxffba}; Hari Sundar {Hari Sundar Dblpabxjjf}

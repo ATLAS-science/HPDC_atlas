@@ -1,0 +1,196 @@
+{
+ "year": 2019,
+ "source": "https://hpdc.sci.utah.edu/2019/program/",
+ "read": "2026-12-19",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Session 1: High Performance Distributed Systems (Best Paper Nominees)",
+   "chairs": [
+    "Evgenia Smirni {Evgenia Smirni Dblpsxevgeniasmirni}",
+    "Ali R. Butt {Ali Raza Butt Dblpbxalirazabutt}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SpotWeb: Running Latency-sensitive Distributed Web Services on Transient Cloud Servers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LABIOS: A Distributed Label-Based I/O System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parsl: Pervasive Parallel Programming in Python",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Kleio: A Hybrid Memory Page Scheduler with Machine Intelligence",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Reliability and Variability",
+   "chairs": [
+    "Michela Taufer {Michela Taufer Dblpfcxeade}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "MANA for MPI: MPI-Agnostic Network-Agnostic Transparent Checkpointing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Level Analysis of Compiler-Induced Variability and Performance Tradeoffs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Making Root Cause Analysis Feasible for Large Code Bases: A Solution Approach for a Climate Model",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Hybrid Systems",
+   "chairs": [
+    "Andrew A. Chien {Andrew A. Chien Dblpcxaachien}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "HEXO: Offloading HPC Compute-Intensive Workloads on Low-Cost, Low-Power Embedded Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling Beyond CPUs for HPC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Paths to Fast Barrier Synchronization on the Node",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Scalable Graph Processing",
+   "chairs": [
+    "Hang Liu {Hang Liu Dblpedxggjayb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "XBFS: eXploring Runtime Optimizations for Breadth-First Search on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combining Data Duplication and Graph Reordering to Accelerate Parallel Graph Processing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "HPDC Achievement Award Talk",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Perspectives on High-Performance Computing in a Big Data World",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Fairness and Performance",
+   "chairs": [
+    "Ji Xue {Ji Xue Dblpbehxgbce}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Preemptive Multi-Queue Fair Queuing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DeepSZ: A Novel Framework to Compress Deep Neural Networks by Using Error-Bounded Lossy Compression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PERQ: Fair and Efficient Power Management of Power-Constrained Large-Scale Computing Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: GPU Applications",
+   "chairs": [
+    "Arthur B. Maccabe {Arthur B. Maccabe Dblpmxarthurbmaccabe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Suffix Array Construction on Multi-GPU Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CuLDA: Solving Large-scale LDA Problems on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Better Late Than Never: An n-Variant Framework of Verification for Java Source Code on CPU x GPU Hybrid Platform",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Cloud Systems",
+   "chairs": [
+    "Jay F. Lofstead {Jay F. Lofstead Dblpdexgicd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "UMR-EC: A Unified and Multi-Rail Erasure Coding Library for High-Performance Distributed Storage Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GAugur: Quantifying Performance Interference of Colocated Games for Improving Resource Utilization in Cloud Gaming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Resource Views for Containers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semantic-aware Workflow Construction and Analysis for Distributed Data Analytics Systems",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbehxgbce": "147/6124",
+  "Dblpbxalirazabutt": "b/AliRazaButt",
+  "Dblpcxaachien": "c/AAChien",
+  "Dblpdexgicd": "34/6823",
+  "Dblpedxggjayb": "43/6690-1",
+  "Dblpfcxeade": "52/4034",
+  "Dblpmxarthurbmaccabe": "m/ArthurBMaccabe",
+  "Dblpsxevgeniasmirni": "s/EvgeniaSmirni"
+ }
+}

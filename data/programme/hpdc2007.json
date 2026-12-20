@@ -1,0 +1,203 @@
+{
+ "year": 2007,
+ "source": "https://hpdc.sci.utah.edu/2007/program.htm (+ keynotes.html)",
+ "read": "2026-12-19",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote talk",
+     "authors": [
+      "Michael J. Franklin {Michael J. Franklin Dblpfxmjfranklin}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Networking",
+   "chairs": [
+    "Martin Swany {Martin Swany Dblpeexdibb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Smartsockets: solving the connectivity problems in grid computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A fast topology inference: a building block for network-aware parallel processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transparent network services via a virtual traffic layer for virtual machines",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reliability and Fault Tolerance",
+   "chairs": [
+    "Franck Cappello {Franck Cappello Dblpcxfranckcappello}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Failure-aware checkpointing in fine-grained cycle sharing systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using queue structures to improve job reliability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ridge: combining reliability and performance in open grid platforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cooperative secondary authorization recycling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Load Balancing",
+   "chairs": [
+    "Henri E. Bal {Henri E. Bal Dblpbxhenriebal}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Charisma: orchestrating migratable parallel objects",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A statistical approach to risk mitigation in computational markets",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote talk",
+     "authors": [
+      "Satoshi Matsuoka {Satoshi Matsuoka Dblpfhxeege}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Scheduling",
+   "chairs": [
+    "Michael J. Lewis {Michael J. Lewis Dblpbbxdcje}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Feedback-directed thread scheduling with memory considerations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Precise and realistic utility functions for user-centric performance analysis of schedulers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A provisioning model and its comparison with best-effort for performance-cost optimization in grids",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data driven workflow planning in cluster management systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote talk",
+     "authors": [
+      "Urs Hölzle {Urs Hölzle Dblphxursholzle}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Communication",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Partial content distribution on high performance networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ARRG: real-world gossiping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MOB: zero-configuration high-throughput multicasting for grid applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An efficient MPI_allgather for grids",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scalability",
+   "chairs": [
+    "Jon B. Weissman {Jon B. Weissman Dblpfcxeccf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "High performance and scalable I/O virtualization via self-virtualized devices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using content-addressable networks for load balancing in desktop grids",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Direct-pNFS: scalable, transparent, and versatile access to parallel file systems",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbbxdcje": "11/3294",
+  "Dblpbxhenriebal": "b/HenriEBal",
+  "Dblpcxfranckcappello": "c/FranckCappello",
+  "Dblpeexdibb": "44/3811",
+  "Dblpfcxeccf": "52/4225",
+  "Dblpfhxeege": "57/4464",
+  "Dblpfxmjfranklin": "f/MJFranklin",
+  "Dblphxursholzle": "h/UrsHolzle"
+ }
+}

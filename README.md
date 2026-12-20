@@ -47,6 +47,9 @@ The exact numbers of the current build are in [`data/stats.json`](data/stats.jso
   DOI belongs to the HPDC proceedings of the year) and with Crossref (https://www.crossref.org/, the records of
   the IEEE proceedings 1992-2002 by their book title). dblp lists every paper; the only differences are front
   matter (title pages, messages of the chairs, session headings).
+- **Programmes**: sessions, session chairs, keynotes, tutorials and panels from the programme pages of
+  each year kept on the HPDC site (https://hpdc.sci.utah.edu/), one file per year in
+  [`data/programme/`](data/programme/), added to the year files by `tools/add_programme.py`.
 - **Dates and places**: the dblp records of the proceedings and the list of past meetings on the HPDC site
   (https://hpdc.sci.utah.edu/). They are in [`data/workshops.yaml`](data/workshops.yaml).
 
@@ -60,8 +63,7 @@ so that every user of dblp gets the fix.
 
 ## Not in yet
 
-- The programmes: sessions, session chairs, and the keynotes, tutorials and panels that are not printed in
-  the proceedings.
+- The programmes of 1992, 1993, 1998-2001, 2004, 2006, 2010, 2011, 2016 and 2021-2023 (not found yet).
 - The workshops held with HPDC.
 - Affiliations.
 

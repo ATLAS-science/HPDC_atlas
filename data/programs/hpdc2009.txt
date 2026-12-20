@@ -3,32 +3,47 @@
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-19)
 # checked 2026-12-19 against OpenAlex and Crossref (the records of the IEEE and ACM proceedings): dblp lists every paper.
 # All papers of the proceedings, in the order of their first pages.
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://hpdc.sci.utah.edu/2009/Final_Program_2.htm (read 2026-12-19)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 24 papers of the proceedings placed in their sessions, 3 talks only in the programme, 3 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+DataStager: scalable data staging services for petascale applications | Hasan Abbasi {Hasan Abbasi Dblphjxecgb}; Matthew Wolf {Matthew Wolf Dblpbfxede}; Greg Eisenhauer {Greg Eisenhauer Dblpdcxfbe}; Scott Klasky {Scott Klasky Dblpedxbhfd}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}; Fang Zheng {Fang Zheng Dblpcjxfadhyd}
+Model-guided autotuning of high-productivity languages for petascale computing | Hans P. Zima {Hans P. Zima Dblpghxfcff}; Mary W. Hall {Mary W. Hall Dblphxmarywhall}; Chun Chen {Chun Chen Dblpahxebicyc}; Jacqueline Chame {Jacqueline Chame Dblpeexeebi}
+@session Keynote | Dieter Kranzlmüller {Dieter Kranzlmüller Dblpkxdieterkranzlmuller}
+@keynote An Overview of High Performance Computing and Challenges for the Future | Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
+@session Parallel Algorithms and Applications | Henri E. Bal {Henri E. Bal Dblpbxhenriebal}
 Harnessing parallelism in multicore clusters with the all-pairs and wavefront abstractions | Li Yi {Li Yi Dblpcgxecdj}; Christopher Moretti {Christopher Moretti Dblpbixfccj}; Scott J. Emrich {Scott J. Emrich Dblphgxcjdh}; Kenneth Judd {Kenneth Judd Dblpjbxhahj}; Douglas Thain {Douglas Thain Dblpidxbihb}
 Pluggable parallelisation | Rui C. Gonçalves {Rui C. Gonçalves Dblpcexhahh}; João Luís Sobral {João Luís Sobral Dblpdcxfjcd}
 Performance enhancement with speculative execution based parallelism for processing large-scale xml-based application data | Michael R. Head {Michael R. Head Dblpiexcgbf}; Madhusudhan Govindaraju {Madhusudhan Govindaraju Dblpacxhadi}
+@session I/O and Parallel Computing | Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
 Y-lib: a user level library to increase the performance of MPI-IO in a lustre file system environment | Phillip M. Dickens {Phillip M. Dickens Dblpegxdfea}; Jeremy Logan {Jeremy Logan Dblpffxgfjj}
-DataStager: scalable data staging services for petascale applications | Hasan Abbasi {Hasan Abbasi Dblphjxecgb}; Matthew Wolf {Matthew Wolf Dblpbfxede}; Greg Eisenhauer {Greg Eisenhauer Dblpdcxfbe}; Scott Klasky {Scott Klasky Dblpedxbhfd}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}; Fang Zheng {Fang Zheng Dblpcjxfadhyd}
 Interconnect agnostic checkpoint/restart in open MPI | Joshua Hursey {Joshua Hursey Dblpbaxfdaa}; Timothy Mattox {Timothy Mattox Dblpmxtimothymattox}; Andrew Lumsdaine {Andrew Lumsdaine Dblpbdxfgg}
-An adaptive online system for efficient processing of hierarchical data | Athanasia Asiki {Athanasia Asiki Dblphfxhbb}; Dimitrios Tsoumakos {Dimitrios Tsoumakos Dblpeixcbfc}; Nectarios Koziris {Nectarios Koziris Dblpcexegch}
-High performance wide-area overlay using deadlock-free routing | Ken Hironaka {Ken Hironaka Dblphexegh}; Hideo Saito {Hideo Saito Dblpbcxgcbhyc}; Kenjiro Taura {Kenjiro Taura Dblpecxbhig}
-TakTuk, adaptive deployment of remote executions | Benoit Claudel {Benoit Claudel Dblpfjxgbfj}; Guillaume Huard {Guillaume Huard Dblpjfxgigh}; Olivier Richard {Olivier Richard Dblpibxbjba}
-Live migration of virtual machine based on full system trace and replay | Haikun Liu {Haikun Liu Dblpedxiej}; Hai Jin {Hai Jin Dblpjixebfg}; Xiaofei Liao {Xiaofei Liao Dblpfgxeeac}; Liting Hu {Liting Hu Dblpbaxgegc}; Chen Yu {Chen Yu Dblpjixeidjyd}
-Trace-based evaluation of job runtime and queue wait time predictions in grids | Omer Ozan Sonmez {Omer Ozan Sonmez Dblphjxfaif}; Nezih Yigitbasi {Nezih Yigitbasi Dblpbfxhahh}; Alexandru Iosup {Alexandru Iosup Dblpifxceij}; Dick H. J. Epema {Dick H. J. Epema Dblpexdickhjepema}
-Modeling user submission strategies on production grids | Diane Lingrand {Diane Lingrand Dblpcbxhada}; Johan Montagnat {Johan Montagnat Dblpgexffjf}; Tristan Glatard {Tristan Glatard Dblpjgxefbd}
-Resource co-allocation for large-scale distributed environments | Claris Castillo {Claris Castillo Dblpcfxeec}; George N. Rouskas {George N. Rouskas Dblpejxbaif}; Khaled Harfoush {Khaled Harfoush Dblpbdxbd}
-Evaluating the cost-benefit of using cloud computing to extend the capacity of clusters | Marcos Dias de Assunção {Marcos Dias de Assunção Dblpggxcbfa}; Alexandre di Costanzo {Alexandre di Costanzo Dblpigxdaef}; Rajkumar Buyya {Rajkumar Buyya Dblpbxrajkumarbuyya}
-Model-guided autotuning of high-productivity languages for petascale computing | Hans P. Zima {Hans P. Zima Dblpghxfcff}; Mary W. Hall {Mary W. Hall Dblphxmarywhall}; Chun Chen {Chun Chen Dblpahxebicyc}; Jacqueline Chame {Jacqueline Chame Dblpeexeebi}
-A novel graph based approach for automatic composition of high quality grid workflows | Jun Qin {Jun Qin Dblpdgxciee}; Thomas Fahringer {Thomas Fahringer Dblpdbxfeee}; Radu Prodan {Radu Prodan Dblpedxbhfe}
-An integrated framework for performance-based optimization of scientific workflows | Vijay S. Kumar {Vijay S. Kumar Dblpccxdeaa}; P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}; Gaurang Mehta {Gaurang Mehta Dblpmxgaurangmehta}; Karan Vahi {Karan Vahi Dblpehxbed}; Ewa Deelman {Ewa Deelman Dblpdxewadeelman}; Varun Ratnakar {Varun Ratnakar Dblpjdxefcf}; Jihie Kim {Jihie Kim Dblpaixech}; Yolanda Gil {Yolanda Gil Dblpiixcgig}; Mary W. Hall {Mary W. Hall Dblphxmarywhall}; Tahsin M. Kurç {Tahsin M. Kurç Dblpcgxgaii}; Joel H. Saltz {Joel H. Saltz Dblpsxjoelhsaltz}
-Maestro: a self-organizing peer-to-peer dataflow framework using reinforcement learning | C. van Reeuwijk {C. van Reeuwijk Dblpeaxdhhf}
-Collaborative query coordination in community-driven data grids | Tobias Scholl {Tobias Scholl Dblpghxcffi}; Angelika Reiser {Angelika Reiser Dblprxangelikareiser}; Alfons Kemper {Alfons Kemper Dblpkxalfonskemper}
-The quest for scalable support of data-intensive workloads in distributed systems | Ioan Raicu {Ioan Raicu Dblpjexdcfe}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Yong Zhao {Yong Zhao Dblpbexbdfgyj}; Philip Little {Philip Little Dblpfdxeigd}; Christopher Moretti {Christopher Moretti Dblpbixfccj}; Amitabh Chaudhary {Amitabh Chaudhary Dblpjcxdgaa}; Douglas Thain {Douglas Thain Dblpidxbihb}
-Exploring data reliability tradeoffs in replicated storage systems | Abdullah Gharaibeh {Abdullah Gharaibeh Dblpgexgbfj}; Matei Ripeanu {Matei Ripeanu Dblpjdxce}
-@session Posters |
+@session Poster Session and Demo Session | Erwin Laure {Erwin Laure Dblpbfxecca}
 Maintaining reference graphs of globally accessible objects in fully decentralized distributed systems | Björn Saballus {Björn Saballus Dblpaixhahg}; Thomas Fuhrmann {Thomas Fuhrmann Dblpaexigb}
 Adaptive run-time prediction in heterogeneous environments | Christian Glasner {Christian Glasner Dblpiaxgeid}; Jens Volkert {Jens Volkert Dblpvxjensvolkert}
 Performance prediction based on hierarchy parallel features captured in multi-processing system | Jiaxin Li {Jiaxin Li Dblpgjxdch}; Feng Shi {Feng Shi Dblpagxegiyj}; Ning Deng {Ning Deng Dblpcexdfjcyc}; Qi Zuo {Qi Zuo Dblpgfxiia}
 CLOUDLET: towards mapreduce implementation on virtual machines | Shadi Ibrahim {Shadi Ibrahim Dblpaaxjib}; Hai Jin {Hai Jin Dblpjixebfg}; Bin Cheng {Bin Cheng Dblpeixgjhayb}; Haijun Cao {Haijun Cao Dblpgjxbfae}; Song Wu {Song Wu Dblpcdxbajcyb}; Li Qi {Li Qi Dblpaexcbaa}
+@session Keynote | Michael Schiffers {Michael Schiffers Dblpdjxhjh}
+@keynote Sustainable HPC infrastructures - supercomputers, grids, and clouds: the DEISA experience | Wolfgang Gentzsch {Wolfgang Gentzsch Dblpfgxdah}
+@session Grid Middleware and Distributed Algorithms | Emmanuel Jeannot {Emmanuel Jeannot Dblpegxfhbh}
+An adaptive online system for efficient processing of hierarchical data | Athanasia Asiki {Athanasia Asiki Dblphfxhbb}; Dimitrios Tsoumakos {Dimitrios Tsoumakos Dblpeixcbfc}; Nectarios Koziris {Nectarios Koziris Dblpcexegch}
+High performance wide-area overlay using deadlock-free routing | Ken Hironaka {Ken Hironaka Dblphexegh}; Hideo Saito {Hideo Saito Dblpbcxgcbhyc}; Kenjiro Taura {Kenjiro Taura Dblpecxbhig}
+TakTuk, adaptive deployment of remote executions | Benoit Claudel {Benoit Claudel Dblpfjxgbfj}; Guillaume Huard {Guillaume Huard Dblpjfxgigh}; Olivier Richard {Olivier Richard Dblpibxbjba}
+Live migration of virtual machine based on full system trace and replay | Haikun Liu {Haikun Liu Dblpedxiej}; Hai Jin {Hai Jin Dblpjixebfg}; Xiaofei Liao {Xiaofei Liao Dblpfgxeeac}; Liting Hu {Liting Hu Dblpbaxgegc}; Chen Yu {Chen Yu Dblpjixeidjyd}
+@session Panel Discussion | 
+@panel How to solve the power wall problem of supercomputing (in 2015)? | Thomas Ludwig [moderator]
+@session Keynote | Michael Gerndt {Michael Gerndt Dblpgxmichaelgerndt}
+@keynote High-Productivity Languages for Petascale Computing | Hans P. Zima {Hans P. Zima Dblpghxfcff}
+@session Resource Management and Scheduling | Michael Schiffers {Michael Schiffers Dblpdjxhjh}
+Trace-based evaluation of job runtime and queue wait time predictions in grids | Omer Ozan Sonmez {Omer Ozan Sonmez Dblphjxfaif}; Nezih Yigitbasi {Nezih Yigitbasi Dblpbfxhahh}; Alexandru Iosup {Alexandru Iosup Dblpifxceij}; Dick H. J. Epema {Dick H. J. Epema Dblpexdickhjepema}
+Modeling user submission strategies on production grids | Diane Lingrand {Diane Lingrand Dblpcbxhada}; Johan Montagnat {Johan Montagnat Dblpgexffjf}; Tristan Glatard {Tristan Glatard Dblpjgxefbd}
+Resource co-allocation for large-scale distributed environments | Claris Castillo {Claris Castillo Dblpcfxeec}; George N. Rouskas {George N. Rouskas Dblpejxbaif}; Khaled Harfoush {Khaled Harfoush Dblpbdxbd}
+Evaluating the cost-benefit of using cloud computing to extend the capacity of clusters | Marcos Dias de Assunção {Marcos Dias de Assunção Dblpggxcbfa}; Alexandre di Costanzo {Alexandre di Costanzo Dblpigxdaef}; Rajkumar Buyya {Rajkumar Buyya Dblpbxrajkumarbuyya}
+@session Workflow and Dataflow Applications | Dick H. J. Epema {Dick H. J. Epema Dblpexdickhjepema}
+A novel graph based approach for automatic composition of high quality grid workflows | Jun Qin {Jun Qin Dblpdgxciee}; Thomas Fahringer {Thomas Fahringer Dblpdbxfeee}; Radu Prodan {Radu Prodan Dblpedxbhfe}
+An integrated framework for performance-based optimization of scientific workflows | Vijay S. Kumar {Vijay S. Kumar Dblpccxdeaa}; P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}; Gaurang Mehta {Gaurang Mehta Dblpmxgaurangmehta}; Karan Vahi {Karan Vahi Dblpehxbed}; Ewa Deelman {Ewa Deelman Dblpdxewadeelman}; Varun Ratnakar {Varun Ratnakar Dblpjdxefcf}; Jihie Kim {Jihie Kim Dblpaixech}; Yolanda Gil {Yolanda Gil Dblpiixcgig}; Mary W. Hall {Mary W. Hall Dblphxmarywhall}; Tahsin M. Kurç {Tahsin M. Kurç Dblpcgxgaii}; Joel H. Saltz {Joel H. Saltz Dblpsxjoelhsaltz}
+Maestro: a self-organizing peer-to-peer dataflow framework using reinforcement learning | C. van Reeuwijk {C. van Reeuwijk Dblpeaxdhhf}
+@session Data Management | Dieter Kranzlmüller {Dieter Kranzlmüller Dblpkxdieterkranzlmuller}
+Collaborative query coordination in community-driven data grids | Tobias Scholl {Tobias Scholl Dblpghxcffi}; Angelika Reiser {Angelika Reiser Dblprxangelikareiser}; Alfons Kemper {Alfons Kemper Dblpkxalfonskemper}
+The quest for scalable support of data-intensive workloads in distributed systems | Ioan Raicu {Ioan Raicu Dblpjexdcfe}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Yong Zhao {Yong Zhao Dblpbexbdfgyj}; Philip Little {Philip Little Dblpfdxeigd}; Christopher Moretti {Christopher Moretti Dblpbixfccj}; Amitabh Chaudhary {Amitabh Chaudhary Dblpjcxdgaa}; Douglas Thain {Douglas Thain Dblpidxbihb}
+Exploring data reliability tradeoffs in replicated storage systems | Abdullah Gharaibeh {Abdullah Gharaibeh Dblpgexgbfj}; Matei Ripeanu {Matei Ripeanu Dblpjdxce}
+@session Posters |
 Investigating transactional memory performance on ccNUMA machines | Ruibo Wang {Ruibo Wang Dblpdcxhahj}; Kai Lu {Kai Lu Dblpdbxgjdcyb}; Xicheng Lu {Xicheng Lu Dblpahxcffb}
-Sustainable HPC infrastructures - supercomputers, grids, and clouds: the DEISA experience | Wolfgang Gentzsch {Wolfgang Gentzsch Dblpfgxdah}

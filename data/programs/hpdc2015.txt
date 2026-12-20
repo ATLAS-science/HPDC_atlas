@@ -3,33 +3,43 @@
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-19)
 # checked 2026-12-19 against OpenAlex and Crossref (the records of the IEEE and ACM proceedings): dblp lists every paper.
 # All papers of the proceedings, in the order of their first pages.
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://hpdc.sci.utah.edu/2015/program/ (read 2026-12-19)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 30 papers of the proceedings placed in their sessions, 0 talks only in the programme, 2 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+A Multiplatform Study of I/O Behavior on Petascale Supercomputers | Huong Luu {Huong Luu Dblpbcfxcjieyc}; Marianne Winslett {Marianne Winslett Dblpwxmariannewinslett}; William Gropp {William Gropp Dblpgxwilliamgropp}; Robert B. Ross {Robert B. Ross Dblprxrbross}; Philip H. Carns {Philip H. Carns Dblphexcbdb}; Kevin Harms {Kevin Harms Dblpagxhfff}; Prabhat {Prabhat Dblpjixfcje}; Surendra Byna {Surendra Byna Dblpifxbhie}; Yushu Yao {Yushu Yao Dblpbcjxfede}
+Towards Scalable Distributed Workload Manager with Monitoring-Based Weakly Consistent Resource Stealing | Ke Wang {Ke Wang Dblpbibxcgbdybc}; Xiaobing Zhou {Xiaobing Zhou Dblpcixhcg}; Kan Qiao {Kan Qiao Dblpdaxjiib}; Michael Lang {Michael Lang Dblpaaxbghj}; Benjamin McClelland {Benjamin McClelland Dblpbgdxffdj}; Ioan Raicu {Ioan Raicu Dblpjexdcfe}
+@session Keynote | Dean Hildebrand {Dean Hildebrand Dblpfgxdaai}
 @keynote Through the Looking-Glass: From Performance Observation to Dynamic Adaptation | Allen D. Malony {Allen D. Malony Dblpdfxehgb}
+@session Session 1: Systems, networks, and memory for high-end computing | John R. Lange {John R. Lange Dblpgfxdhea}
 Turning Centralized Coherence and Distributed Critical-Section Execution on their Head: A New Approach for Scalable Distributed Shared Memory | Stefanos Kaxiras {Stefanos Kaxiras Dblpkxstefanoskaxiras}; David Klaftenegger {David Klaftenegger Dblpbeaxiacd}; Magnus Norgren {Magnus Norgren Dblpbgdxffdh}; Alberto Ros {Alberto Ros Dblpicxdffg}; Konstantinos Sagonas {Konstantinos Sagonas Dblpsxkonstantinosfsagonas}
 Uni-Address Threads: Scalable Thread Management for RDMA-Based Work Stealing | Shigeki Akiyama {Shigeki Akiyama Dblpgixfgad}; Kenjiro Taura {Kenjiro Taura Dblpecxbhig}
 A Case for Transforming Parallel Runtimes Into Operating System Kernels | Kyle C. Hale {Kyle C. Hale Dblpbdixjeed}; Peter A. Dinda {Peter A. Dinda Dblpjfxcaea}
-A Multiplatform Study of I/O Behavior on Petascale Supercomputers | Huong Luu {Huong Luu Dblpbcfxcjieyc}; Marianne Winslett {Marianne Winslett Dblpwxmariannewinslett}; William Gropp {William Gropp Dblpgxwilliamgropp}; Robert B. Ross {Robert B. Ross Dblprxrbross}; Philip H. Carns {Philip H. Carns Dblphexcbdb}; Kevin Harms {Kevin Harms Dblpagxhfff}; Prabhat {Prabhat Dblpjixfcje}; Surendra Byna {Surendra Byna Dblpifxbhie}; Yushu Yao {Yushu Yao Dblpbcjxfede}
+@session Session 2: Data analytics and I/O | Kathryn Mohror {Kathryn Mohror Dblpafxhhc}
 CAST: Tiering Storage for Data Analytics in the Cloud | Yue Cheng {Yue Cheng Dblpcaxhhhyb}; M. Safdar Iqbal {M. Safdar Iqbal Dblpbddxdige}; Aayush Gupta {Aayush Gupta Dblpccxeifb}; Ali Raza Butt {Ali Raza Butt Dblpbxalirazabutt}
 HPC System Lifetime Story: Workload Characterization and Evolutionary Analyses on NERSC Systems | Gonzalo Pedro Rodrigo Álvarez {Gonzalo Pedro Rodrigo Álvarez Dblpbgdxffdi}; Per-Olov Östberg {Per-Olov Östberg Dblpcfxgeei}; Erik Elmroth {Erik Elmroth Dblpdgxcgja}; Katie Antypas {Katie Antypas Dblpbgxbfid}; Richard A. Gerber {Richard A. Gerber Dblpbgbxhhci}; Lavanya Ramakrishnan {Lavanya Ramakrishnan Dblpiaxbgja}
 In-Situ Bitmaps Generation and Efficient Data Analysis based on Bitmaps | Yu Su {Yu Su Dblpdixbahaybb}; Yi Wang {Yi Wang Dblpbhxccb}; Gagan Agrawal {Gagan Agrawal Dblpaxgagrawal}
+@session Session 3: Performance and modeling | Kenjiro Taura {Kenjiro Taura Dblpecxbhig}
 Automated Characterization of Parallel Application Communication Patterns | Philip C. Roth {Philip C. Roth Dblpfhxgibe}; Jeremy S. Meredith {Jeremy S. Meredith Dblpbjxedcj}; Jeffrey S. Vetter {Jeffrey S. Vetter Dblpbdxfcia}
 Cache Line Aware Optimizations for ccNUMA Systems | Sabela Ramos {Sabela Ramos Dblphdxjegd}; Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}
 XEMEM: Efficient Shared Memory for Composed Applications on Multi-OS/R Exascale Systems | Brian Kocoloski {Brian Kocoloski Dblpbchxjcba}; John R. Lange {John R. Lange Dblpgfxdhea}
 Transit: A Visual Analytical Model for Multithreaded Machines | Ang Li {Ang Li Dblpddxciafyg}; Y. C. Tay {Y. C. Tay Dblptxyctay}; Akash Kumar {Akash Kumar Dblpcjxebe}; Henk Corporaal {Henk Corporaal Dblpfdxgdhf}
 DARE: High-Performance State Machine Replication on RDMA Networks | Marius Poke {Marius Poke Dblpbdgxhjhf}; Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}
+@session Keynote (HPDC Achievement Award) | Michela Taufer {Michela Taufer Dblpfcxeade}
 @keynote High Impact Computing: Computing for Science and the Science of Computing | Ewa Deelman {Ewa Deelman Dblpdxewadeelman}
+@session Session 4: Resource management and optimizations | Naoya Maruyama {Naoya Maruyama Dblpjjxffcj}
 Practical Resource Management in Power-Constrained, High Performance Computing | Tapasya Patki {Tapasya Patki Dblpcaxbcgd}; David K. Lowenthal {David K. Lowenthal Dblplxdavidklowenthal}; Anjana Sasidharan {Anjana Sasidharan Dblpbgdxffdf}; Matthias Maiterth {Matthias Maiterth Dblpbffxejjd}; Barry Rountree {Barry Rountree Dblpjcxcgg}; Martin Schulz {Martin Schulz Dblpahxgffj}; Bronis R. de Supinski {Bronis R. de Supinski Dblpifxfiea}
 Optimizing Grouped Aggregation in Geo-Distributed Streaming Analytics | Benjamin Heintz {Benjamin Heintz Dblpbbhxdgcj}; Abhishek Chandra {Abhishek Chandra Dblpjhxdgci}; Ramesh K. Sitaraman {Ramesh K. Sitaraman Dblpsxrameshksitaraman}
 POW: System-wide Dynamic Reallocation of Limited Power in HPC | Daniel A. Ellsworth {Daniel A. Ellsworth Dblpbgdxffdg}; Allen D. Malony {Allen D. Malony Dblpdfxehgb}; Barry Rountree {Barry Rountree Dblpjcxcgg}; Martin Schulz {Martin Schulz Dblpahxgffj}
+@session Session 5: Graphs and architectures | Matei Ripeanu {Matei Ripeanu Dblpjdxce}
 Achieving Performance Isolation with Lightweight Co-Kernels | Jiannan Ouyang {Jiannan Ouyang Dblpbchxjbib}; Brian Kocoloski {Brian Kocoloski Dblpbchxjcba}; John R. Lange {John R. Lange Dblpgfxdhea}; Kevin T. Pedretti {Kevin T. Pedretti Dblpjbxbcie}
 Accelerating Irregular Computations with Hardware Transactional Memory and Active Messages | Maciej Besta {Maciej Besta Dblpbdgxhjfd}; Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}
 Understanding Graph Computation Behavior to Enable Robust Benchmarking | Fan Yang {Fan Yang Dblpcjxdaibybf}; Andrew A. Chien {Andrew A. Chien Dblpcxaachien}
 Fast Iterative Graph Computation with Resource Aware Graph Parallel Abstractions | Yang Zhou {Yang Zhou Dblpahxefiayb}; Ling Liu {Ling Liu Dblplxlingliu}; Kisung Lee {Kisung Lee Dblpjjxeege}; Calton Pu {Calton Pu Dblppxcaltonpu}; Qi Zhang {Qi Zhang Dblpfcxdcdyj}
+@session Session 6: Cloud and resource management | Ali R. Butt {Ali Raza Butt Dblpbxalirazabutt}
 Bidding for Highly Available Services with Low Price in Spot Instance Market | Weichao Guo {Weichao Guo Dblpbfaxhgcg}; Kang Chen {Kang Chen Dblpjbxgghayb}; Yongwei Wu {Yongwei Wu Dblpdixiia}; Weimin Zheng {Weimin Zheng Dblpefxgjja}
 Planning and Optimization in TORQUE Resource Manager | Dalibor Klusácek {Dalibor Klusácek Dblpjaxfdhd}; Vaclav Chlumsky {Vaclav Chlumsky Dblpbfcxhhgi}; Hana Rudová {Hana Rudová Dblpahxejac}
 Cutting the Cost of Hosting Online Services Using Cloud Spot Markets | Xin He {Xin He Dblpgjxbhji}; Prashant J. Shenoy {Prashant J. Shenoy Dblpsxprashantjshenoy}; Ramesh K. Sitaraman {Ramesh K. Sitaraman Dblpsxrameshksitaraman}; David Irwin {David E. Irwin Dblpcixhgayb}
-Towards Scalable Distributed Workload Manager with Monitoring-Based Weakly Consistent Resource Stealing | Ke Wang {Ke Wang Dblpbibxcgbdybc}; Xiaobing Zhou {Xiaobing Zhou Dblpcixhcg}; Kan Qiao {Kan Qiao Dblpdaxjiib}; Michael Lang {Michael Lang Dblpaaxbghj}; Benjamin McClelland {Benjamin McClelland Dblpbgdxffdj}; Ioan Raicu {Ioan Raicu Dblpjexdcfe}
 A Declarative Optimization Engine for Resource Provisioning of Scientific Workflows in IaaS Clouds | Amelie Chi Zhou {Amelie Chi Zhou Dblpbdbxggbj}; Bingsheng He {Bingsheng He Dblphxbingshenghe}; Xuntao Cheng {Xuntao Cheng Dblpbfjxhgfe}; Chiew Tong Lau {Chiew Tong Lau Dblpdaxggaj}
+@session Session 7: Accelerators and resilience | Thilo Kielmann {Thilo Kielmann Dblpkxthilokielmann}
 HeteroDoop: A MapReduce Programming System for Accelerator Clusters | Amit Sabne {Amit Sabne Dblpdcxjcjb}; Putt Sakdhnagool {Putt Sakdhnagool Dblpejxbbebg}; Rudolf Eigenmann {Rudolf Eigenmann Dblpexrudolfeigenmann}
 Monte Carlo Based Ray Tracing in CPU-GPU Heterogeneous Systems and Applications in Radiation Therapy | Kai Xiao {Kai Xiao Dblpaexchcb}; Danny Ziyi Chen {Danny Ziyi Chen Dblpcxdannyzchen}; Xiaobo Sharon Hu {Xiaobo Sharon Hu Dblphxxiaobosharonhu}; Bo Zhou {Bo Zhou Dblpgfxdgciybi}
 Automated GPU Kernel Transformations in Large-Scale Production Stencil Applications | Mohamed Wahib {Mohamed Wahib Dblpbaxgbfa}; Naoya Maruyama {Naoya Maruyama Dblpjjxffcj}

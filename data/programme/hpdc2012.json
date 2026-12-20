@@ -1,0 +1,319 @@
+{
+ "year": 2012,
+ "source": "https://hpdc.sci.utah.edu/2012/program/conference-program/",
+ "read": "2026-12-19",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Session 1: Keynote 1",
+   "chairs": [
+    "Matei Ripeanu {Matei Ripeanu Dblpjdxce}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Putting a \"big-data\" platform to good use: training kinect",
+     "authors": [
+      "Mihai Budiu {Mihai Budiu Dblpbxmihaibudiu}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Virtualization",
+   "chairs": [
+    "Beth Plale {Beth Plale Dblpfexgedh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "vSlicer: latency-aware virtual machine scheduling via differentiated-frequency CPU slicing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Singleton: system-wide page deduplication in virtual environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Locality-aware dynamic VM reconfiguration on MapReduce clouds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Achieving application-centric performance targets via consolidation on multicores: myth or reality?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: I/O",
+   "chairs": [
+    "Dongyan Xu {Dongyan Xu Dblpfjxffdj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Enabling event tracing at leadership-class scale through I/O forwarding middleware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ISOBAR hybrid compression-I/O interleaving for large-scale parallel I/O optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "QBox: guaranteeing I/O performance on black box storage systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Industry Session",
+   "chairs": [
+    "Alexandru Iosup {Alexandru Iosup Dblpifxceij}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Parallelization of C Programs through Dependency Analysis",
+     "authors": [
+      "Jos van Eijndhoven {Jos T. J. van Eijndhoven Dblpexjostjvaneijndhoven}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Parallel Programming for the Masses",
+     "authors": [
+      "Vincent Hindriksen"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 5: GPUs",
+   "chairs": [
+    "Ana Lucia Varbanescu {Ana Lucia Varbanescu Dblpgcxddba}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A virtual memory based runtime to support multi-tenancy in clusters with GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interference-driven resource management for GPU-based heterogeneous clusters",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Poster Presentations",
+   "chairs": [
+    "Ana Lucia Varbanescu {Ana Lucia Varbanescu Dblpgcxddba}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamic binary rewriting and migration for shared-ISA asymmetric, multicore processors: summary",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploring the performance and mapping of HPC applications to platforms in the cloud",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance evaluation of interthread communicationmechanisms on multicore/multithreaded architectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Keynote 2",
+   "chairs": [
+    "Thilo Kielmann {Thilo Kielmann Dblpkxthilokielmann}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Leveraging renewable energy in data centers: present and future",
+     "authors": [
+      "Ricardo Bianchini {Ricardo Bianchini Dblpifxchcc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 9: Applications and Resources",
+   "chairs": [
+    "Alexandru Iosup {Alexandru Iosup Dblpifxceij}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Work stealing and persistence-based load balancers for iterative overdecomposed applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Highly scalable graph search for the Graph500 benchmark",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PonD: dynamic creation of HTC pool on demand using a decentralized resource discovery system",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SpeQuloS: a QoS service for BoT applications using best effort distributed computing infrastructures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10: MapReduce",
+   "chairs": [
+    "Carlos Maltzahn {Carlos Maltzahn Dblpidxcbde}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Understanding the effects and implications of compute node related failures in hadoop",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing MapReduce for GPUs with effective shared memory usage",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CAM: a topology aware minimum cost flow based resource manager for MapReduce applications in the cloud",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed approximate spectral clustering for large-scale datasets",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11: Energy",
+   "chairs": [
+    "Henri E. Bal {Henri E. Bal Dblpbxhenriebal}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Exploring cross-layer power management for PGAS applications on the SCC platform",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic adaptive virtual core mapping to improve power, energy, and performance in multi-socket multicores",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 12: Panel on Energy Efficiency",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Panel on Energy Efficiency",
+     "authors": [
+      "Matei Ripeanu {Matei Ripeanu Dblpjdxce} [moderator]",
+      "Ricardo Bianchini {Ricardo Bianchini Dblpifxchcc}",
+      "Arthur B. Maccabe {Arthur B. Maccabe Dblpmxarthurbmaccabe}",
+      "Manish Parashar {Manish Parashar Dblppxmanishparashar}",
+      "Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 13: Achievement Award Talk",
+   "chairs": [
+    "Dick H. J. Epema {Dick H. J. Epema Dblpexdickhjepema}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Reflections on 20 Years of Grid Computing",
+     "authors": [
+      "Ian T. Foster {Ian T. Foster Dblpfxiantfoster}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 14: Networked Systems",
+   "chairs": [
+    "Renato J. O. Figueiredo {Renato J. O. Figueiredo Dblphdxcefa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "VNET/P: bridging the cloud and high performance computing through fast overlay networking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Massively-parallel stream processing under QoS constraints with Nephele",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A resiliency model for high performance infrastructure based on logical encapsulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 15: Panel on the Value of HPDC",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "On the Value of HPDC",
+     "authors": [
+      "Henri E. Bal {Henri E. Bal Dblpbxhenriebal} [moderator]",
+      "Renato J. O. Figueiredo {Renato J. O. Figueiredo Dblphdxcefa}",
+      "Ian T. Foster {Ian T. Foster Dblpfxiantfoster}",
+      "Rob V. van Nieuwpoort {Rob van Nieuwpoort Dblpnxrvnieuwpoort}",
+      "Jon B. Weissman {Jon B. Weissman Dblpfcxeccf}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbxhenriebal": "b/HenriEBal",
+  "Dblpbxmihaibudiu": "b/MihaiBudiu",
+  "Dblpexdickhjepema": "e/DickHJEpema",
+  "Dblpexjostjvaneijndhoven": "e/JosTJvanEijndhoven",
+  "Dblpfcxeccf": "52/4225",
+  "Dblpfexgedh": "54/6437",
+  "Dblpfjxffdj": "59/5539",
+  "Dblpfxiantfoster": "f/IanTFoster",
+  "Dblpgcxddba": "62/3310",
+  "Dblphdxcefa": "73/2450",
+  "Dblpidxcbde": "83/2134",
+  "Dblpifxceij": "85/2489",
+  "Dblpifxchcc": "85/2722",
+  "Dblpjdxce": "93/24",
+  "Dblpkxthilokielmann": "k/ThiloKielmann",
+  "Dblpmxarthurbmaccabe": "m/ArthurBMaccabe",
+  "Dblpnxrvnieuwpoort": "n/RvNieuwpoort",
+  "Dblppxmanishparashar": "p/ManishParashar",
+  "Dblpsxkarstenschwan": "s/KarstenSchwan"
+ }
+}

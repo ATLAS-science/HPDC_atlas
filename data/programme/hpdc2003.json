@@ -1,0 +1,313 @@
+{
+ "year": 2003,
+ "source": "https://hpdc.sci.utah.edu/2003/Preliminary%20Program.html",
+ "read": "2026-12-19",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Andrew A. Chien {Andrew A. Chien Dblpcxaachien}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "A Blueprint for Introducing Disruptive Technology into the Internet",
+     "authors": [
+      "Larry L. Peterson"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Paper Session I: Fast Communication and Data Grids",
+   "chairs": [
+    "Mario Lauria {Mario Lauria Dblplxmariolauria}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Zero-Copy for CORBA - Efficient Communication for Distributed Object Middleware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing GridFTP through Dynamic Right-Sizing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Impact of High Performance Sockets on Data Intensive Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance Analysis of Scheduling and Replication Algorithms on Grid Datafarm Architecture for High-Energy Physics Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Ian T. Foster {Ian T. Foster Dblpfxiantfoster}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Taking Stock of Grid Technologies - Accomplishments and Challenges",
+     "authors": [
+      "Miron Livny {Miron Livny Dblplxmironlivny}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Paper Session II: Security and Novel Applications",
+   "chairs": [
+    "Marty Humphrey {Marty Humphrey Dblphxmartyhumphrey}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Security for Grid Services",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Pagerank for P2P Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Paper Session III: Resource Management",
+   "chairs": [
+    "Henri Casanova {Henri Casanova Dblpcfxggag}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Trace-Based Simulations of Processor Co-Allocation Policies in Multiclusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Policy Driven Heterogeneous Resource Co-Allocation with Gangmatching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Virtual Clusters in a Grid Site Manager",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited Talks I",
+   "chairs": [
+    "Andrew A. Chien {Andrew A. Chien Dblpcxaachien}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Grid Services as Research Enabler",
+     "authors": [
+      "Ian T. Foster {Ian T. Foster Dblpfxiantfoster}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "GEON: Cyberinfrastructure for the Geosciences",
+     "authors": [
+      "Chaitanya K. Baru"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Structured Data and the Grid: Access and Integration",
+     "authors": [
+      "Malcolm P. Atkinson"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Paper Session IV: Application Scheduling",
+   "chairs": [
+    "Vijay Karamcheti {Vijay Karamcheti Dblplxvijaykaramcheti}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Policies for Swapping MPI Processes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RUMR: Robust Scheduling for Divisible Workloads",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Paper Session V: Fault Tolerance",
+   "chairs": [
+    "Piyush Mehrotra {Piyush Mehrotra Dblpddxdfe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "GridWorkflow: A Flexible Failure Handling Framework for the Grid",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Ethernet Approach to Grid Computing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Is the Web Services-based OGSA an architecture for all Grids?",
+     "authors": [
+      "Brian Tierney {Brian Tierney Dblpgaxghjf} [moderator]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Paper Session VI: Workload Characterization",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Pipeline and Batch Sharing in Grid Workloads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quelling Queue Storms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Paper Session VII: Interactive Grids and Quality of Service",
+   "chairs": [
+    "Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SODA: A Service-On-Demand Architecture for Application Service Hosting Utility Platforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Environment for Enabling Interactive Grids",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Views for Customizing Reusable Components in Component-Based Frameworks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "QoS-Aware Middleware for Cluster-Based Servers to support Interactive and Resource-Adaptive Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Paper Session VIII: Resource Discovery",
+   "chairs": [
+    "Ann L. Chervenak {Ann L. Chervenak Dblpbhxbgej}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "XenoSearch: Distributed Resource Discovery in the XenoServer Open Platform",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Flexible Information Discovery in Decentralized Distributed Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PlanetP: Using Gossiping to Build Content Addressable Peer-to-Peer Information Sharing Communities",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited Talks II",
+   "chairs": [
+    "Ian T. Foster {Ian T. Foster Dblpfxiantfoster}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "European Union Data Grid",
+     "authors": [
+      "Erwin Laure {Erwin Laure Dblpbfxecca}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "NEESGrid: The National Virtual Collaboratory for Earthquake Engineering",
+     "authors": [
+      "Carl Kesselman {Carl Kesselman Dblpagxeehh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Paper Session IX: Resource Monitoring",
+   "chairs": [
+    "Peter A. Dinda {Peter A. Dinda Dblpjfxcaea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Resource-Aware Stream Management with the Customizable dproc Distributed Monitoring Mechanisms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Polling of Grid Resource Monitors Using a Slacker Coherence Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Performance Study of Monitoring and Information Services for Distributed Systems",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpagxeehh": "06/4477",
+  "Dblpbfxecca": "15/4220",
+  "Dblpbhxbgej": "17/1649",
+  "Dblpcfxggag": "25/6606",
+  "Dblpcxaachien": "c/AAChien",
+  "Dblpddxdfe": "33/354",
+  "Dblpfxiantfoster": "f/IanTFoster",
+  "Dblpgaxghjf": "60/6795",
+  "Dblphxmartyhumphrey": "h/MartyHumphrey",
+  "Dblpjfxcaea": "95/2040",
+  "Dblplxmariolauria": "l/MarioLauria",
+  "Dblplxmironlivny": "l/MironLivny",
+  "Dblplxvijaykaramcheti": "l/VijayKaramcheti",
+  "Dblpsxkarstenschwan": "s/KarstenSchwan"
+ }
+}

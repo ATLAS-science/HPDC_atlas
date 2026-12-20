@@ -1,0 +1,223 @@
+{
+ "year": 2017,
+ "source": "https://hpdc.sci.utah.edu/2017/program/",
+ "read": "2026-12-19",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Building Secure Platforms for Research on Human Subjects: The Importance of Computer Scientists",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Scheduling",
+   "chairs": [
+    "Dick H. J. Epema {Dick H. J. Epema Dblpexdickhjepema}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Enabling Workflow-Aware Scheduling on HPC Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Stream Processing Against Workload Skewness and Variance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Caches All the Way Down: Infrastructure for Data Intensive Science",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Data Management",
+   "chairs": [
+    "Ian T. Foster {Ian T. Foster Dblpfxiantfoster}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "NICE: Network-Integrated Cluster-Efficient Storage",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MaDaTS: Managing Data on Tiered Storage for Scientific Workflows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ArrayUDF: User-Defined Scientific Data Analysis on Arrays",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Deep Learning in Cancer and Infectious Disease: Novel Driver Problems for Future HPC Architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Parallel Methods and Algorithms",
+   "chairs": [
+    "Douglas Thain {Douglas Thain Dblpidxbihb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "knor: A NUMA-Optimized In-Memory, Distributed and Semi-External-Memory k-means Library",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CuMF_SGD: Parallelized Stochastic Gradient Descent for Matrix Factorization on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "To Push or To Pull: On Reducing Communication and Synchronization in Graph Computations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Funding Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Funding Panel",
+     "authors": [
+      "Irene Qualters {Irene Qualters Dblpcdhxbgjh}",
+      "Richard Carlson {Richard Carlson Dblpfgxfigf}",
+      "Sukarno Mertoguno"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Fault Tolerance",
+   "chairs": [
+    "Jay F. Lofstead {Jay F. Lofstead Dblpdexgicd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Better Safe than Sorry: Grappling with Failures of In-Memory Data Analytics Frameworks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LetGo: A Lightweight Continuous Framework for HPC Applications Under Failures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards a More Complete Understanding of SDC Propagation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Performance Modeling and Analysis",
+   "chairs": [
+    "H. Howie Huang {Hang Huang Dblpafxbcf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Diagnosing Machine Learning Pipelines with Fine-grained Lineage",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "COS: A Parallel Performance Model for Dynamic Variations in Processor Speed, Memory Speed, and Thread Concurrency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Explaining Wide Area Data Transfer Performance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using Scientific Computing to Advance Wildland Fire Monitoring and Prediction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Performance and Concurrency",
+   "chairs": [
+    "Ming Zhao {Ming Zhao Dblpzxmingzhaoc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Predicting Output Performance of a Petascale Supercomputer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TCP Throughput Profiles Using Measurements over Dedicated Connections",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AllConcur: Leaderless Concurrent Atomic Broadcast",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Data Partitioning",
+   "chairs": [
+    "Alexandru Iosup {Alexandru Iosup Dblpifxceij}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "IOGP: An Incremental Online Graph Partitioning Algorithm for Distributed Graph Databases",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Machine and Application Aware Partitioning for Adaptive Mesh Refinement Applications",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpafxbcf": "05/125",
+  "Dblpcdhxbgjh": "237/1697",
+  "Dblpdexgicd": "34/6823",
+  "Dblpexdickhjepema": "e/DickHJEpema",
+  "Dblpfgxfigf": "56/5865",
+  "Dblpfxiantfoster": "f/IanTFoster",
+  "Dblpidxbihb": "83/1871",
+  "Dblpifxceij": "85/2489",
+  "Dblpzxmingzhaoc": "z/MingZhao2"
+ }
+}

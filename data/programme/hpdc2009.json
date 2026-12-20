@@ -1,0 +1,250 @@
+{
+ "year": 2009,
+ "source": "https://hpdc.sci.utah.edu/2009/Final_Program_2.htm",
+ "read": "2026-12-19",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Dieter Kranzlmüller {Dieter Kranzlmüller Dblpkxdieterkranzlmuller}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "An Overview of High Performance Computing and Challenges for the Future",
+     "authors": [
+      "Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Parallel Algorithms and Applications",
+   "chairs": [
+    "Henri E. Bal {Henri E. Bal Dblpbxhenriebal}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Harnessing parallelism in multicore clusters with the all-pairs and wavefront abstractions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pluggable parallelisation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance enhancement with speculative execution based parallelism for processing large-scale xml-based application data",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "I/O and Parallel Computing",
+   "chairs": [
+    "Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Y-lib: a user level library to increase the performance of MPI-IO in a lustre file system environment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interconnect agnostic checkpoint/restart in open MPI",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session and Demo Session",
+   "chairs": [
+    "Erwin Laure {Erwin Laure Dblpbfxecca}"
+   ],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Maintaining reference graphs of globally accessible objects in fully decentralized distributed systems",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Adaptive run-time prediction in heterogeneous environments",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Performance prediction based on hierarchy parallel features captured in multi-processing system",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "CLOUDLET: towards mapreduce implementation on virtual machines",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Michael Schiffers {Michael Schiffers Dblpdjxhjh}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Sustainable HPC infrastructures - supercomputers, grids, and clouds: the DEISA experience",
+     "authors": [
+      "Wolfgang Gentzsch {Wolfgang Gentzsch Dblpfgxdah}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Grid Middleware and Distributed Algorithms",
+   "chairs": [
+    "Emmanuel Jeannot {Emmanuel Jeannot Dblpegxfhbh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An adaptive online system for efficient processing of hierarchical data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High performance wide-area overlay using deadlock-free routing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TakTuk, adaptive deployment of remote executions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Live migration of virtual machine based on full system trace and replay",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel Discussion",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "How to solve the power wall problem of supercomputing (in 2015)?",
+     "authors": [
+      "Thomas Ludwig [moderator]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Michael Gerndt {Michael Gerndt Dblpgxmichaelgerndt}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "High-Productivity Languages for Petascale Computing",
+     "authors": [
+      "Hans P. Zima {Hans P. Zima Dblpghxfcff}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Resource Management and Scheduling",
+   "chairs": [
+    "Michael Schiffers {Michael Schiffers Dblpdjxhjh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Trace-based evaluation of job runtime and queue wait time predictions in grids",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling user submission strategies on production grids",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resource co-allocation for large-scale distributed environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating the cost-benefit of using cloud computing to extend the capacity of clusters",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Workflow and Dataflow Applications",
+   "chairs": [
+    "Dick H. J. Epema {Dick H. J. Epema Dblpexdickhjepema}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A novel graph based approach for automatic composition of high quality grid workflows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An integrated framework for performance-based optimization of scientific workflows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Maestro: a self-organizing peer-to-peer dataflow framework using reinforcement learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Data Management",
+   "chairs": [
+    "Dieter Kranzlmüller {Dieter Kranzlmüller Dblpkxdieterkranzlmuller}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Collaborative query coordination in community-driven data grids",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The quest for scalable support of data-intensive workloads in distributed systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploring data reliability tradeoffs in replicated storage systems",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbfxecca": "15/4220",
+  "Dblpbxhenriebal": "b/HenriEBal",
+  "Dblpdjxhjh": "39/797",
+  "Dblpdxjackdongarra": "d/JackDongarra",
+  "Dblpegxfhbh": "46/5717",
+  "Dblpexdickhjepema": "e/DickHJEpema",
+  "Dblpfgxdah": "56/307",
+  "Dblpghxfcff": "67/5255",
+  "Dblpgxmichaelgerndt": "g/MichaelGerndt",
+  "Dblpkxdieterkranzlmuller": "k/DieterKranzlmuller",
+  "Dblpsxkarstenschwan": "s/KarstenSchwan"
+ }
+}

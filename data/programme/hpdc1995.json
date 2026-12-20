@@ -1,0 +1,355 @@
+{
+ "year": 1995,
+ "source": "https://hpdc.sci.utah.edu/1995/program.html",
+ "read": "2026-12-19",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Interactive Web based HPDC Technologies for Distance Education",
+     "authors": [
+      "Geoffrey C. Fox {Geoffrey C. Fox Dblpfxgeoffreyfox}",
+      "Wojtek Furmanski {Wojtek Furmanski Dblpafxcjb}",
+      "Marek Podgorny {Marek Podgorny Dblpaixdcab}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Introduction to Message Passing and Programming with PVM",
+     "authors": [
+      "D. N. Jayasimha"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Affordable High-Performance Computing via ATM",
+     "authors": [
+      "Patrick W. Dowd {Patrick W. Dowd Dblpdixhgh}",
+      "Saragur M. Srinidhi {Saragur M. Srinidhi Dblpfbxbiba}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "CORBA/HPC",
+     "authors": [
+      "Dennis Gannon {Dennis Gannon Dblpgxdennisgannon}",
+      "Kate Ksiazek"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote speech",
+     "authors": [
+      "Lionel Skipwith Johns"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Invited Papers",
+   "chairs": [
+    "Dick Metzger"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "NOWs, MMPs, and Scalable Parallel Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Overview of the MAGIC Project - Challenges and Accomplishments",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2A: Applications",
+   "chairs": [
+    "Ira Pramanick {Ira Pramanick Dblpgcxfdhg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallel Simulation of Subsonic Fluid Dynamics on a Cluster of Workstations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Portable Distributed Implementation of the Parallel Multipole Tree Algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Communication Overhead for Space Science Applications on the Beowulf Parallel Workstation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2B: Distributed Shared Memory",
+   "chairs": [
+    "Cauligi S. Raghavendra {Cauligi S. Raghavendra Dblprxcsraghavendra}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Proposal for a DSM Architecture Suitable for a Widely Distributed Environment and its Evaluation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hybrid Media Access Protocols for a DSM System Based on Optical WDM Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Network Shared Memory: A New Approach for Clustering Workstations for Parallel Processing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3A: Tools and Theory",
+   "chairs": [
+    "Satish K. Tripathi {Satish K. Tripathi Dblptxsatishktripathi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Spanning Tree Based Recursive Refinement Algorithm for Fast Task Mapping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Performance Impact of Scheduling for Cache Affinity in Parallel Network Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Loop Scheduling for Heterogeneity",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B: Communication and Practice I",
+   "chairs": [
+    "T. V. Lakshman"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "TCP/ATM Experiences in the MAGIC Testbed",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A High Speed Implementation of Adaptive Shaping for Dynamic Bandwidth Allocation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Limited Applicability of Block Decomposition in Cluster Computing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote speech",
+     "authors": [
+      "Walter Johnston"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 4A: Tools and Practice",
+   "chairs": [
+    "Michael J. Quinn {Michael J. Quinn Dblpccxgbea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Nimrod: A Tool for Performing Parameterised Simulations Using Distributed Workstations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CALYPSO: A Novel Software System for Fault-Tolerant Parallel Processing on Distributed Platforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Indigo: User-Level Support for Building Distributed Shared Abstractions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B: Communication and Theory",
+   "chairs": [
+    "Daniel McAuliffe"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Causally Ordered Communications for Multimedia Real-Time Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Versatile Packet Multiplexer for Quality-of-Service Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Luncheon talk",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Luncheon talk",
+     "authors": [
+      "R. M. Greenberg"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Concordance or Discordance between Parallel, Distributed Computing and Web Technologies",
+     "authors": [
+      "Geoffrey C. Fox {Geoffrey C. Fox Dblpfxgeoffreyfox} [moderator]",
+      "Daniel M. Dias {Daniel B. Dias Dblpfbxiaah}",
+      "Vaidy S. Sunderam {Vaidy S. Sunderam Dblpsxvaidyssunderam}",
+      "Andrew S. Grimshaw {Andrew S. Grimshaw Dblpgxandrewsgrimshaw}",
+      "Marina C. Chen {Marina C. Chen Dblpcxmarinacchen}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 5A: High Performance I/O Systems",
+   "chairs": [
+    "Martin Davis {Martin Davis Dblpdxmartinddavis}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Disk-Directed I/O for an Out-of-Core Computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Performance Comparison of RAID-5 and Log-Structured Arrays",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5B: Multi-Media and Recovery Protocols",
+   "chairs": [
+    "Salim Hariri {Salim Hariri Dblpdixccic}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multimedia Intra-Group Communication Protocol",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Portable Checkpointing and Recovery",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6A: Tools and Practice II",
+   "chairs": [
+    "Nita Sharma {Nita Sharma Dblpjaxdddd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Performance Benefits of Optimistic Programming: A Measure of HOPE",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Network-Specific Performance Enhancements for PVM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TPVM: Distributed Concurrent Computing with Lighweight Processes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6B: Communication and Practice II",
+   "chairs": [
+    "Abdelaziz Chihoub {Abdelaziz Chihoub Dblpidxjdd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "LIGHTNING: A Scalable Dynamically Reconfigurable Hierarchical WDM Network for High-Performance Clustering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An ATM-Based Multimedia Integrated Manufacturing System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Multithreaded Message Passing Environment for ATM LAN/WAN",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpafxcjb": "05/291",
+  "Dblpaixdcab": "08/3201",
+  "Dblpccxgbea": "22/6140",
+  "Dblpcxmarinacchen": "c/MarinaCChen",
+  "Dblpdixccic": "38/2282",
+  "Dblpdixhgh": "38/767",
+  "Dblpdxmartinddavis": "d/MartinDDavis",
+  "Dblpfbxbiba": "51/1810",
+  "Dblpfbxiaah": "51/8007",
+  "Dblpfxgeoffreyfox": "f/GeoffreyFox",
+  "Dblpgcxfdhg": "62/5376",
+  "Dblpgxandrewsgrimshaw": "g/AndrewSGrimshaw",
+  "Dblpgxdennisgannon": "g/DennisGannon",
+  "Dblpidxjdd": "83/933",
+  "Dblpjaxdddd": "90/3333",
+  "Dblprxcsraghavendra": "r/CSRaghavendra",
+  "Dblpsxvaidyssunderam": "s/VaidySSunderam",
+  "Dblptxsatishktripathi": "t/SatishKTripathi"
+ }
+}

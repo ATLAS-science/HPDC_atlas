@@ -1,0 +1,241 @@
+{
+ "year": 2015,
+ "source": "https://hpdc.sci.utah.edu/2015/program/",
+ "read": "2026-12-19",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Dean Hildebrand {Dean Hildebrand Dblpfgxdaai}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Through the Looking-Glass: From Performance Observation to Dynamic Adaptation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Systems, networks, and memory for high-end computing",
+   "chairs": [
+    "John R. Lange {John R. Lange Dblpgfxdhea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Turning Centralized Coherence and Distributed Critical-Section Execution on their Head: A New Approach for Scalable Distributed Shared Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Uni-Address Threads: Scalable Thread Management for RDMA-Based Work Stealing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Case for Transforming Parallel Runtimes Into Operating System Kernels",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Data analytics and I/O",
+   "chairs": [
+    "Kathryn Mohror {Kathryn Mohror Dblpafxhhc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CAST: Tiering Storage for Data Analytics in the Cloud",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HPC System Lifetime Story: Workload Characterization and Evolutionary Analyses on NERSC Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "In-Situ Bitmaps Generation and Efficient Data Analysis based on Bitmaps",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Performance and modeling",
+   "chairs": [
+    "Kenjiro Taura {Kenjiro Taura Dblpecxbhig}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automated Characterization of Parallel Application Communication Patterns",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cache Line Aware Optimizations for ccNUMA Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "XEMEM: Efficient Shared Memory for Composed Applications on Multi-OS/R Exascale Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transit: A Visual Analytical Model for Multithreaded Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DARE: High-Performance State Machine Replication on RDMA Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote (HPDC Achievement Award)",
+   "chairs": [
+    "Michela Taufer {Michela Taufer Dblpfcxeade}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "High Impact Computing: Computing for Science and the Science of Computing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Resource management and optimizations",
+   "chairs": [
+    "Naoya Maruyama {Naoya Maruyama Dblpjjxffcj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Practical Resource Management in Power-Constrained, High Performance Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing Grouped Aggregation in Geo-Distributed Streaming Analytics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "POW: System-wide Dynamic Reallocation of Limited Power in HPC",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Graphs and architectures",
+   "chairs": [
+    "Matei Ripeanu {Matei Ripeanu Dblpjdxce}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Achieving Performance Isolation with Lightweight Co-Kernels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerating Irregular Computations with Hardware Transactional Memory and Active Messages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding Graph Computation Behavior to Enable Robust Benchmarking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Iterative Graph Computation with Resource Aware Graph Parallel Abstractions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Cloud and resource management",
+   "chairs": [
+    "Ali R. Butt {Ali Raza Butt Dblpbxalirazabutt}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bidding for Highly Available Services with Low Price in Spot Instance Market",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Planning and Optimization in TORQUE Resource Manager",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cutting the Cost of Hosting Online Services Using Cloud Spot Markets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Declarative Optimization Engine for Resource Provisioning of Scientific Workflows in IaaS Clouds",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Accelerators and resilience",
+   "chairs": [
+    "Thilo Kielmann {Thilo Kielmann Dblpkxthilokielmann}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "HeteroDoop: A MapReduce Programming System for Accelerator Clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Monte Carlo Based Ray Tracing in CPU-GPU Heterogeneous Systems and Applications in Radiation Therapy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automated GPU Kernel Transformations in Large-Scale Production Stencil Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Numerical Soft Fault Model for Iterative Linear Solvers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lightweight Silent Data Corruption Detection Based on Runtime Data Analysis for HPC Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploring Failure Recovery for Stencil-based Applications at Extreme Scales",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpafxhhc": "05/772",
+  "Dblpbxalirazabutt": "b/AliRazaButt",
+  "Dblpecxbhig": "42/1786",
+  "Dblpfcxeade": "52/4034",
+  "Dblpfgxdaai": "56/3008",
+  "Dblpgfxdhea": "65/3740",
+  "Dblpjdxce": "93/24",
+  "Dblpjjxffcj": "99/5529",
+  "Dblpkxthilokielmann": "k/ThiloKielmann"
+ }
+}

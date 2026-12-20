@@ -1,0 +1,361 @@
+{
+ "year": 2005,
+ "source": "https://hpdc.sci.utah.edu/2005/program.html",
+ "read": "2026-12-19",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote I",
+   "chairs": [
+    "Andrew S. Grimshaw {Andrew S. Grimshaw Dblpgxandrewsgrimshaw}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Challenge of Complexity and Scale",
+     "authors": [
+      "Daniel A. Reed {Daniel A. Reed Dblpihxcbab}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session I: Grid Services",
+   "chairs": [
+    "Dennis Gannon {Dennis Gannon Dblpgxdennisgannon}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "State and events for Web services: a comparison of five WS-resource framework and WS-notification implementations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The impact of Web service integration on grid performance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Supporting application-tailored grid file system sessions with WSRF-based services",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Building self-adapting services using service-specific knowledge",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session II: Application Environments/Runtime",
+   "chairs": [
+    "Peter Steenkiste {Peter Steenkiste Dblpsxpetersteenkiste}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Increasing application performance in virtual environments through run-time inference and adaptation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enabling self-management of component-based high-performance scientific applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomic runtime manager for adaptive distributed applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session III: Data Management I",
+   "chairs": [
+    "Marty Humphrey {Marty Humphrey Dblphxmartyhumphrey}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Collective caching: application-aware client-side file caching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance analysis of a file catalog for the LHC computing grid",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cluster delegation: high-performance, fault-tolerant data sharing in NFS",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote II",
+   "chairs": [
+    "Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Current Innovations in Distributed Computing",
+     "authors": [
+      "Pratap Pattnaik"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session IV: Resource Management/Scheduling",
+   "chairs": [
+    "Peter A. Dinda {Peter A. Dinda Dblpjfxcaea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Design and implementation tradeoffs for wide-area resource discovery",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling strategies for mapping application workflows onto the grid",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A new metric for robustness with application to job scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Assessment and enhancement of meta-schedulers for multi-site job sharing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session V: Data Management II",
+   "chairs": [
+    "Ian T. Foster {Ian T. Foster Dblpfxiantfoster}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamic load balancing for distributed search",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interest-aware information dissemination in small-world communities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lerna: an active storage framework for flexible data access and management",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Special Session: Whole System Virtualization in HEC Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Whole System Virtualization in HEC Systems",
+     "authors": [
+      "Arthur B. Maccabe {Arthur B. Maccabe Dblpmxarthurbmaccabe} [moderator]",
+      "Ron Brightwell {Ron Brightwell Dblphixged}",
+      "Peter A. Dinda {Peter A. Dinda Dblpjfxcaea}",
+      "Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}",
+      "Jimi Xenidis {Jimi Xenidis Dblpbhxbfdh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session VI: Applications",
+   "chairs": [
+    "Wolfgang Gentzsch {Wolfgang Gentzsch Dblpfgxdah}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Generosity and gluttony in GEMS: grid enabled molecular simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Recording and using provenance in a protein compressibility experiment",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session VII: Security/Policy",
+   "chairs": [
+    "Matthew Wolf {Matthew Wolf Dblpbfxede}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "411 on scalable password service",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GWiQ-P: an efficient decentralized grid-wide quota enforcement protocol",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CODO: firewall traversal by cooperative on-demand opening",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A streaming validation model for SOAP digital signature",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session VIII: Middleware/System Services",
+   "chairs": [
+    "Andrew A. Chien {Andrew A. Chien Dblpcxaachien}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automatic dynamic run-time optical network reservations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive data block scheduling for parallel TCP streams",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Calana: a general-purpose agent-based grid scheduler",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Towards a workflow-aware distributed versioning file system for metacomputing systems",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "In-VIGO virtual networks and virtual application services: automated grid-enabling and deployment of applications",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "DHT overlay schemes for scalable p-range resource discovery",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "The resource oriented authorization manager (ROAM)",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "A model for cooperative federation of distributed clusters",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Calder: enabling grid access to data streams",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "HMPI - hybrid MPI",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Cost-based scheduling for data-intensive applications on global grids",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Design and evaluation of a new and effective fairness scheme for multicasting in Internet-scale distributed systems",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "A framework for efficient inconsistency detection in a grid and Internet-scale distributed environment",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Identity boxing: secure user-level containment for the grid",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Distributed streaming query planner in Calder system",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "GRIDL: high-performance and distributed interactive data language",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "A case study of instant workbench for InterProScan by Knoppix high throughput computing edition",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "The MarineGrid project in Ireland",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Genetic algorithm based automatic data partitioning scheme for HPF",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Techniques for tuning workflows in cluster environments",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "The University of Bristol grid, a production campus grid",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbfxede": "15/434",
+  "Dblpbhxbfdh": "17/1537",
+  "Dblpcxaachien": "c/AAChien",
+  "Dblpfgxdah": "56/307",
+  "Dblpfxiantfoster": "f/IanTFoster",
+  "Dblpgxandrewsgrimshaw": "g/AndrewSGrimshaw",
+  "Dblpgxdennisgannon": "g/DennisGannon",
+  "Dblphixged": "78/643",
+  "Dblphxmartyhumphrey": "h/MartyHumphrey",
+  "Dblpihxcbab": "87/2101",
+  "Dblpjfxcaea": "95/2040",
+  "Dblpmxarthurbmaccabe": "m/ArthurBMaccabe",
+  "Dblpsxkarstenschwan": "s/KarstenSchwan",
+  "Dblpsxpetersteenkiste": "s/PeterSteenkiste"
+ }
+}

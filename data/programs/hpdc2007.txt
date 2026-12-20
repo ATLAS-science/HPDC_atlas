@@ -3,24 +3,37 @@
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-19)
 # checked 2026-12-19 against OpenAlex and Crossref (the records of the IEEE and ACM proceedings): dblp lists every paper.
 # All papers of the proceedings, in the order of their first pages.
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://hpdc.sci.utah.edu/2007/program.htm (+ keynotes.html) (read 2026-12-19)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 20 papers of the proceedings placed in their sessions, 3 talks only in the programme, 18 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynote | 
+@keynote Keynote talk | Michael J. Franklin {Michael J. Franklin Dblpfxmjfranklin}
+@session Session 1: Networking | Martin Swany {Martin Swany Dblpeexdibb}
 Smartsockets: solving the connectivity problems in grid computing | Jason Maassen {Jason Maassen Dblpeixcbgf}; Henri E. Bal {Henri E. Bal Dblpbxhenriebal}
 A fast topology inference: a building block for network-aware parallel processing | Tatsuya Shirai {Tatsuya Shirai Dblpdhxgdda}; Hideo Saito {Hideo Saito Dblpbcxgcbhyc}; Kenjiro Taura {Kenjiro Taura Dblpecxbhig}
 Transparent network services via a virtual traffic layer for virtual machines | John R. Lange {John R. Lange Dblpgfxdhea}; Peter A. Dinda {Peter A. Dinda Dblpjfxcaea}
+@session Reliability and Fault Tolerance | Franck Cappello {Franck Cappello Dblpcxfranckcappello}
 Failure-aware checkpointing in fine-grained cycle sharing systems | Xiaojuan Ren {Xiaojuan Ren Dblpgaxdijh}; Rudolf Eigenmann {Rudolf Eigenmann Dblpexrudolfeigenmann}; Saurabh Bagchi {Saurabh Bagchi Dblpfhxjf}
 Using queue structures to improve job reliability | Thomas J. Hacker {Thomas J. Hacker Dblpicxfdcb}; Zdzislaw Meglicki {Zdzislaw Meglicki Dblpiaxggdi}
 Ridge: combining reliability and performance in open grid platforms | Krishnaveni Budati {Krishnaveni Budati Dblpfexbdij}; Jason D. Sonnek {Jason D. Sonnek Dblpccxfbci}; Abhishek Chandra {Abhishek Chandra Dblpjhxdgci}; Jon B. Weissman {Jon B. Weissman Dblpfcxeccf}
 Cooperative secondary authorization recycling | Qiang Wei {Qiang Wei Dblpfaxfbja}; Matei Ripeanu {Matei Ripeanu Dblpjdxce}; Konstantin Beznosov {Konstantin Beznosov Dblpehxgfbh}
+@session Load Balancing | Henri E. Bal {Henri E. Bal Dblpbxhenriebal}
 Charisma: orchestrating migratable parallel objects | Chao Huang {Chao Huang Dblpbixeaihycj}; Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}
 A statistical approach to risk mitigation in computational markets | Thomas Sandholm {Thomas Sandholm Dblpbixbgib}; Kevin Lai {Kevin Lai Dblpidxhbd}
+@session Keynote | 
+@keynote Keynote talk | Satoshi Matsuoka {Satoshi Matsuoka Dblpfhxeege}
+@session Scheduling | Michael J. Lewis {Michael J. Lewis Dblpbbxdcje}
 Feedback-directed thread scheduling with memory considerations | Fengguang Song {Fengguang Song Dblpjfxgjei}; Shirley Moore {Shirley Moore Dblpcbxeggb}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
 Precise and realistic utility functions for user-centric performance analysis of schedulers | Cynthia Bailey Lee {Cynthia Bailey Lee Dblpbfxbegc}; Allan Snavely {Allan Snavely Dblpffxbbde}
 A provisioning model and its comparison with best-effort for performance-cost optimization in grids | Gurmeet Singh {Gurmeet Singh Dblpedxdd}; Carl Kesselman {Carl Kesselman Dblpagxeehh}; Ewa Deelman {Ewa Deelman Dblpdxewadeelman}
 Data driven workflow planning in cluster management systems | Srinath Shankar {Srinath Shankar Dblpehxdafc}; David J. DeWitt {David J. DeWitt Dblpdxdjdewitt}
+@session Keynote | 
+@keynote Keynote talk | Urs Hölzle {Urs Hölzle Dblphxursholzle}
+@session Communication | 
 Partial content distribution on high performance networks | Eric Weigle {Eric Weigle Dblpedxcaie}; Andrew A. Chien {Andrew A. Chien Dblpcxaachien}
 ARRG: real-world gossiping | Niels Drost {Niels Drost Dblpfaxgeje}; Elth Ogston {Elth Ogston Dblpefxiih}; Rob van Nieuwpoort {Rob van Nieuwpoort Dblpnxrvnieuwpoort}; Henri E. Bal {Henri E. Bal Dblpbxhenriebal}
 MOB: zero-configuration high-throughput multicasting for grid applications | Mathijs den Burger {Mathijs den Burger Dblpbexgjae}; Thilo Kielmann {Thilo Kielmann Dblpkxthilokielmann}
 An efficient MPI_allgather for grids | Rakhi Gupta {Rakhi Gupta Dblpjhxeihb}; Sathish S. Vadhiyar {Sathish S. Vadhiyar Dblpvxsathishsvadhiyar}
+@session Scalability | Jon B. Weissman {Jon B. Weissman Dblpfcxeccf}
 High performance and scalable I/O virtualization via self-virtualized devices | Himanshu Raj {Himanshu Raj Dblpicxfchi}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
 Using content-addressable networks for load balancing in desktop grids | Jik-Soo Kim {Jik-Soo Kim Dblpbhxchcf}; Peter J. Keleher {Peter J. Keleher Dblpkxpeterjkeleher}; Michael A. Marsh {Michael A. Marsh Dblpiexdij}; Bobby Bhattacharjee {Bobby Bhattacharjee Dblpbxbobbybhattacharjee}; Alan Sussman {Alan Sussman Dblpsxalansussman}
 Direct-pNFS: scalable, transparent, and versatile access to parallel file systems | Dean Hildebrand {Dean Hildebrand Dblpfgxdaai}; Peter Honeyman {Peter Honeyman Dblphxpeterhoneyman}

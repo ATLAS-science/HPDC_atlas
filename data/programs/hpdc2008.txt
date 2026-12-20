@@ -3,30 +3,45 @@
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-19)
 # checked 2026-12-19 against OpenAlex and Crossref (the records of the IEEE and ACM proceedings): dblp lists every paper.
 # All papers of the proceedings, in the order of their first pages.
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://hpdc.sci.utah.edu/2008/program.html (read 2026-12-19)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 23 papers of the proceedings placed in their sessions, 4 talks only in the programme, 12 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynote | Jon B. Weissman {Jon B. Weissman Dblpfcxeccf}
+@keynote Clouds and ManyCore: The Revolution | Daniel A. Reed {Daniel A. Reed Dblpihxcbab}
+@session Fault Tolerance and Security | Thomas M. Stricker {Thomas Stricker Dblphcxcifj}
 FaTLease: scalable fault-tolerant lease negotiation with paxos | Felix Hupfeld {Felix Hupfeld Dblpdjxebij}; Björn Kolbeck {Björn Kolbeck Dblpdaxgdbj}; Jan Stender {Jan Stender Dblpafxficb}; Mikael Högqvist {Mikael Högqvist Dblpcixecbb}; Toni Cortes {Toni Cortes Dblpcxtonicortes}; Jonathan Martí {Jonathan Martí Dblpbdxddgg}; Jesus Malo {Jesus Malo Dblpdbxeiah}
 Securing stateful grid servers through virtual server rotation | Matthew Smith {Matthew Smith Dblpiixfiaiyb}; Christian Schridde {Christian Schridde Dblphaxfife}; Bernd Freisleben {Bernd Freisleben Dblpfxberndfreisleben}
 Performability modeling for scheduling and fault tolerance strategies for scientific workflows | Lavanya Ramakrishnan {Lavanya Ramakrishnan Dblpiaxbgja}; Daniel A. Reed {Daniel A. Reed Dblpihxcbab}
+@session Cloud Panel | 
+@panel Cloud panel | Geoffrey C. Fox {Geoffrey C. Fox Dblpfxgeoffreyfox} [moderator]; Randal E. Bryant {Randal E. Bryant Dblpbxrebryant}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Gregory F. Pfister {Gregory F. Pfister Dblpfjxebai}; Dennis Quan {Dennis Quan Dblpjfxidb}; Daniel A. Reed {Daniel A. Reed Dblpihxcbab}
+@session Data Intensive Computing | Renato J. O. Figueiredo {Renato J. O. Figueiredo Dblphdxcefa}
 Evaluating the usefulness of content addressable storage for high-performance data intensive applications | Partho Nath {Partho Nath Dblpahxbegi}; Bhuvan Urgaonkar {Bhuvan Urgaonkar Dblpgbxgeda}; Anand Sivasubramaniam {Anand Sivasubramaniam Dblphcxddfg}
-Toward automatic parallelization of spatial computation for computing clusters | Baoqiang Yan {Baoqiang Yan Dblpbgxeaef}; Philip J. Rhodes {Philip J. Rhodes Dblpdjxbcae}
+File grouping for scientific data management: lessons from experimenting with real traces | Shyamala Doraimani {Shyamala Doraimani Dblpbexedeg}; Adriana Iamnitchi {Adriana Iamnitchi Dblpddxfjbg}
 Eliminating the middleman: peer-to-peer dataflow | Adam Barker {Adam Barker Dblpcexbjfj}; Jon B. Weissman {Jon B. Weissman Dblpfcxeccf}; Jano I. van Hemert {Jano I. van Hemert Dblpagxdgad}
+@session Keynote | Manish Parashar {Manish Parashar Dblppxmanishparashar}
+@keynote Web-scale Computing: The Power of Infrastructure as a Service | Peter Vosshall {Peter Vosshall Dblpjhxhaah}
+@session Reservations, Leasing, and Scheduling | Matei Ripeanu {Matei Ripeanu Dblpjdxce}
 Scheduling mixed-parallel applications with advance reservations | Kento Aida {Kento Aida Dblphaxejbc}; Henri Casanova {Henri Casanova Dblpcfxggag}
 VARQ: virtual advance reservations for queues | Daniel Nurmi {Daniel Nurmi Dblpbexbeij}; Richard Wolski {Richard Wolski Dblpwxrichardwolski}; John Brevik {John Brevik Dblpijxefde}
 Combining batch execution and leasing using virtual machines | Borja Sotomayor {Borja Sotomayor Dblpsxborjasotomayor}; Kate Keahey {Katarzyna Keahey Dblpkxkatarzynakeahey}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}
 The performance of bags-of-tasks in large-scale distributed systems | Alexandru Iosup {Alexandru Iosup Dblpifxceij}; Omer Ozan Sonmez {Omer Ozan Sonmez Dblphjxfaif}; Shanny Anoep {Shanny Anoep Dblpjgxgfij}; Dick H. J. Epema {Dick H. J. Epema Dblpexdickhjepema}
-XenLoop: a transparent high performance inter-vm network loopback | Jian Wang {Jian Wang Dblpdjxeej}; Kwame-Lante Wright {Kwame-Lante Wright Dblpfexjhg}; Kartik Gopalan {Kartik Gopalan Dblpghxdjcd}
-Vpm tokens: virtual machine-aware power budgeting in datacenters | Ripal Nathuji {Ripal Nathuji Dblpejxccib}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
-Improving peer connectivity in wide-area overlays of virtual workstations | Arijit Ganguly {Arijit Ganguly Dblpdgxfbhf}; P. Oscar Boykin {P. Oscar Boykin Dblpibxgijd}; David Wolinsky {David Wolinsky Dblpbdxfich}; Renato J. O. Figueiredo {Renato J. O. Figueiredo Dblphdxcefa}
-The impact of paravirtualized memory hierarchy on linear algebra computational kernels and software | Lamia Youseff {Lamia Youseff Dblpaexggfi}; Keith Seymour {Keith Seymour Dblpgjxcijc}; Haihang You {Haihang You Dblpijxeeje}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}; Richard Wolski {Richard Wolski Dblpwxrichardwolski}
-File grouping for scientific data management: lessons from experimenting with real traces | Shyamala Doraimani {Shyamala Doraimani Dblpbexedeg}; Adriana Iamnitchi {Adriana Iamnitchi Dblpddxfjbg}
-StoreGPU: exploiting graphics processing units to accelerate distributed storage systems | Samer Al-Kiswany {Samer Al-Kiswany Dblpghxefga}; Abdullah Gharaibeh {Abdullah Gharaibeh Dblpgexgbfj}; Elizeu Santos-Neto {Elizeu Santos-Neto Dblpagxbicd}; George Yuan {George Yuan Dblphjxgiai}; Matei Ripeanu {Matei Ripeanu Dblpjdxce}
-Semantic-based distributed i/o with the paramedic framework | Pavan Balaji {Pavan Balaji Dblphaxcejb}; Wu-chun Feng {Wu-chun Feng Dblpicxgifd}; Heshan Lin {Heshan Lin Dblpjfxbeif}
-FARMER: a novel approach to file access correlation mining and evaluation reference model for optimizing peta-scale file system performance | Peng Xia {Peng Xia Dblpeexgjbeyb}; Dan Feng {Dan Feng Dblpeixfjdjyb}; Hong Jiang {Hong Jiang Dblpbgxdgdbyb}; Lei Tian {Lei Tian Dblpaexcacgyb}; Fang Wang {Fang Wang Dblpdfxfgcfyb}
-Harmony: an execution model and runtime for heterogeneous many core systems | Gregory F. Diamos {Gregory F. Diamos Dblpagxbhgh}; Sudhakar Yalamanchili {Sudhakar Yalamanchili Dblpbexfcda}
+@session Hot Topics | Douglas Thain {Douglas Thain Dblpidxbihb}
 Facilitating the deployment of ad-hoc virtual organizations with integrated social and overlay networks | Renato J. O. Figueiredo {Renato J. O. Figueiredo Dblphdxcefa}; P. Oscar Boykin {P. Oscar Boykin Dblpibxgijd}; Pierre St. Juste {Pierre St. Juste Dblphcxfdjg}; David Wolinsky {David Wolinsky Dblpbdxfich}
 Ontological framework for a free-form query based grid search engine | Chaitali Gupta {Chaitali Gupta Dblpbhxgbc}; Rajdeep Bhowmik {Rajdeep Bhowmik Dblpcdxedha}; Madhusudhan Govindaraju {Madhusudhan Govindaraju Dblpacxhadi}
 An unstructured peer-to-peer approach to aggregate node selection | Imran Rao {Imran Rao Dblphfxbagc}; Aaron Harwood {Aaron Harwood Dblpchxfhii}; Shanika Karunasekera {Shanika Karunasekera Dblpehxffie}
 enabling cross-layer optimizations in storage systems with custom metadata | Elizeu Santos-Neto {Elizeu Santos-Neto Dblpagxbicd}; Samer Al-Kiswany {Samer Al-Kiswany Dblpghxefga}; Nazareno Andrade {Nazareno Andrade Dblpbexbafe}; Sathish Gopalakrishnan {Sathish Gopalakrishnan Dblpgjxdcgj}; Matei Ripeanu {Matei Ripeanu Dblpjdxce}
+Harmony: an execution model and runtime for heterogeneous many core systems | Gregory F. Diamos {Gregory F. Diamos Dblpagxbhgh}; Sudhakar Yalamanchili {Sudhakar Yalamanchili Dblpbexfcda}
+@session Virtual Machines | Dick H. J. Epema {Dick H. J. Epema Dblpexdickhjepema}
+XenLoop: a transparent high performance inter-vm network loopback | Jian Wang {Jian Wang Dblpdjxeej}; Kwame-Lante Wright {Kwame-Lante Wright Dblpfexjhg}; Kartik Gopalan {Kartik Gopalan Dblpghxdjcd}
+Vpm tokens: virtual machine-aware power budgeting in datacenters | Ripal Nathuji {Ripal Nathuji Dblpejxccib}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+Improving peer connectivity in wide-area overlays of virtual workstations | Arijit Ganguly {Arijit Ganguly Dblpdgxfbhf}; P. Oscar Boykin {P. Oscar Boykin Dblpibxgijd}; David Wolinsky {David Wolinsky Dblpbdxfich}; Renato J. O. Figueiredo {Renato J. O. Figueiredo Dblphdxcefa}
+The impact of paravirtualized memory hierarchy on linear algebra computational kernels and software | Lamia Youseff {Lamia Youseff Dblpaexggfi}; Keith Seymour {Keith Seymour Dblpgjxcijc}; Haihang You {Haihang You Dblpijxeeje}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}; Richard Wolski {Richard Wolski Dblpwxrichardwolski}
+@session Keynote | Michael J. Lewis {Michael J. Lewis Dblpbbxdcje}
+@keynote Why Grids Have Failed to Cross the Chasm? | Andrew S. Grimshaw {Andrew S. Grimshaw Dblpgxandrewsgrimshaw}
+@session Storage and I/O | Allen B. Downey {Allen B. Downey Dblpgcxghdf}
+Toward automatic parallelization of spatial computation for computing clusters | Baoqiang Yan {Baoqiang Yan Dblpbgxeaef}; Philip J. Rhodes {Philip J. Rhodes Dblpdjxbcae}
+StoreGPU: exploiting graphics processing units to accelerate distributed storage systems | Samer Al-Kiswany {Samer Al-Kiswany Dblpghxefga}; Abdullah Gharaibeh {Abdullah Gharaibeh Dblpgexgbfj}; Elizeu Santos-Neto {Elizeu Santos-Neto Dblpagxbicd}; George Yuan {George Yuan Dblphjxgiai}; Matei Ripeanu {Matei Ripeanu Dblpjdxce}
+Semantic-based distributed i/o with the paramedic framework | Pavan Balaji {Pavan Balaji Dblphaxcejb}; Wu-chun Feng {Wu-chun Feng Dblpicxgifd}; Heshan Lin {Heshan Lin Dblpjfxbeif}
+FARMER: a novel approach to file access correlation mining and evaluation reference model for optimizing peta-scale file system performance | Peng Xia {Peng Xia Dblpeexgjbeyb}; Dan Feng {Dan Feng Dblpeixfjdjyb}; Hong Jiang {Hong Jiang Dblpbgxdgdbyb}; Lei Tian {Lei Tian Dblpaexcacgyb}; Fang Wang {Fang Wang Dblpdfxfgcfyb}
 @session Posters |
 Managing SLAs of heterogeneous workloads using dynamic application placement | David Carrera {David Carrera Dblpbdxgcja}; Malgorzata Steinder {Malgorzata Steinder Dblpcixjia}; Ian Whalley {Ian Whalley Dblpfgxcfge}; Jordi Torres {Jordi Torres Dblpjexghfb}; Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}
 DART: a substrate for high speed asynchronous data IO | Ciprian Docan {Ciprian Docan Dblpcgxeebb}; Manish Parashar {Manish Parashar Dblppxmanishparashar}; Scott Klasky {Scott Klasky Dblpedxbhfd}
