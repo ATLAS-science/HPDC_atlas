@@ -1,18 +1,18 @@
-edition,year,kind,title,people,session,programme
-1,2009,paper,Scaling up data intensive scientific applications to campus grids,Douglas Thain,,lsap2009.txt
-1,2009,paper,Modular data centers: how to design them?,Kashi Venkatesh Vishwanath; Albert Greenberg; Daniel A. Reed,,lsap2009.txt
-1,2009,paper,An experimental system for grid meta-broker evaluation,Yanbin Liu; Norman Bobroff; Liana Fong; Seetharami Seelam; David Villegas; S. Masoud Sadjadi; Ivan Rodero,,lsap2009.txt
-1,2009,paper,Using realistic simulation for performance analysis of mapreduce setups,Guanying Wang; Ali R. Butt; Prashant Pandey; Karan Gupta,,lsap2009.txt
-1,2009,paper,A unified format for traces of peer-to-peer systems,Boxun Zhang; Alexandru Iosup; Pawel Garbacki; Johan A. Pouwelse,,lsap2009.txt
-2,2010,paper,Netlag: a performance evaluation tool for massively multi-user networked applications,Alexander Ploss; Dominik Meiländer; Philipp Möllers; Frank Glinka; Sergei Gorlatch,,lsap2010.txt
-2,2010,paper,BTWorld: towards observing the global BitTorrent file-sharing network,Maciej Wojciechowski; Mihai Capota; Johan A. Pouwelse; Alexandru Iosup,,lsap2010.txt
-2,2010,paper,A hybrid Markov chain model for workload on parallel computers,Anne Krampe; Joachim Lepping; Wiebke Sieben,,lsap2010.txt
-2,2010,paper,LogGOPSim: simulating large-scale applications in the LogGOPS model,Torsten Hoefler; Timo Schneider; Andrew Lumsdaine,,lsap2010.txt
-2,2010,paper,Fast and scalable simulation of volunteer computing systems using SimGrid,Bruno Donassolo; Henri Casanova; Arnaud Legrand; Pedro Velho,,lsap2010.txt
-2,2010,keynote,Scaling up to Large (Really Large) Systems,Barton P. Miller,,lsap2010.txt
-3,2011,paper,Performance engineering: a must for petascale and beyond,Torsten Hoefler; Marc Snir,,lsap2011.txt
-3,2011,paper,Comparison of lock thrashing avoidance methods and its performance implications for lock design,Yan Cui; Yu Chen; Yuanchun Shi,,lsap2011.txt
-3,2011,paper,Making a case for distributed file systems at Exascale,Ioan Raicu; Ian T. Foster; Pete Beckman,,lsap2011.txt
-3,2011,paper,Visual analysis of I/O system behavior for high-end computing,Christopher Muelder; Carmen Sigovan; Kwan-Liu Ma; Jason Cope; Sam Lang; Kamil Iskra; Pete Beckman; Robert Ross,,lsap2011.txt
-3,2011,paper,Multi-scale analysis of large distributed computing systems,Lucas Mello Schnorr; Arnaud Legrand; Jean-Marc Vincent,,lsap2011.txt
-3,2011,paper,An analysis of social gaming networks in online and face to face bridge communities,Mihaela Balint; Vlad Posea; Alexandru Dimitriu; Alexandru Iosup,,lsap2011.txt
+edition,year,kind,title,people,session,track,programme
+1,2009,paper,Scaling up data intensive scientific applications to campus grids,Douglas Thain,,,lsap2009.txt
+1,2009,paper,Modular data centers: how to design them?,Kashi Venkatesh Vishwanath; Albert Greenberg; Daniel A. Reed,,,lsap2009.txt
+1,2009,paper,An experimental system for grid meta-broker evaluation,Yanbin Liu; Norman Bobroff; Liana Fong; Seetharami Seelam; David Villegas; S. Masoud Sadjadi; Ivan Rodero,,,lsap2009.txt
+1,2009,paper,Using realistic simulation for performance analysis of mapreduce setups,Guanying Wang; Ali R. Butt; Prashant Pandey; Karan Gupta,,,lsap2009.txt
+1,2009,paper,A unified format for traces of peer-to-peer systems,Boxun Zhang; Alexandru Iosup; Pawel Garbacki; Johan A. Pouwelse,,,lsap2009.txt
+2,2010,paper,Netlag: a performance evaluation tool for massively multi-user networked applications,Alexander Ploss; Dominik Meiländer; Philipp Möllers; Frank Glinka; Sergei Gorlatch,,,lsap2010.txt
+2,2010,paper,BTWorld: towards observing the global BitTorrent file-sharing network,Maciej Wojciechowski; Mihai Capota; Johan A. Pouwelse; Alexandru Iosup,,,lsap2010.txt
+2,2010,paper,A hybrid Markov chain model for workload on parallel computers,Anne Krampe; Joachim Lepping; Wiebke Sieben,,,lsap2010.txt
+2,2010,paper,LogGOPSim: simulating large-scale applications in the LogGOPS model,Torsten Hoefler; Timo Schneider; Andrew Lumsdaine,,,lsap2010.txt
+2,2010,paper,Fast and scalable simulation of volunteer computing systems using SimGrid,Bruno Donassolo; Henri Casanova; Arnaud Legrand; Pedro Velho,,,lsap2010.txt
+2,2010,keynote,Scaling up to Large (Really Large) Systems,Barton P. Miller,,,lsap2010.txt
+3,2011,paper,Performance engineering: a must for petascale and beyond,Torsten Hoefler; Marc Snir,,,lsap2011.txt
+3,2011,paper,Comparison of lock thrashing avoidance methods and its performance implications for lock design,Yan Cui; Yu Chen; Yuanchun Shi,,,lsap2011.txt
+3,2011,paper,Making a case for distributed file systems at Exascale,Ioan Raicu; Ian T. Foster; Pete Beckman,,,lsap2011.txt
+3,2011,paper,Visual analysis of I/O system behavior for high-end computing,Christopher Muelder; Carmen Sigovan; Kwan-Liu Ma; Jason Cope; Sam Lang; Kamil Iskra; Pete Beckman; Robert Ross,,,lsap2011.txt
+3,2011,paper,Multi-scale analysis of large distributed computing systems,Lucas Mello Schnorr; Arnaud Legrand; Jean-Marc Vincent,,,lsap2011.txt
+3,2011,paper,An analysis of social gaming networks in online and face to face bridge communities,Mihaela Balint; Vlad Posea; Alexandru Dimitriu; Alexandru Iosup,,,lsap2011.txt

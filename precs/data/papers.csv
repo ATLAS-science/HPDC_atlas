@@ -1,23 +1,23 @@
-edition,year,kind,title,people,session,programme
-1,2018,paper,MonEx: An Integrated Experiment Monitoring Framework Standing on Off-The-Shelf Components,Abdulqawi Saif; Alexandre Merlin; Lucas Nussbaum; Ye-Qiong Song,,precs2018.txt
-1,2018,paper,Improving Reproducibility of Distributed Computational Experiments,Quan Pham; Tanu Malik; Dai Hai Ton That; Andrew Youngdahl,,precs2018.txt
-1,2018,paper,Enabling the Verification of Computational Results: An Empirical Evaluation of Computational Reproducibility,Victoria Stodden; Matthew S. Krafczyk; Adhithya Bhaskar,,precs2018.txt
-1,2018,paper,Popper Pitfalls: Experiences Following a Reproducibility Convention,Michael A. Sevilla; Carlos Maltzahn,,precs2018.txt
-1,2018,paper,Software Provenance: Track the Reality Not the Virtual Machine,David Wilkinson; Luís Oliveira; Daniel Mossé; Bruce Childers,,precs2018.txt
-1,2018,paper,Supporting Long-term Reproducible Software Execution,Luís Oliveira; David Wilkinson; Daniel Mossé; Bruce Childers,,precs2018.txt
-2,2019,paper,Applicability Study of the PRIMAD Model to LIGO Gravitational Wave Search Workflows,Dylan Chapp; Danny Rorabaugh; Duncan A. Brown; Ewa Deelman; Karan Vahi; Von Welch; Michela Taufer,,precs2019.txt
-2,2019,paper,Provenance and Reproducibility in the Automation of a Standard Computational Neuroscience Pipeline,David Bruce Stockton; Astrid A. Prinz; Fidel Santamaría,,precs2019.txt
-2,2019,paper,Initial Thoughts on Cybersecurity And Reproducibility,Ewa Deelman; Victoria Stodden; Michela Taufer; Von Welch,,precs2019.txt
-2,2019,paper,Implementing Computational Reproducibility in the Whole Tale Environment,Kyle Chard; Niall Gaffney; Matthew B. Jones; Kacper Kowalik; Bertram Ludäscher; Jarek Nabrzyski; Victoria Stodden; Ian J. Taylor; Matthew J. Turk; Craig Willis,,precs2019.txt
-2,2019,paper,Scientific Tests and Continuous Integration Strategies to Enhance Reproducibility in the Scientific Software Context,Matthew S. Krafczyk; August Shi; Adhithya Bhaskar; Darko Marinov; Victoria Stodden,,precs2019.txt
-2,2019,paper,Reproducible Computer Network Experiments: A Case Study Using Popper,Andrea David; Mariette Souppe; Ivo Jimenez; Katia Obraczka; Sam Mansfield; Kerry Veenstra; Carlos Maltzahn,,precs2019.txt
-3,2020,keynote,Learning Networking by Reproducing Research Results,Lisa Yan,,precs2020.txt
-3,2020,paper,Stimulating Reproducible Software Artifacts,Luís Oliveira; David Wilkinson; Daniel Mossé; Bruce R. Childers,,precs2020.txt
-3,2020,paper,Beyond Open Data: A Model for Linking Digital Artifacts to Enable Reproducibility of Scientific Claims,Victoria Stodden,,precs2020.txt
-3,2020,paper,Advancing Computational Reproducibility in the Dataverse Data Repository Platform,Ana Trisovic; Philip Durbin; Tania Schlatter; Gustavo Durand; Sonia Barbosa; Danny Brooke; Mercè Crosas,,precs2020.txt
-3,2020,paper,MiDas: Containerizing Data-Intensive Applications with I/O Specialization,Chaitra Niddodi; Ashish Gehani; Tanu Malik; Jorge A. Navas; Sibin Mohan,,precs2020.txt
-3,2020,paper,Xanthus: Push-button Orchestration of Host Provenance Data Collection,Xueyuan Han; James Mickens; Ashish Gehani; Margo I. Seltzer; Thomas F. J.-M. Pasquier,,precs2020.txt
-5,2022,paper,Taking the Pulse on the Reproducibility of Computational Research,Vicky Rampin; Limor Peer,,precs2022.txt
-5,2022,paper,Expanding the Scope of Artifact Evaluation at HPC Conferences: Experience of SC21,Tanu Malik; Anjo Vahldiek-Oberwagner; Ivo Jimenez; Carlos Maltzahn,,precs2022.txt
-5,2022,paper,Reproducible Experiments for Internet Systems,Frank Cangialosi; Akshay Narayan,,precs2022.txt
-5,2022,paper,Managing Randomness to Enable Reproducible Machine Learning,Hana Ahmed; Jay Lofstead,,precs2022.txt
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,MonEx: An Integrated Experiment Monitoring Framework Standing on Off-The-Shelf Components,Abdulqawi Saif; Alexandre Merlin; Lucas Nussbaum; Ye-Qiong Song,,,precs2018.txt
+1,2018,paper,Improving Reproducibility of Distributed Computational Experiments,Quan Pham; Tanu Malik; Dai Hai Ton That; Andrew Youngdahl,,,precs2018.txt
+1,2018,paper,Enabling the Verification of Computational Results: An Empirical Evaluation of Computational Reproducibility,Victoria Stodden; Matthew S. Krafczyk; Adhithya Bhaskar,,,precs2018.txt
+1,2018,paper,Popper Pitfalls: Experiences Following a Reproducibility Convention,Michael A. Sevilla; Carlos Maltzahn,,,precs2018.txt
+1,2018,paper,Software Provenance: Track the Reality Not the Virtual Machine,David Wilkinson; Luís Oliveira; Daniel Mossé; Bruce Childers,,,precs2018.txt
+1,2018,paper,Supporting Long-term Reproducible Software Execution,Luís Oliveira; David Wilkinson; Daniel Mossé; Bruce Childers,,,precs2018.txt
+2,2019,paper,Applicability Study of the PRIMAD Model to LIGO Gravitational Wave Search Workflows,Dylan Chapp; Danny Rorabaugh; Duncan A. Brown; Ewa Deelman; Karan Vahi; Von Welch; Michela Taufer,,,precs2019.txt
+2,2019,paper,Provenance and Reproducibility in the Automation of a Standard Computational Neuroscience Pipeline,David Bruce Stockton; Astrid A. Prinz; Fidel Santamaría,,,precs2019.txt
+2,2019,paper,Initial Thoughts on Cybersecurity And Reproducibility,Ewa Deelman; Victoria Stodden; Michela Taufer; Von Welch,,,precs2019.txt
+2,2019,paper,Implementing Computational Reproducibility in the Whole Tale Environment,Kyle Chard; Niall Gaffney; Matthew B. Jones; Kacper Kowalik; Bertram Ludäscher; Jarek Nabrzyski; Victoria Stodden; Ian J. Taylor; Matthew J. Turk; Craig Willis,,,precs2019.txt
+2,2019,paper,Scientific Tests and Continuous Integration Strategies to Enhance Reproducibility in the Scientific Software Context,Matthew S. Krafczyk; August Shi; Adhithya Bhaskar; Darko Marinov; Victoria Stodden,,,precs2019.txt
+2,2019,paper,Reproducible Computer Network Experiments: A Case Study Using Popper,Andrea David; Mariette Souppe; Ivo Jimenez; Katia Obraczka; Sam Mansfield; Kerry Veenstra; Carlos Maltzahn,,,precs2019.txt
+3,2020,keynote,Learning Networking by Reproducing Research Results,Lisa Yan,,,precs2020.txt
+3,2020,paper,Stimulating Reproducible Software Artifacts,Luís Oliveira; David Wilkinson; Daniel Mossé; Bruce R. Childers,,,precs2020.txt
+3,2020,paper,Beyond Open Data: A Model for Linking Digital Artifacts to Enable Reproducibility of Scientific Claims,Victoria Stodden,,,precs2020.txt
+3,2020,paper,Advancing Computational Reproducibility in the Dataverse Data Repository Platform,Ana Trisovic; Philip Durbin; Tania Schlatter; Gustavo Durand; Sonia Barbosa; Danny Brooke; Mercè Crosas,,,precs2020.txt
+3,2020,paper,MiDas: Containerizing Data-Intensive Applications with I/O Specialization,Chaitra Niddodi; Ashish Gehani; Tanu Malik; Jorge A. Navas; Sibin Mohan,,,precs2020.txt
+3,2020,paper,Xanthus: Push-button Orchestration of Host Provenance Data Collection,Xueyuan Han; James Mickens; Ashish Gehani; Margo I. Seltzer; Thomas F. J.-M. Pasquier,,,precs2020.txt
+5,2022,paper,Taking the Pulse on the Reproducibility of Computational Research,Vicky Rampin; Limor Peer,,,precs2022.txt
+5,2022,paper,Expanding the Scope of Artifact Evaluation at HPC Conferences: Experience of SC21,Tanu Malik; Anjo Vahldiek-Oberwagner; Ivo Jimenez; Carlos Maltzahn,,,precs2022.txt
+5,2022,paper,Reproducible Experiments for Internet Systems,Frank Cangialosi; Akshay Narayan,,,precs2022.txt
+5,2022,paper,Managing Randomness to Enable Reproducible Machine Learning,Hana Ahmed; Jay Lofstead,,,precs2022.txt

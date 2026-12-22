@@ -1,13 +1,13 @@
-edition,year,kind,title,people,session,programme
-1,2023,paper,Towards Practical Machine Learning Frameworks for Performance Diagnostics in Supercomputers,Burak Aksar; Efe Sencan; Benjamin Schwaller; Vitus J. Leung; Jim Brandt; Brian Kulis; Manuel Egele; Ayse K. Coskun,,ai4sys2023.txt
-1,2023,paper,Streaming Machine Learning for Supporting Data Prefetching in Modern Data Storage Systems,Edson Ramiro Lucas Filho; Lun Yang; Kebo Fu; Herodotos Herodotou,,ai4sys2023.txt
-1,2023,paper,Anomaly Detection in Scientific Datasets using Sparse Representation,Aekyeung Moon; Minjun Kim; Jiaxi Chen; Seung Woo Son,,ai4sys2023.txt
-2,2024,paper,MPIrigen: MPI Code Generation through Domain-Specific Language Models,Nadav Schneider; Niranjan Hasabnis; Vy A. Vo; Tal Kadosh; Neva Krien; Mihai Capota; Guy Tamir; Theodore L. Willke; Nesreen Ahmed; Yuval Pinter; Timothy Mattson; Gal Oren,,ai4sys2024.txt
-2,2024,paper,ECO-LLM: LLM-based Edge Cloud Optimization,Kunal Rao; Giuseppe Coviello; Priscilla Benedetti; Ciro Giuseppe De Vita; Gennaro Mellone; Srimat Chakradhar,,ai4sys2024.txt
-2,2024,paper,Toward Using Representation Learning for Cloud Resource Usage Forecasting,Razine Moundir Ghorab; Thaleia Dimitra Doudali,,ai4sys2024.txt
-3,2025,paper,XPF: Agentic AI System for Business Workflow Automation,Kunal Rao; Giuseppe Coviello; Gennaro Mellone; Ciro Giuseppe De Vita; Srimat Chakradhar,,ai4sys2025.txt
-3,2025,paper,BanditWare: A Contextual Bandit-based Framework for Hardware Prediction,Tainã Coleman; Hena Ahmed; Ravi Shende; Ismael Pérez; Ilkay Altintas,,ai4sys2025.txt
-3,2025,paper,Can Large Language Models Predict Parallel Code Performance?,Gregory Bolet; Giorgis Georgakoudis; Harshitha Menon; Konstantinos Parasyris; Niranjan Hasabnis; Hayden Estes; Kirk W. Cameron; Gal Oren,,ai4sys2025.txt
-4,2026,paper,HAT-MPI: Hierarchical Auto Tuning of MPI Inter-Node Communication on InfiniBand Clusters,Sungjae Lee; Sam Tilford; Dhabaleswar K. Panda,,ai4sys2026.txt
-4,2026,keynote,Keynote,Gal Oren,,ai4sys2026.txt
-4,2026,invited,Invited talk,Kunal Rao,,ai4sys2026.txt
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Towards Practical Machine Learning Frameworks for Performance Diagnostics in Supercomputers,Burak Aksar; Efe Sencan; Benjamin Schwaller; Vitus J. Leung; Jim Brandt; Brian Kulis; Manuel Egele; Ayse K. Coskun,,,ai4sys2023.txt
+1,2023,paper,Streaming Machine Learning for Supporting Data Prefetching in Modern Data Storage Systems,Edson Ramiro Lucas Filho; Lun Yang; Kebo Fu; Herodotos Herodotou,,,ai4sys2023.txt
+1,2023,paper,Anomaly Detection in Scientific Datasets using Sparse Representation,Aekyeung Moon; Minjun Kim; Jiaxi Chen; Seung Woo Son,,,ai4sys2023.txt
+2,2024,paper,MPIrigen: MPI Code Generation through Domain-Specific Language Models,Nadav Schneider; Niranjan Hasabnis; Vy A. Vo; Tal Kadosh; Neva Krien; Mihai Capota; Guy Tamir; Theodore L. Willke; Nesreen Ahmed; Yuval Pinter; Timothy Mattson; Gal Oren,,,ai4sys2024.txt
+2,2024,paper,ECO-LLM: LLM-based Edge Cloud Optimization,Kunal Rao; Giuseppe Coviello; Priscilla Benedetti; Ciro Giuseppe De Vita; Gennaro Mellone; Srimat Chakradhar,,,ai4sys2024.txt
+2,2024,paper,Toward Using Representation Learning for Cloud Resource Usage Forecasting,Razine Moundir Ghorab; Thaleia Dimitra Doudali,,,ai4sys2024.txt
+3,2025,paper,XPF: Agentic AI System for Business Workflow Automation,Kunal Rao; Giuseppe Coviello; Gennaro Mellone; Ciro Giuseppe De Vita; Srimat Chakradhar,,,ai4sys2025.txt
+3,2025,paper,BanditWare: A Contextual Bandit-based Framework for Hardware Prediction,Tainã Coleman; Hena Ahmed; Ravi Shende; Ismael Pérez; Ilkay Altintas,,,ai4sys2025.txt
+3,2025,paper,Can Large Language Models Predict Parallel Code Performance?,Gregory Bolet; Giorgis Georgakoudis; Harshitha Menon; Konstantinos Parasyris; Niranjan Hasabnis; Hayden Estes; Kirk W. Cameron; Gal Oren,,,ai4sys2025.txt
+4,2026,paper,HAT-MPI: Hierarchical Auto Tuning of MPI Inter-Node Communication on InfiniBand Clusters,Sungjae Lee; Sam Tilford; Dhabaleswar K. Panda,,,ai4sys2026.txt
+4,2026,keynote,Keynote,Gal Oren,,,ai4sys2026.txt
+4,2026,invited,Invited talk,Kunal Rao,,,ai4sys2026.txt

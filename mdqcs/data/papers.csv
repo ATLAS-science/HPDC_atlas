@@ -1,6 +1,6 @@
-edition,year,kind,title,people,session,programme
-1,2010,paper,Optimal enterprise data architecture using publish and subscribe,Carlo Batini; Simone Grega; Andrea Maurino,,mdqcs2010.txt
-1,2010,paper,The development of QC standards for ARM data products,Krista Gaustad; Connor Flynn; Sherman Beus; Brian Ermold,,mdqcs2010.txt
-1,2010,paper,A quality screening service for remote sensing data,Christopher Lynnes; Edward Olsen; Peter Fox; Bruce Vollmer; Robert E. Wolfe; Shahin Samadi,,mdqcs2010.txt
-1,2010,paper,Monitoring data quality in Kepler,Aisa Na'im; Daniel Crawl; Maria Indrawan; Ilkay Altintas; Shulei Sun,,mdqcs2010.txt
-1,2010,paper,Towards long term data quality in a large scale biometrics experiment,Hoang Bui; Diane Wright; Clarence Helm; Rachel Witty; Patrick J. Flynn; Douglas Thain,,mdqcs2010.txt
+edition,year,kind,title,people,session,track,programme
+1,2010,paper,Optimal enterprise data architecture using publish and subscribe,Carlo Batini; Simone Grega; Andrea Maurino,,,mdqcs2010.txt
+1,2010,paper,The development of QC standards for ARM data products,Krista Gaustad; Connor Flynn; Sherman Beus; Brian Ermold,,,mdqcs2010.txt
+1,2010,paper,A quality screening service for remote sensing data,Christopher Lynnes; Edward Olsen; Peter Fox; Bruce Vollmer; Robert E. Wolfe; Shahin Samadi,,,mdqcs2010.txt
+1,2010,paper,Monitoring data quality in Kepler,Aisa Na'im; Daniel Crawl; Maria Indrawan; Ilkay Altintas; Shulei Sun,,,mdqcs2010.txt
+1,2010,paper,Towards long term data quality in a large scale biometrics experiment,Hoang Bui; Diane Wright; Clarence Helm; Rachel Witty; Patrick J. Flynn; Douglas Thain,,,mdqcs2010.txt

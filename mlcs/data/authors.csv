@@ -1,17 +1,17 @@
-person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:elisabeth-baseman-dblpbihxaiga,Elisabeth Baseman,,2,0,0,0,2018,2018,2018,3,2,high,one spelling of the name
-name:aaron-tuor-dblpbjfxibgb,Aaron Tuor,,1,0,0,0,2018,2018,2018,3,1,high,one spelling of the name
-name:alexandra-delucia-dblpchgxbdbj,Alexandra DeLucia,,1,0,0,0,2018,2018,2018,1,2,high,one spelling of the name
-name:andy-brown-dblpfcxcif,Andy Brown,,1,0,0,0,2018,2018,2018,3,1,high,one spelling of the name
-name:anjana-kar-dblpbhcxbjhe,Anjana Kar,,1,0,0,0,2018,2018,2018,5,0,high,one spelling of the name
-name:brian-hutchinson-dblpjfxcfch,Brian Hutchinson,,1,0,0,0,2018,2018,2018,3,1,high,one spelling of the name
-name:ed-hanna-dblpfdxhffd,Ed Hanna,,1,0,0,0,2018,2018,2018,5,0,high,one spelling of the name
-name:huiping-cao-dblpaexejc,Huiping Cao,,1,0,0,0,2018,2018,2018,2,2,high,one spelling of the name
-name:ian-goetting,Ian Goetting,,1,0,0,0,2018,2018,2018,2,2,high,one spelling of the name
-name:j-ray-scott-dblpibxffie,J. Ray Scott,,1,0,0,0,2018,2018,2018,5,0,high,one spelling of the name
-name:jason-sommerfield-dblpejxghjd,Jason Sommerfield,,1,0,0,0,2018,2018,2018,5,0,high,one spelling of the name
-name:nicole-nichols-dblpbjfxbbfd,Nicole Nichols,,1,0,0,0,2018,2018,2018,3,1,high,one spelling of the name
-name:paridhi-choudhary-dblpcbixgejb,Paridhi Choudhary,,1,0,0,0,2018,2018,2018,5,0,high,one spelling of the name
-name:raja-sooriamurthi-dblpabxdagg,Raja Sooriamurthi,,1,0,0,0,2018,2018,2018,5,0,high,one spelling of the name
-name:saurav-nanda-dblpfcxhjih,Saurav Nanda,,1,0,0,0,2018,2018,2018,1,3,high,one spelling of the name
-name:thomas-j-hacker-dblpicxfdcb,Thomas J. Hacker,,1,0,0,0,2018,2018,2018,1,3,high,one spelling of the name
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:elisabeth-baseman-dblpbihxaiga,Elisabeth Baseman,,2,0,0,0,0,0,0,2018,2018,2018,3,2,high,one spelling of the name
+name:aaron-tuor-dblpbjfxibgb,Aaron Tuor,,1,0,0,0,0,0,0,2018,2018,2018,3,1,high,one spelling of the name
+name:alexandra-delucia-dblpchgxbdbj,Alexandra DeLucia,,1,0,0,0,0,0,0,2018,2018,2018,1,2,high,one spelling of the name
+name:andy-brown-dblpfcxcif,Andy Brown,,1,0,0,0,0,0,0,2018,2018,2018,3,1,high,one spelling of the name
+name:anjana-kar-dblpbhcxbjhe,Anjana Kar,,1,0,0,0,0,0,0,2018,2018,2018,5,0,high,one spelling of the name
+name:brian-hutchinson-dblpjfxcfch,Brian Hutchinson,,1,0,0,0,0,0,0,2018,2018,2018,3,1,high,one spelling of the name
+name:ed-hanna-dblpfdxhffd,Ed Hanna,,1,0,0,0,0,0,0,2018,2018,2018,5,0,high,one spelling of the name
+name:huiping-cao-dblpaexejc,Huiping Cao,,1,0,0,0,0,0,0,2018,2018,2018,2,2,high,one spelling of the name
+name:ian-goetting,Ian Goetting,,1,0,0,0,0,0,0,2018,2018,2018,2,2,high,one spelling of the name
+name:j-ray-scott-dblpibxffie,J. Ray Scott,,1,0,0,0,0,0,0,2018,2018,2018,5,0,high,one spelling of the name
+name:jason-sommerfield-dblpejxghjd,Jason Sommerfield,,1,0,0,0,0,0,0,2018,2018,2018,5,0,high,one spelling of the name
+name:nicole-nichols-dblpbjfxbbfd,Nicole Nichols,,1,0,0,0,0,0,0,2018,2018,2018,3,1,high,one spelling of the name
+name:paridhi-choudhary-dblpcbixgejb,Paridhi Choudhary,,1,0,0,0,0,0,0,2018,2018,2018,5,0,high,one spelling of the name
+name:raja-sooriamurthi-dblpabxdagg,Raja Sooriamurthi,,1,0,0,0,0,0,0,2018,2018,2018,5,0,high,one spelling of the name
+name:saurav-nanda-dblpfcxhjih,Saurav Nanda,,1,0,0,0,0,0,0,2018,2018,2018,1,3,high,one spelling of the name
+name:thomas-j-hacker-dblpicxfdcb,Thomas J. Hacker,,1,0,0,0,0,0,0,2018,2018,2018,1,3,high,one spelling of the name

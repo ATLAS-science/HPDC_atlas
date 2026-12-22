@@ -1,31 +1,31 @@
-person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:madhusudhan-govindaraju-dblpacxhadi,Madhusudhan Govindaraju,,2,0,0,0,2007,2007,2007,4,1,high,one spelling of the name
-name:alan-j-bivens-dblpebxjbg,Alan J. Bivens,,1,0,0,0,2007,2007,2007,1,5,high,one spelling of the name
-name:andrew-l-wendelborn-dblpigxejhb,Andrew L. Wendelborn,,1,0,0,0,2007,2007,2007,2,2,high,one spelling of the name
-name:aneesh-aggarwal-dblphcxebic,Aneesh Aggarwal,,1,0,0,0,2007,2007,2007,3,1,high,one spelling of the name
-name:bret-hammond-dblpffxcbgd,Bret Hammond,,1,0,0,0,2007,2007,2007,7,0,high,one spelling of the name
-name:c-westneat-dblpbibxfaed,C. Westneat,,1,0,0,0,2007,2007,2007,7,0,high,one spelling of the name
-name:chaitali-gupta-dblpbhxgbc,Chaitali Gupta,,1,0,0,0,2007,2007,2007,3,1,high,one spelling of the name
-name:danilo-ardagna-dblpbdxbjjb,Danilo Ardagna,,1,0,0,0,2007,2007,2007,2,3,high,one spelling of the name
-name:dennis-gannon-dblpgxdennisgannon,Dennis Gannon,,1,0,0,0,2007,2007,2007,1,6,high,one spelling of the name
-name:donglai-zhang-dblpgfxfica,Donglai Zhang,,1,0,0,0,2007,2007,2007,2,2,high,one spelling of the name
-name:douglas-a-balog-dblpfexhdb,Douglas A. Balog,,1,0,0,0,2007,2007,2007,7,0,high,one spelling of the name
-name:gregory-g-pike-dblpcdxejie,Gregory G. Pike,,1,0,0,0,2007,2007,2007,7,0,high,one spelling of the name
-name:hermann-schloss-dblpcexgiae,Hermann Schloss,,1,0,0,0,2007,2007,2007,2,4,high,one spelling of the name
-name:ingo-scholtes-dblpsxingoscholtes,Ingo Scholtes,,1,0,0,0,2007,2007,2007,2,4,high,one spelling of the name
-name:jaakko-kangasharju-dblpbcxdjha,Jaakko Kangasharju,,1,0,0,0,2007,2007,2007,1,7,high,one spelling of the name
-name:jonatha-anselmi-dblpjixgajf,Jonatha Anselmi,,1,0,0,0,2007,2007,2007,2,3,high,one spelling of the name
-name:larry-l-simms-dblpbibxfaee,Larry L. Simms,,1,0,0,0,2007,2007,2007,7,0,high,one spelling of the name
-name:michael-r-head-dblpiexcgbf,Michael R. Head,,1,0,0,0,2007,2007,2007,1,1,high,one spelling of the name
-name:omer-f-rana-dblprxomerfrana,Omer F. Rana,,1,0,0,0,2007,2007,2007,1,8,high,one spelling of the name
-name:paolo-cremonesi-dblpadxdcdd,Paolo Cremonesi,,1,0,0,0,2007,2007,2007,2,3,high,one spelling of the name
-name:paul-d-coddington-dblpgjxfdge,Paul D. Coddington,,1,0,0,0,2007,2007,2007,2,2,high,one spelling of the name
-name:peter-sturm-dblpsxpetersturm,Peter Sturm,,1,0,0,0,2007,2007,2007,2,4,high,one spelling of the name
-name:rajdeep-bhowmik-dblpcdxedha,Rajdeep Bhowmik,,1,0,0,0,2007,2007,2007,3,1,high,one spelling of the name
-name:rui-zhang-dblpgaxcfdgydg,Rui Zhang,,1,0,0,0,2007,2007,2007,1,5,high,one spelling of the name
-name:sasu-tarkoma-dblpggxfgcj,Sasu Tarkoma,,1,0,0,0,2007,2007,2007,1,7,high,one spelling of the name
-name:scott-teige-dblpjexffei,Scott Teige,,1,0,0,0,2007,2007,2007,7,0,high,one spelling of the name
-name:simone-a-ludwig-dblplxsimonealudwig,Simone A. Ludwig,,1,0,0,0,2007,2007,2007,1,8,high,one spelling of the name
-name:stephen-c-simms-dblpijxdda,Stephen C. Simms,,1,0,0,0,2007,2007,2007,7,0,high,one spelling of the name
-name:wei-lu-dblpjixggbd,Wei Lu,,1,0,0,0,2007,2007,2007,1,6,high,one spelling of the name
-name:yu-ma-dblpidxejfa,Yu Ma,,1,0,0,0,2007,2007,2007,7,0,high,one spelling of the name
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:madhusudhan-govindaraju-dblpacxhadi,Madhusudhan Govindaraju,,2,0,0,0,0,0,0,2007,2007,2007,4,1,high,one spelling of the name
+name:alan-j-bivens-dblpebxjbg,Alan J. Bivens,,1,0,0,0,0,0,0,2007,2007,2007,1,5,high,one spelling of the name
+name:andrew-l-wendelborn-dblpigxejhb,Andrew L. Wendelborn,,1,0,0,0,0,0,0,2007,2007,2007,2,2,high,one spelling of the name
+name:aneesh-aggarwal-dblphcxebic,Aneesh Aggarwal,,1,0,0,0,0,0,0,2007,2007,2007,3,1,high,one spelling of the name
+name:bret-hammond-dblpffxcbgd,Bret Hammond,,1,0,0,0,0,0,0,2007,2007,2007,7,0,high,one spelling of the name
+name:c-westneat-dblpbibxfaed,C. Westneat,,1,0,0,0,0,0,0,2007,2007,2007,7,0,high,one spelling of the name
+name:chaitali-gupta-dblpbhxgbc,Chaitali Gupta,,1,0,0,0,0,0,0,2007,2007,2007,3,1,high,one spelling of the name
+name:danilo-ardagna-dblpbdxbjjb,Danilo Ardagna,,1,0,0,0,0,0,0,2007,2007,2007,2,3,high,one spelling of the name
+name:dennis-gannon-dblpgxdennisgannon,Dennis Gannon,,1,0,0,0,0,0,0,2007,2007,2007,1,6,high,one spelling of the name
+name:donglai-zhang-dblpgfxfica,Donglai Zhang,,1,0,0,0,0,0,0,2007,2007,2007,2,2,high,one spelling of the name
+name:douglas-a-balog-dblpfexhdb,Douglas A. Balog,,1,0,0,0,0,0,0,2007,2007,2007,7,0,high,one spelling of the name
+name:gregory-g-pike-dblpcdxejie,Gregory G. Pike,,1,0,0,0,0,0,0,2007,2007,2007,7,0,high,one spelling of the name
+name:hermann-schloss-dblpcexgiae,Hermann Schloss,,1,0,0,0,0,0,0,2007,2007,2007,2,4,high,one spelling of the name
+name:ingo-scholtes-dblpsxingoscholtes,Ingo Scholtes,,1,0,0,0,0,0,0,2007,2007,2007,2,4,high,one spelling of the name
+name:jaakko-kangasharju-dblpbcxdjha,Jaakko Kangasharju,,1,0,0,0,0,0,0,2007,2007,2007,1,7,high,one spelling of the name
+name:jonatha-anselmi-dblpjixgajf,Jonatha Anselmi,,1,0,0,0,0,0,0,2007,2007,2007,2,3,high,one spelling of the name
+name:larry-l-simms-dblpbibxfaee,Larry L. Simms,,1,0,0,0,0,0,0,2007,2007,2007,7,0,high,one spelling of the name
+name:michael-r-head-dblpiexcgbf,Michael R. Head,,1,0,0,0,0,0,0,2007,2007,2007,1,1,high,one spelling of the name
+name:omer-f-rana-dblprxomerfrana,Omer F. Rana,,1,0,0,0,0,0,0,2007,2007,2007,1,8,high,one spelling of the name
+name:paolo-cremonesi-dblpadxdcdd,Paolo Cremonesi,,1,0,0,0,0,0,0,2007,2007,2007,2,3,high,one spelling of the name
+name:paul-d-coddington-dblpgjxfdge,Paul D. Coddington,,1,0,0,0,0,0,0,2007,2007,2007,2,2,high,one spelling of the name
+name:peter-sturm-dblpsxpetersturm,Peter Sturm,,1,0,0,0,0,0,0,2007,2007,2007,2,4,high,one spelling of the name
+name:rajdeep-bhowmik-dblpcdxedha,Rajdeep Bhowmik,,1,0,0,0,0,0,0,2007,2007,2007,3,1,high,one spelling of the name
+name:rui-zhang-dblpgaxcfdgydg,Rui Zhang,,1,0,0,0,0,0,0,2007,2007,2007,1,5,high,one spelling of the name
+name:sasu-tarkoma-dblpggxfgcj,Sasu Tarkoma,,1,0,0,0,0,0,0,2007,2007,2007,1,7,high,one spelling of the name
+name:scott-teige-dblpjexffei,Scott Teige,,1,0,0,0,0,0,0,2007,2007,2007,7,0,high,one spelling of the name
+name:simone-a-ludwig-dblplxsimonealudwig,Simone A. Ludwig,,1,0,0,0,0,0,0,2007,2007,2007,1,8,high,one spelling of the name
+name:stephen-c-simms-dblpijxdda,Stephen C. Simms,,1,0,0,0,0,0,0,2007,2007,2007,7,0,high,one spelling of the name
+name:wei-lu-dblpjixggbd,Wei Lu,,1,0,0,0,0,0,0,2007,2007,2007,1,6,high,one spelling of the name
+name:yu-ma-dblpidxejfa,Yu Ma,,1,0,0,0,0,0,0,2007,2007,2007,7,0,high,one spelling of the name

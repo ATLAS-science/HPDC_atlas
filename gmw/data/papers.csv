@@ -1,8 +1,8 @@
-edition,year,kind,title,people,session,programme
-1,2007,paper,Recent evolutions of GridICE: a monitoring tool for grid systems,Cristina Aiftimiei; Sergio Andreozzi; Guido Cuscela; Giacinto Donvito; Vihang Dudhalkar; Sergio Fantinel; Enrico Fattibene; Giorgio Pietro Maggi; Giuseppe Misurelli; Giuseppe Antonio Pierro,,gmw2007.txt
-1,2007,paper,Global grid monitoring: the EGEE/WLCG case,Alexandre Nóbrega Duarte; Piotr Nyczyk; Antonio Retico; Domenico Vicinanza,,gmw2007.txt
-1,2007,paper,A uniform job monitoring service in multiple job universes,Miroslav Ruda; Ales Krenek; Milos Mulac; Jan Pospisil; Zdenek Sustr,,gmw2007.txt
-1,2007,paper,Grid infrastructure monitoring system based on Nagios,Emir Imamagic; Dobrisa Dobrenic,,gmw2007.txt
-1,2007,paper,User-level grid monitoring with Inca 2,Shava Smallen; Kate Ericson; Jim Hayes; Catherine Olschanowsky,,gmw2007.txt
-1,2007,paper,"Monitoring, accounting and automated decision support for the alice experiment based on the MonALISA framework",Catalin Cirstoiu; Costin Grigoras; Latchezar Betev; Alexandru Costan; Iosif Charles Legrand,,gmw2007.txt
-1,2007,paper,Experiment Dashboard: the monitoring system for the LHC experiments,Julia Andreeva; Benjamin Gaidioz; Juha Herrala; Gerhild G. Maier; Ricardo Rocha; Pablo Saiz,,gmw2007.txt
+edition,year,kind,title,people,session,track,programme
+1,2007,paper,Recent evolutions of GridICE: a monitoring tool for grid systems,Cristina Aiftimiei; Sergio Andreozzi; Guido Cuscela; Giacinto Donvito; Vihang Dudhalkar; Sergio Fantinel; Enrico Fattibene; Giorgio Pietro Maggi; Giuseppe Misurelli; Giuseppe Antonio Pierro,,,gmw2007.txt
+1,2007,paper,Global grid monitoring: the EGEE/WLCG case,Alexandre Nóbrega Duarte; Piotr Nyczyk; Antonio Retico; Domenico Vicinanza,,,gmw2007.txt
+1,2007,paper,A uniform job monitoring service in multiple job universes,Miroslav Ruda; Ales Krenek; Milos Mulac; Jan Pospisil; Zdenek Sustr,,,gmw2007.txt
+1,2007,paper,Grid infrastructure monitoring system based on Nagios,Emir Imamagic; Dobrisa Dobrenic,,,gmw2007.txt
+1,2007,paper,User-level grid monitoring with Inca 2,Shava Smallen; Kate Ericson; Jim Hayes; Catherine Olschanowsky,,,gmw2007.txt
+1,2007,paper,"Monitoring, accounting and automated decision support for the alice experiment based on the MonALISA framework",Catalin Cirstoiu; Costin Grigoras; Latchezar Betev; Alexandru Costan; Iosif Charles Legrand,,,gmw2007.txt
+1,2007,paper,Experiment Dashboard: the monitoring system for the LHC experiments,Julia Andreeva; Benjamin Gaidioz; Juha Herrala; Gerhild G. Maier; Ricardo Rocha; Pablo Saiz,,,gmw2007.txt

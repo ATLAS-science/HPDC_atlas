@@ -1,32 +1,32 @@
-edition,year,kind,title,people,session,programme
-2,2007,paper,Multiple co-existing grouping overlays,Ian J. Taylor,,upgradecn2007.txt
-2,2007,paper,A topology-aware hierarchical structured overlay network based on locality sensitive hashing scheme,Guangtao Xue; Yi Jiang; Jinyuan You; Minglu Li,,upgradecn2007.txt
-2,2007,paper,Efficient simulation of large-scale p2p networks: packet-level vs. flow-level simulations,Kolja Eger; Tobias Hoßfeld; Andreas Binzenhöfer; Gerald Kunzmann,,upgradecn2007.txt
-2,2007,paper,Data consistency in a p2p knowledge management platform,Carlo Mastroianni; Giuseppe Pirrò; Domenico Talia,,upgradecn2007.txt
-2,2007,paper,How CN and P2P technologies may help build next-generation grids,Guillaume Pierre,,upgradecn2007.txt
-2,2007,paper,An architecture for virtual organization (VO)-based effective peering of content delivery networks,Al-Mukaddim Khan Pathan; James Broberg; Kris Bubendorfer; Kyong Hoon Kim; Rajkumar Buyya,,upgradecn2007.txt
-2,2007,paper,Scheduling data-intensive bags of tasks in P2P grids with bittorrent-enabled data distribution,Cyril Briquet; Xavier Dalem; Sébastien Jodogne; Pierre-Arnoul de Marneffe,,upgradecn2007.txt
-2,2007,paper,Semantic extraction and adaptive delivery of multimedia contents for the cultural assets,Mario Cannataro; Lorenzo Gallucci; Adriana Pietramala; Pasquale Rullo; Pierangelo Veltri,,upgradecn2007.txt
-2,2007,paper,A grid-based infrastructure to support multimedia content distribution,Giovanni Novelli; Giuseppe Pappalardo; Corrado Santoro; Emiliano Tramontana,,upgradecn2007.txt
-2,2007,paper,Content-based mining for solving geoprocessing problems on grids,Gianluigi Folino; Agostino Forestiero; Giuseppe Papuzzo; Giandomenico Spezzano,,upgradecn2007.txt
-2,2007,paper,Towards an agent-based grid platform 1st episode: the meta-grid,Badr Jabari; Vincent Englebert; Jean-Pol Vigneron; El Mostafa Oualim,,upgradecn2007.txt
-2,2007,paper,Using grid computing based components in on demand environmental data delivery,Raffaele Montella; Giulio Giunta; Angelo Riccio,,upgradecn2007.txt
-3,2008,paper,Autonomics for grid systems and applications,Manish Parashar,,upgradecn2008.txt
-3,2008,paper,GRIDSAN: an available dynamic grid system for ad hoc networks,Manel Abdelkader; Mouna Skouri; Noureddine Boudriga,,upgradecn2008.txt
-3,2008,paper,A grid-based architecture for nearest neighbor based condensation of huge datasets,Fabrizio Angiulli; Gianluigi Folino,,upgradecn2008.txt
-3,2008,paper,A globus toolkit 4 based instrument service for environmental data acquisition and distribution,Raffaele Montella; Giuseppe Agrillo; Daniele Mastrangelo; Milena Menna,,upgradecn2008.txt
-3,2008,paper,A social framework for content distribution in mobile transient networks,Benjamín Molina; Salvatore F. Pileggi; Carlos Enrique Palau; Manuel Esteve,,upgradecn2008.txt
-3,2008,paper,A group-based content delivery network,Jaime Lloret; Miguel Garcia; Diana Bri; Juan R. Diaz,,upgradecn2008.txt
-3,2008,paper,Self-organized customized content delivery architecture for ambient assisted environments,Muaz A. Niazi,,upgradecn2008.txt
-3,2008,paper,A content distribution network deployment over WLANs for fire detection in rural environments,Jaime Lloret; Diana Bri; Miguel Garcia; Pedro V. Mauri,,upgradecn2008.txt
-3,2008,paper,Distributing and managing data on desktop grids with BitDew,Gilles Fedak; Haiwu He; Franck Cappello,,upgradecn2008.txt
-3,2008,paper,Advanced semantic search and retrieval in a collaborative peer-to-peer system,Giuseppe Pirrò; Massimo Ruffolo; Domenico Talia,,upgradecn2008.txt
-3,2008,paper,Synchronization of CDN-based collaborative playbacks,Giancarlo Fortino; Vittorio Leo; Wilma Russo,,upgradecn2008.txt
-4,2009,paper,The role of virtual organizations in grids: impacts and challenges,Michael Schiffers,,upgradecn2009.txt
-4,2009,paper,Distributed architectures for surrogate clustering in CDNs: a simulation-based analysis,Giancarlo Fortino; Alfredo Garro; Samuele Mascillaro; Wilma Russo; Marino Vaccaro,,upgradecn2009.txt
-4,2009,paper,Evaluating the utility of content delivery networks,Konstantinos Stamos; George Pallis; Athena Vakali; Marios D. Dikaiakos,,upgradecn2009.txt
-4,2009,paper,Automatic titling for international sporting events,Jesús Martínez Barbero; Eugenio Santos Menendez; Abraham Gutierrez Rodriguez,,upgradecn2009.txt
-4,2009,paper,Multicast congestion control for content distribution,Oscar Martínez Bonastre; Carlos Enrique Palau,,upgradecn2009.txt
-4,2009,paper,IPTV distribution network access system using WiMAX and WLAN technologies,Miguel Garcia; Jaime Lloret; Miguel Edo; Raquel Lacuesta Gilaberte,,upgradecn2009.txt
-4,2009,paper,Disaster recovery mechanism using widely distributed networking and secure metadata handling technology,Yoichiro Ueno; Noriharu Miyaho; Shuichi Suzuki,,upgradecn2009.txt
-4,2009,keynote,Next generation content networks: trends and challenges,Giancarlo Fortino; Carlo Mastroianni; Al-Mukaddim Khan Pathan; Athena Vakali,,upgradecn2009.txt
+edition,year,kind,title,people,session,track,programme
+2,2007,paper,Multiple co-existing grouping overlays,Ian J. Taylor,,,upgradecn2007.txt
+2,2007,paper,A topology-aware hierarchical structured overlay network based on locality sensitive hashing scheme,Guangtao Xue; Yi Jiang; Jinyuan You; Minglu Li,,,upgradecn2007.txt
+2,2007,paper,Efficient simulation of large-scale p2p networks: packet-level vs. flow-level simulations,Kolja Eger; Tobias Hoßfeld; Andreas Binzenhöfer; Gerald Kunzmann,,,upgradecn2007.txt
+2,2007,paper,Data consistency in a p2p knowledge management platform,Carlo Mastroianni; Giuseppe Pirrò; Domenico Talia,,,upgradecn2007.txt
+2,2007,paper,How CN and P2P technologies may help build next-generation grids,Guillaume Pierre,,,upgradecn2007.txt
+2,2007,paper,An architecture for virtual organization (VO)-based effective peering of content delivery networks,Al-Mukaddim Khan Pathan; James Broberg; Kris Bubendorfer; Kyong Hoon Kim; Rajkumar Buyya,,,upgradecn2007.txt
+2,2007,paper,Scheduling data-intensive bags of tasks in P2P grids with bittorrent-enabled data distribution,Cyril Briquet; Xavier Dalem; Sébastien Jodogne; Pierre-Arnoul de Marneffe,,,upgradecn2007.txt
+2,2007,paper,Semantic extraction and adaptive delivery of multimedia contents for the cultural assets,Mario Cannataro; Lorenzo Gallucci; Adriana Pietramala; Pasquale Rullo; Pierangelo Veltri,,,upgradecn2007.txt
+2,2007,paper,A grid-based infrastructure to support multimedia content distribution,Giovanni Novelli; Giuseppe Pappalardo; Corrado Santoro; Emiliano Tramontana,,,upgradecn2007.txt
+2,2007,paper,Content-based mining for solving geoprocessing problems on grids,Gianluigi Folino; Agostino Forestiero; Giuseppe Papuzzo; Giandomenico Spezzano,,,upgradecn2007.txt
+2,2007,paper,Towards an agent-based grid platform 1st episode: the meta-grid,Badr Jabari; Vincent Englebert; Jean-Pol Vigneron; El Mostafa Oualim,,,upgradecn2007.txt
+2,2007,paper,Using grid computing based components in on demand environmental data delivery,Raffaele Montella; Giulio Giunta; Angelo Riccio,,,upgradecn2007.txt
+3,2008,paper,Autonomics for grid systems and applications,Manish Parashar,,,upgradecn2008.txt
+3,2008,paper,GRIDSAN: an available dynamic grid system for ad hoc networks,Manel Abdelkader; Mouna Skouri; Noureddine Boudriga,,,upgradecn2008.txt
+3,2008,paper,A grid-based architecture for nearest neighbor based condensation of huge datasets,Fabrizio Angiulli; Gianluigi Folino,,,upgradecn2008.txt
+3,2008,paper,A globus toolkit 4 based instrument service for environmental data acquisition and distribution,Raffaele Montella; Giuseppe Agrillo; Daniele Mastrangelo; Milena Menna,,,upgradecn2008.txt
+3,2008,paper,A social framework for content distribution in mobile transient networks,Benjamín Molina; Salvatore F. Pileggi; Carlos Enrique Palau; Manuel Esteve,,,upgradecn2008.txt
+3,2008,paper,A group-based content delivery network,Jaime Lloret; Miguel Garcia; Diana Bri; Juan R. Diaz,,,upgradecn2008.txt
+3,2008,paper,Self-organized customized content delivery architecture for ambient assisted environments,Muaz A. Niazi,,,upgradecn2008.txt
+3,2008,paper,A content distribution network deployment over WLANs for fire detection in rural environments,Jaime Lloret; Diana Bri; Miguel Garcia; Pedro V. Mauri,,,upgradecn2008.txt
+3,2008,paper,Distributing and managing data on desktop grids with BitDew,Gilles Fedak; Haiwu He; Franck Cappello,,,upgradecn2008.txt
+3,2008,paper,Advanced semantic search and retrieval in a collaborative peer-to-peer system,Giuseppe Pirrò; Massimo Ruffolo; Domenico Talia,,,upgradecn2008.txt
+3,2008,paper,Synchronization of CDN-based collaborative playbacks,Giancarlo Fortino; Vittorio Leo; Wilma Russo,,,upgradecn2008.txt
+4,2009,paper,The role of virtual organizations in grids: impacts and challenges,Michael Schiffers,,,upgradecn2009.txt
+4,2009,paper,Distributed architectures for surrogate clustering in CDNs: a simulation-based analysis,Giancarlo Fortino; Alfredo Garro; Samuele Mascillaro; Wilma Russo; Marino Vaccaro,,,upgradecn2009.txt
+4,2009,paper,Evaluating the utility of content delivery networks,Konstantinos Stamos; George Pallis; Athena Vakali; Marios D. Dikaiakos,,,upgradecn2009.txt
+4,2009,paper,Automatic titling for international sporting events,Jesús Martínez Barbero; Eugenio Santos Menendez; Abraham Gutierrez Rodriguez,,,upgradecn2009.txt
+4,2009,paper,Multicast congestion control for content distribution,Oscar Martínez Bonastre; Carlos Enrique Palau,,,upgradecn2009.txt
+4,2009,paper,IPTV distribution network access system using WiMAX and WLAN technologies,Miguel Garcia; Jaime Lloret; Miguel Edo; Raquel Lacuesta Gilaberte,,,upgradecn2009.txt
+4,2009,paper,Disaster recovery mechanism using widely distributed networking and secure metadata handling technology,Yoichiro Ueno; Noriharu Miyaho; Shuichi Suzuki,,,upgradecn2009.txt
+4,2009,keynote,Next generation content networks: trends and challenges,Giancarlo Fortino; Carlo Mastroianni; Al-Mukaddim Khan Pathan; Athena Vakali,,,upgradecn2009.txt
