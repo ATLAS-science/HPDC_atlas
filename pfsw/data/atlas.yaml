@@ -5,8 +5,8 @@ id: pfsw
 short: "PFSW"
 name: "International Workshop on Programmable File Systems"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/HPDC_atlas
-site: https://zebozebo702.github.io/HPDC_atlas/pfsw/
+repo: https://github.com/ATLAS-science/HPDC_atlas
+site: https://atlas-science.github.io/HPDC_atlas/pfsw/
 intro: >-
   Every circle is a person who gave a paper or a talk at PFSW, the International Workshop on Programmable File Systems:
   a one-time workshop on file systems that can be programmed.

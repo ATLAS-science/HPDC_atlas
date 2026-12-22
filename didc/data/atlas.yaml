@@ -5,8 +5,8 @@ id: didc
 short: "DIDC (DADC)"
 name: "International Workshop on Data-Intensive Distributed Computing (Data-Aware Distributed Computing until 2009)"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/HPDC_atlas
-site: https://zebozebo702.github.io/HPDC_atlas/didc/
+repo: https://github.com/ATLAS-science/HPDC_atlas
+site: https://atlas-science.github.io/HPDC_atlas/didc/
 intro: >-
   Every circle is a person who gave a paper or a talk at DIDC, the International Workshop on Data-Intensive Distributed Computing:
   a workshop on moving, storing and processing very large amounts of data on distributed systems. It began in 2008 as DADC, the Workshop on Data-Aware Distributed Computing, and kept its count under the new name (DIDC 2010 was the third).

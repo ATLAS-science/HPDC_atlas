@@ -5,8 +5,8 @@ id: flexscience
 short: "FlexScience (ScienceCloud)"
 name: "Workshop on AI and Scientific Computing at Scale using Flexible Computing Infrastructures (Workshop on Scientific Cloud Computing until 2020)"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/HPDC_atlas
-site: https://zebozebo702.github.io/HPDC_atlas/flexscience/
+repo: https://github.com/ATLAS-science/HPDC_atlas
+site: https://atlas-science.github.io/HPDC_atlas/flexscience/
 intro: >-
   Every circle is a person who gave a paper or a talk at FlexScience, the Workshop on AI and Scientific Computing at Scale using Flexible Computing Infrastructures:
   a workshop on doing science (and now AI) with clouds and other flexible computing infrastructures. It began in 2010 as ScienceCloud, the Workshop on Scientific Cloud Computing, and was renamed FlexScience in 2022, keeping its count (FlexScience 2022 was the 12th; there was no workshop in 2020).

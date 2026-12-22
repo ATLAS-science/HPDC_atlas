@@ -5,8 +5,8 @@ id: permavost
 short: "PERMAVOST"
 name: "Workshop on Performance EngineeRing, Modelling, Analysis, and VisualizatiOn STrategy"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/HPDC_atlas
-site: https://zebozebo702.github.io/HPDC_atlas/permavost/
+repo: https://github.com/ATLAS-science/HPDC_atlas
+site: https://atlas-science.github.io/HPDC_atlas/permavost/
 intro: >-
   Every circle is a person who gave a paper or a talk at PERMAVOST, the Workshop on Performance EngineeRing, Modelling, Analysis, and VisualizatiOn STrategy:
   a workshop on measuring, modelling, analysing and showing the performance of computer systems.

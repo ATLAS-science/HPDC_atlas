@@ -5,8 +5,8 @@ id: threedapas
 short: "3DAPAS"
 name: "Workshop on Dynamic Distributed Data-Intensive Applications, Programming Abstractions, and Systems"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/HPDC_atlas
-site: https://zebozebo702.github.io/HPDC_atlas/threedapas/
+repo: https://github.com/ATLAS-science/HPDC_atlas
+site: https://atlas-science.github.io/HPDC_atlas/threedapas/
 intro: >-
   Every circle is a person who gave a paper or a talk at 3DAPAS, the Workshop on Dynamic Distributed Data-Intensive Applications, Programming Abstractions, and Systems:
   a one-time workshop on programs that handle large, changing data spread over many computers.

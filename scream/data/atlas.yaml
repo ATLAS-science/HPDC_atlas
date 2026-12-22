@@ -5,8 +5,8 @@ id: scream
 short: "SCREAM"
 name: "Workshop on The Science of Cyberinfrastructure: Research, Experience, Applications and Models"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/HPDC_atlas
-site: https://zebozebo702.github.io/HPDC_atlas/scream/
+repo: https://github.com/ATLAS-science/HPDC_atlas
+site: https://atlas-science.github.io/HPDC_atlas/scream/
 intro: >-
   Every circle is a person who gave a paper or a talk at SCREAM, the Workshop on The Science of Cyberinfrastructure: Research, Experience, Applications and Models:
   a workshop on the science of cyberinfrastructure: research, experience, applications and models.
