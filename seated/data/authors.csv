@@ -1,12 +1,12 @@
-person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:emanuele-petriglia-dblpebexdhic,Emanuele Petriglia,,2,0,0,0,2024,2024,2024,6,0,high,one spelling of the name
-name:federica-filippini-dblpcigxhhef,Federica Filippini,,2,0,0,0,2024,2024,2024,6,0,high,one spelling of the name
-name:marco-savi-dblpbegxibeb,Marco Savi,,2,0,0,0,2024,2024,2024,6,0,high,one spelling of the name
-name:michele-ciavotta-dblpcgxdhai,Michele Ciavotta,,2,0,0,0,2024,2024,2024,6,0,high,one spelling of the name
-name:antonio-virdis-dblpbfaxiidc,Antonio Virdis,,1,0,0,0,2024,2024,2024,3,1,high,one spelling of the name
-name:carlo-puliafito-dblpcabxibcg,Carlo Puliafito,,1,0,0,0,2024,2024,2024,3,1,high,one spelling of the name
-name:enzo-mingozzi-dblpafxbedd,Enzo Mingozzi,,1,0,0,0,2024,2024,2024,3,1,high,one spelling of the name
-name:giacomo-pracucci-dblpecixcfee,Giacomo Pracucci,,1,0,0,0,2024,2024,2024,4,0,high,one spelling of the name
-name:leonardo-poggiani-dblpecixcfef,Leonardo Poggiani,,1,0,0,0,2024,2024,2024,3,1,high,one spelling of the name
-name:luca-cavenaghi-dblpdhixbcgd,Luca Cavenaghi,,1,0,0,0,2024,2024,2024,5,0,high,one spelling of the name
-name:nicolas-calmi-dblpdjixdegd,Nicolas Calmi,,1,0,0,0,2024,2024,2024,5,0,high,one spelling of the name
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:emanuele-petriglia-dblpebexdhic,Emanuele Petriglia,,2,0,0,0,0,0,0,2024,2024,2024,6,0,high,one spelling of the name
+name:federica-filippini-dblpcigxhhef,Federica Filippini,,2,0,0,0,0,0,0,2024,2024,2024,6,0,high,one spelling of the name
+name:marco-savi-dblpbegxibeb,Marco Savi,,2,0,0,0,0,0,0,2024,2024,2024,6,0,high,one spelling of the name
+name:michele-ciavotta-dblpcgxdhai,Michele Ciavotta,,2,0,0,0,0,0,0,2024,2024,2024,6,0,high,one spelling of the name
+name:antonio-virdis-dblpbfaxiidc,Antonio Virdis,,1,0,0,0,0,0,0,2024,2024,2024,3,1,high,one spelling of the name
+name:carlo-puliafito-dblpcabxibcg,Carlo Puliafito,,1,0,0,0,0,0,0,2024,2024,2024,3,1,high,one spelling of the name
+name:enzo-mingozzi-dblpafxbedd,Enzo Mingozzi,,1,0,0,0,0,0,0,2024,2024,2024,3,1,high,one spelling of the name
+name:giacomo-pracucci-dblpecixcfee,Giacomo Pracucci,,1,0,0,0,0,0,0,2024,2024,2024,4,0,high,one spelling of the name
+name:leonardo-poggiani-dblpecixcfef,Leonardo Poggiani,,1,0,0,0,0,0,0,2024,2024,2024,3,1,high,one spelling of the name
+name:luca-cavenaghi-dblpdhixbcgd,Luca Cavenaghi,,1,0,0,0,0,0,0,2024,2024,2024,5,0,high,one spelling of the name
+name:nicolas-calmi-dblpdjixdegd,Nicolas Calmi,,1,0,0,0,0,0,0,2024,2024,2024,5,0,high,one spelling of the name

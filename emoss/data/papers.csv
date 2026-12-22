@@ -1,6 +1,6 @@
-edition,year,kind,title,people,session,programme
-1,2022,invited,Ephemeral Data Access Environments in the IO-SEA Project,Philippe Couvée,,emoss2022.txt
-1,2022,paper,Hierarchical Storage from NVMe to Tapes,Thomas Leibovici,,emoss2022.txt
-1,2022,invited,Tiered Storage: A Story of MarFS at LANL,Dave Bonnie,,emoss2022.txt
-1,2022,invited,"One Big Happy Family: Sharing the S3 Layer between Ceph, CORTX, and DAOS",Andriy Tkachuk; Zuhair AlSader,,emoss2022.txt
-1,2022,invited,Why a Data Plane Architecture is Critical for Optimizing Next-Generation Workloads,Shimon Ben David,,emoss2022.txt
+edition,year,kind,title,people,session,track,programme
+1,2022,invited,Ephemeral Data Access Environments in the IO-SEA Project,Philippe Couvée,,,emoss2022.txt
+1,2022,paper,Hierarchical Storage from NVMe to Tapes,Thomas Leibovici,,,emoss2022.txt
+1,2022,invited,Tiered Storage: A Story of MarFS at LANL,Dave Bonnie,,,emoss2022.txt
+1,2022,invited,"One Big Happy Family: Sharing the S3 Layer between Ceph, CORTX, and DAOS",Andriy Tkachuk; Zuhair AlSader,,,emoss2022.txt
+1,2022,invited,Why a Data Plane Architecture is Critical for Optimizing Next-Generation Workloads,Shimon Ben David,,,emoss2022.txt

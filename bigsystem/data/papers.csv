@@ -1,13 +1,13 @@
-edition,year,kind,title,people,session,programme
-1,2014,paper,Syndicate: virtual cloud storage through provider composition,Jude C. Nelson; Larry L. Peterson,,bigsystem2014.txt
-1,2014,paper,Software defined federated cyber-infrastructure for science and engineering,Javier Diaz Montes; Moustafa AbdelBaky; Mengsong Zou; Manish Parashar,,bigsystem2014.txt
-1,2014,paper,GatorCloud: a fine-grained and dynamic resourcesharing architecture for multiple cloud services,Ze Yu; Min Li; Yang Liu; Xiaolin Li,,bigsystem2014.txt
-1,2014,paper,Accessing multiple clouds with cloudmesh,Gregor von Laszewski; Fugang Wang; Hyungro Lee; Heng Chen; Geoffrey Charles Fox,,bigsystem2014.txt
-1,2014,paper,Turning the tortoise to the hare: an alternative perspective on event handling in SDN,Soheil Hassas Yeganeh; Yashar Ganjali,,bigsystem2014.txt
-1,2014,paper,Proposed metrics on ecosystem health,John Yates Monteith; John D. McGregor; John E. Ingram,,bigsystem2014.txt
-2,2015,keynote,Feeding the Beast: Getting Data into Big Systems,Brent C. Gorda,,bigsystem2015.txt
-2,2015,paper,Continuous Delivery of Composite Solutions: A Case for Collaborative Software Defined PaaS Environments,Paula Austel; Han Chen; Thomas A. Mikalsen; Isabelle Rouvellou; Upendra Sharma; Ignacio Silva-Lepe; Revathi Subramanian,,bigsystem2015.txt
-2,2015,paper,A Framework for Realizing Software-Defined Federations for Scientific Workflows,Moustafa AbdelBaky; Javier Diaz Montes; Mengsong Zou; Manish Parashar,,bigsystem2015.txt
-2,2015,paper,Redefining Data Locality for Cross-Data Center Storage,Kwangsung Oh; Ajaykrishna Raghavan; Abhishek Chandra; Jon B. Weissman,,bigsystem2015.txt
-2,2015,paper,XoS: An Extensible Cloud Operating System,Larry L. Peterson; Scott Baker; Marc De Leenheer; Andy C. Bavier; Sapan Bhatia; Mike Wawrzoniak; Jude C. Nelson; John H. Hartman,,bigsystem2015.txt
-2,2015,paper,Virtual Fabric-based Approach for Virtual Data Center Network,Khalil Blaiech; Omar Cherkaoui,,bigsystem2015.txt
+edition,year,kind,title,people,session,track,programme
+1,2014,paper,Syndicate: virtual cloud storage through provider composition,Jude C. Nelson; Larry L. Peterson,,,bigsystem2014.txt
+1,2014,paper,Software defined federated cyber-infrastructure for science and engineering,Javier Diaz Montes; Moustafa AbdelBaky; Mengsong Zou; Manish Parashar,,,bigsystem2014.txt
+1,2014,paper,GatorCloud: a fine-grained and dynamic resourcesharing architecture for multiple cloud services,Ze Yu; Min Li; Yang Liu; Xiaolin Li,,,bigsystem2014.txt
+1,2014,paper,Accessing multiple clouds with cloudmesh,Gregor von Laszewski; Fugang Wang; Hyungro Lee; Heng Chen; Geoffrey Charles Fox,,,bigsystem2014.txt
+1,2014,paper,Turning the tortoise to the hare: an alternative perspective on event handling in SDN,Soheil Hassas Yeganeh; Yashar Ganjali,,,bigsystem2014.txt
+1,2014,paper,Proposed metrics on ecosystem health,John Yates Monteith; John D. McGregor; John E. Ingram,,,bigsystem2014.txt
+2,2015,keynote,Feeding the Beast: Getting Data into Big Systems,Brent C. Gorda,,,bigsystem2015.txt
+2,2015,paper,Continuous Delivery of Composite Solutions: A Case for Collaborative Software Defined PaaS Environments,Paula Austel; Han Chen; Thomas A. Mikalsen; Isabelle Rouvellou; Upendra Sharma; Ignacio Silva-Lepe; Revathi Subramanian,,,bigsystem2015.txt
+2,2015,paper,A Framework for Realizing Software-Defined Federations for Scientific Workflows,Moustafa AbdelBaky; Javier Diaz Montes; Mengsong Zou; Manish Parashar,,,bigsystem2015.txt
+2,2015,paper,Redefining Data Locality for Cross-Data Center Storage,Kwangsung Oh; Ajaykrishna Raghavan; Abhishek Chandra; Jon B. Weissman,,,bigsystem2015.txt
+2,2015,paper,XoS: An Extensible Cloud Operating System,Larry L. Peterson; Scott Baker; Marc De Leenheer; Andy C. Bavier; Sapan Bhatia; Mike Wawrzoniak; Jude C. Nelson; John H. Hartman,,,bigsystem2015.txt
+2,2015,paper,Virtual Fabric-based Approach for Virtual Data Center Network,Khalil Blaiech; Omar Cherkaoui,,,bigsystem2015.txt

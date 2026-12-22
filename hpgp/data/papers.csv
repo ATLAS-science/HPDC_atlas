@@ -1,9 +1,9 @@
-edition,year,kind,title,people,session,programme
-1,2016,paper,A Comparative Study on Exact Triangle Counting Algorithms on the GPU,Leyuan Wang; Yangzihao Wang; Carl Yang; John D. Owens,,hpgp2016.txt
-1,2016,paper,Parallel Shortest-Path Queries in Planar Graphs,Lyudmil Aleksandrov; Guillaume Chapuis; Hristo N. Djidjev,,hpgp2016.txt
-1,2016,keynote,Towards Next-Generation Graph Processing and Management Platform,Toyotaro Suzumura,,hpgp2016.txt
-1,2016,paper,NUMA-aware Scalable Graph Traversal on SGI UV Systems,Yuichiro Yasui; Katsuki Fujisawa; Eng Lim Goh; John Baron; Atsushi Sugiura; Takashi Uchiyama,,hpgp2016.txt
-1,2016,paper,Graph Topology Abstraction for Distributed Path Queries,Janani Balaji; Rajshekhar Sunderraman,,hpgp2016.txt
-1,2016,paper,Betweenness Centrality in an HSA-enabled System,Shuai Che; Marc S. Orr; Gregory Rodgers; Jonathan Gallmeier,,hpgp2016.txt
-1,2016,paper,BLADYG: A Novel Block-Centric Framework for the Analysis of Large Dynamic Graphs,Sabeur Aridhi; Alberto Montresor; Yannis Velegrakis,,hpgp2016.txt
-1,2016,paper,Distributed Incremental Pattern Matching on Streaming Graphs,Jyun-Sheng Kao; Jerry Chou,,hpgp2016.txt
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,A Comparative Study on Exact Triangle Counting Algorithms on the GPU,Leyuan Wang; Yangzihao Wang; Carl Yang; John D. Owens,,,hpgp2016.txt
+1,2016,paper,Parallel Shortest-Path Queries in Planar Graphs,Lyudmil Aleksandrov; Guillaume Chapuis; Hristo N. Djidjev,,,hpgp2016.txt
+1,2016,keynote,Towards Next-Generation Graph Processing and Management Platform,Toyotaro Suzumura,,,hpgp2016.txt
+1,2016,paper,NUMA-aware Scalable Graph Traversal on SGI UV Systems,Yuichiro Yasui; Katsuki Fujisawa; Eng Lim Goh; John Baron; Atsushi Sugiura; Takashi Uchiyama,,,hpgp2016.txt
+1,2016,paper,Graph Topology Abstraction for Distributed Path Queries,Janani Balaji; Rajshekhar Sunderraman,,,hpgp2016.txt
+1,2016,paper,Betweenness Centrality in an HSA-enabled System,Shuai Che; Marc S. Orr; Gregory Rodgers; Jonathan Gallmeier,,,hpgp2016.txt
+1,2016,paper,BLADYG: A Novel Block-Centric Framework for the Analysis of Large Dynamic Graphs,Sabeur Aridhi; Alberto Montresor; Yannis Velegrakis,,,hpgp2016.txt
+1,2016,paper,Distributed Incremental Pattern Matching on Streaming Graphs,Jyun-Sheng Kao; Jerry Chou,,,hpgp2016.txt

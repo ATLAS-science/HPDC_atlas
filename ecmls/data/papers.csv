@@ -1,26 +1,26 @@
-edition,year,kind,title,people,session,programme
-1,2010,paper,Cloud computing paradigms for pleasingly parallel biomedical applications,Thilina Gunarathne; Tak-Lon Wu; Judy Qiu; Geoffrey C. Fox,,ecmls2010.txt
-1,2010,paper,MPIPairwiseStatSig: parallel pairwise statistical significance estimation of local sequence alignment,Ankit Agrawal; Sanchit Misra; Daniel Honbo; Alok N. Choudhary,,ecmls2010.txt
-1,2010,paper,Exploring the RNA folding energy landscape using scalable distributed cyberinfrastructure,Joohyun Kim; Wei Huang; Sharath Maddineni; Fareed Aboul-Ela; Shantenu Jha,,ecmls2010.txt
-1,2010,paper,Biocompute: towards a collaborative workspace for data intensive bio-science,Rory Carmichael; Patrick Braga-Henebry; Douglas Thain; Scott J. Emrich,,ecmls2010.txt
-1,2010,paper,Modeling sequence and function similarity between proteins for protein functional annotation,Roger Higdon; Brenton Louie; Eugene Kolker,,ecmls2010.txt
-1,2010,paper,Browsing large scale cheminformatics data with dimension reduction,Jong Youl Choi; Seung-Hee Bae; Judy Qiu; Geoffrey C. Fox; Bin Chen; David J. Wild,,ecmls2010.txt
-1,2010,paper,Data parallelism in bioinformatics workflows using Hydra,Fábio Coutinho; Eduardo S. Ogasawara; Daniel de Oliveira; Vanessa Braganholo; Alexandre A. B. Lima; Alberto M. R. Dávila; Marta Mattoso,,ecmls2010.txt
-1,2010,paper,Optimization of a parallel permutation testing function for the SPRINT R package,Savvas Petrou; Terence M. Sloan; Muriel Mewissen; Thorsten Forster; Michal Piotrowski; Bartosz Dobrzelecki,,ecmls2010.txt
-1,2010,paper,Text mining for bone biology,Andrew Hoblitzell; Snehasis Mukhopadhyay; Qian You; Shiaofen Fang; Yuni Xia; Joseph Bidwell,,ecmls2010.txt
-1,2010,paper,CUDA-based triangulations of convolution molecular surfaces,Sérgio Dias; Kuldeep Bora; Abel João Padrão Gomes,,ecmls2010.txt
-2,2011,paper,A parallel random forest classifier for R,Lawrence Mitchell; Terence M. Sloan; Muriel Mewissen; Peter Ghazal; Thorsten Forster; Michal Piotrowski; Arthur S. Trew,,ecmls2011.txt
-2,2011,paper,Adapting bioinformatics applications for heterogeneous systems: a case study,Irena Lanc; Peter Bui; Douglas Thain; Scott J. Emrich,,ecmls2011.txt
-2,2011,paper,A hierarchical framework for cross-domain MapReduce execution,Yuan Luo; Zhenhua Guo; Yiming Sun; Beth Plale; Judy Qiu; Wilfred W. Li,,ecmls2011.txt
-2,2011,paper,Characterizing deep sequencing analytics using BFAST: towards a scalable distributed architecture for next-generation sequencing data,Joohyun Kim; Sharath Maddineni; Shantenu Jha,,ecmls2011.txt
-2,2011,paper,High-throughput virtual molecular docking: Hadoop implementation of AutoDock4 on a private cloud,Sally R. Ellingson; Jerome Baudry,,ecmls2011.txt
-3,2012,paper,"Image-based biomedical modeling, simulation and visualization",Chris Johnson,,ecmls2012.txt
-3,2012,paper,Understanding mapreduce-based next-generation sequencing alignment on distributed cyberinfrastructure,Pradeep Kumar Mantha; Nayong Kim; Andre Luckow; Joohyun Kim; Shantenu Jha,,ecmls2012.txt
-3,2012,paper,Visualizing the protein sequence universe,Larissa Stanberry; Roger Higdon; Winston Haynes; Natali Kolker; William Broomall; Saliya Ekanayake; Adam Hughes; Yang Ruan; Judy Qiu; Eugene Kolker; Geoffrey Fox,,ecmls2012.txt
-3,2012,paper,Workflow as a service: an approach to workflow farming,Reginald Cushing; Adam S.Z. Belloum; Vladimir Korkhov; Dmitry Vasyunin; Marian Bubak; Carole Leguy,,ecmls2012.txt
-3,2012,paper,Accelerating virtual high-throughput ligand docking: screening one million compounds using a petascale supercomputer,Sally R. Ellingson; Sivanesan Dakshanamurthy; Milton Brown; Jeremy C. Smith; Jerome Baudry,,ecmls2012.txt
-3,2012,paper,HyMR: a hybrid MapReduce workflow system,Yang Ruan; Zhenhua Guo; Yuduo Zhou; Judy Qiu; Geoffrey Fox,,ecmls2012.txt
-3,2012,paper,Information-theoretic analysis of molecular (co)evolution using graphics processing units,Michael Waechter; Kathrin Jaeger; Stephanie Weissgraeber; Sven Widmer; Michael Goesele; Kay Hamacher,,ecmls2012.txt
-3,2012,paper,Accelerating tandem MS protein database searches using OpenCL,Rick Weber; David D. Jenkins; Nicholas Lineback; Gregory D. Peterson,,ecmls2012.txt
-3,2012,paper,An iterative parameter estimation method for biological systems,Xian Yang; Yike Guo; Jeremy Bradley,,ecmls2012.txt
-3,2012,paper,A lightweight platform for managing biomedical simulation,Stefan J. Zasada; David Chang; Ali N. Haidar; Peter V. Coveney,,ecmls2012.txt
+edition,year,kind,title,people,session,track,programme
+1,2010,paper,Cloud computing paradigms for pleasingly parallel biomedical applications,Thilina Gunarathne; Tak-Lon Wu; Judy Qiu; Geoffrey C. Fox,,,ecmls2010.txt
+1,2010,paper,MPIPairwiseStatSig: parallel pairwise statistical significance estimation of local sequence alignment,Ankit Agrawal; Sanchit Misra; Daniel Honbo; Alok N. Choudhary,,,ecmls2010.txt
+1,2010,paper,Exploring the RNA folding energy landscape using scalable distributed cyberinfrastructure,Joohyun Kim; Wei Huang; Sharath Maddineni; Fareed Aboul-Ela; Shantenu Jha,,,ecmls2010.txt
+1,2010,paper,Biocompute: towards a collaborative workspace for data intensive bio-science,Rory Carmichael; Patrick Braga-Henebry; Douglas Thain; Scott J. Emrich,,,ecmls2010.txt
+1,2010,paper,Modeling sequence and function similarity between proteins for protein functional annotation,Roger Higdon; Brenton Louie; Eugene Kolker,,,ecmls2010.txt
+1,2010,paper,Browsing large scale cheminformatics data with dimension reduction,Jong Youl Choi; Seung-Hee Bae; Judy Qiu; Geoffrey C. Fox; Bin Chen; David J. Wild,,,ecmls2010.txt
+1,2010,paper,Data parallelism in bioinformatics workflows using Hydra,Fábio Coutinho; Eduardo S. Ogasawara; Daniel de Oliveira; Vanessa Braganholo; Alexandre A. B. Lima; Alberto M. R. Dávila; Marta Mattoso,,,ecmls2010.txt
+1,2010,paper,Optimization of a parallel permutation testing function for the SPRINT R package,Savvas Petrou; Terence M. Sloan; Muriel Mewissen; Thorsten Forster; Michal Piotrowski; Bartosz Dobrzelecki,,,ecmls2010.txt
+1,2010,paper,Text mining for bone biology,Andrew Hoblitzell; Snehasis Mukhopadhyay; Qian You; Shiaofen Fang; Yuni Xia; Joseph Bidwell,,,ecmls2010.txt
+1,2010,paper,CUDA-based triangulations of convolution molecular surfaces,Sérgio Dias; Kuldeep Bora; Abel João Padrão Gomes,,,ecmls2010.txt
+2,2011,paper,A parallel random forest classifier for R,Lawrence Mitchell; Terence M. Sloan; Muriel Mewissen; Peter Ghazal; Thorsten Forster; Michal Piotrowski; Arthur S. Trew,,,ecmls2011.txt
+2,2011,paper,Adapting bioinformatics applications for heterogeneous systems: a case study,Irena Lanc; Peter Bui; Douglas Thain; Scott J. Emrich,,,ecmls2011.txt
+2,2011,paper,A hierarchical framework for cross-domain MapReduce execution,Yuan Luo; Zhenhua Guo; Yiming Sun; Beth Plale; Judy Qiu; Wilfred W. Li,,,ecmls2011.txt
+2,2011,paper,Characterizing deep sequencing analytics using BFAST: towards a scalable distributed architecture for next-generation sequencing data,Joohyun Kim; Sharath Maddineni; Shantenu Jha,,,ecmls2011.txt
+2,2011,paper,High-throughput virtual molecular docking: Hadoop implementation of AutoDock4 on a private cloud,Sally R. Ellingson; Jerome Baudry,,,ecmls2011.txt
+3,2012,paper,"Image-based biomedical modeling, simulation and visualization",Chris Johnson,,,ecmls2012.txt
+3,2012,paper,Understanding mapreduce-based next-generation sequencing alignment on distributed cyberinfrastructure,Pradeep Kumar Mantha; Nayong Kim; Andre Luckow; Joohyun Kim; Shantenu Jha,,,ecmls2012.txt
+3,2012,paper,Visualizing the protein sequence universe,Larissa Stanberry; Roger Higdon; Winston Haynes; Natali Kolker; William Broomall; Saliya Ekanayake; Adam Hughes; Yang Ruan; Judy Qiu; Eugene Kolker; Geoffrey Fox,,,ecmls2012.txt
+3,2012,paper,Workflow as a service: an approach to workflow farming,Reginald Cushing; Adam S.Z. Belloum; Vladimir Korkhov; Dmitry Vasyunin; Marian Bubak; Carole Leguy,,,ecmls2012.txt
+3,2012,paper,Accelerating virtual high-throughput ligand docking: screening one million compounds using a petascale supercomputer,Sally R. Ellingson; Sivanesan Dakshanamurthy; Milton Brown; Jeremy C. Smith; Jerome Baudry,,,ecmls2012.txt
+3,2012,paper,HyMR: a hybrid MapReduce workflow system,Yang Ruan; Zhenhua Guo; Yuduo Zhou; Judy Qiu; Geoffrey Fox,,,ecmls2012.txt
+3,2012,paper,Information-theoretic analysis of molecular (co)evolution using graphics processing units,Michael Waechter; Kathrin Jaeger; Stephanie Weissgraeber; Sven Widmer; Michael Goesele; Kay Hamacher,,,ecmls2012.txt
+3,2012,paper,Accelerating tandem MS protein database searches using OpenCL,Rick Weber; David D. Jenkins; Nicholas Lineback; Gregory D. Peterson,,,ecmls2012.txt
+3,2012,paper,An iterative parameter estimation method for biological systems,Xian Yang; Yike Guo; Jeremy Bradley,,,ecmls2012.txt
+3,2012,paper,A lightweight platform for managing biomedical simulation,Stefan J. Zasada; David Chang; Ali N. Haidar; Peter V. Coveney,,,ecmls2012.txt

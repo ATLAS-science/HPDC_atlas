@@ -1,24 +1,24 @@
-edition,year,kind,title,people,session,programme
-1,2021,keynote,JUWELS Booster - Early User Experiences,Andreas Herten,,permavost2021.txt
-1,2021,paper,TALP: A Lightweight Tool to Unveil Parallel Efficiency of Large-scale Executions,Víctor López; Guillem Ramirez-Miranda; Marta Garcia-Gasulla,,permavost2021.txt
-1,2021,paper,Predicting How CNN Training Time Changes on Various Mini-Batch Sizes by Considering Convolution Algorithms and Non-GPU Time,Peter Bryzgalov; Toshiyuki Maeda; Yutaro Shigeto,,permavost2021.txt
-1,2021,paper,On the Exploration and Optimization of High-Dimensional Architectural Design Space,Vincent Bode; Fariz Huseynli; Martin Schreiber; Carsten Trinitis; Martin Schulz,,permavost2021.txt
-1,2021,paper,Panel Discussion on the Future of Performance Analysis and Engineering,Connor Francis Scully-Allison; Radita Liem; Ana Veroneze Solorzano; Jesús Labarta; Guido Juckeland; Lucas Mello Schnorr; Max P. Katz; Olga Pearce,,permavost2021.txt
-2,2022,keynote,Performance Evaluation Through Simulation with SimGrid,Frédéric Suter,,permavost2022.txt
-2,2022,keynote,Integrating Visualization (and Visualization Experts) with Performance Analysis,Katherine E. Isaacs,,permavost2022.txt
-2,2022,paper,An Overhead Analysis of MPI Profiling and Tracing Tools,Sascha Hunold; Jordy I. Ajanohoun; Ioannis Vardas; Jesper Larsson Träff,,permavost2022.txt
-2,2022,paper,Server-Side Workload Identification for HPC I/O Requests,Lu Pang; Krishna Kant,,permavost2022.txt
-2,2022,paper,PERMAVOST'22 Discussion Panel: Domain Scientists vs. Performance Analysis Tools: Advancing in HPC,Radita Liem; Connor Francis Scully-Allison; Ana Veroneze Solorzano; Kristopher Keipert; Rafael Ferreira da Silva; Suraj P. Kesavan; Tirthak Patel,,permavost2022.txt
-3,2023,paper,HPC Application Performance Prediction with Machine Learning on New Architectures,Dewi Yokelson; Marc Robert Joseph Charest; Ying Wai Li,,permavost2023.txt
-4,2024,paper,Cost-Efficient Construction of Performance Models,Larissa Schmid; Timur Saglam; Michael Selzer; Anne Koziolek,,permavost2024.txt
-4,2024,paper,Using Benchmarking and Regression Models for Predicting CNN Training Time on a GPU,Peter Bryzgalov; Toshiyuki Maeda,,permavost2024.txt
-4,2024,paper,Benchmarking Machine Learning Applications on Heterogeneous Architecture using Reframe,Christopher Rae; Joseph K. L. Lee; James Richings; Michèle Weiland,,permavost2024.txt
-5,2025,paper,Assigning Cartesian grid area to processes,Candice Astier; Devan Sohier; Antoine Capra,,permavost2025.txt
-5,2025,paper,Performance Evaluation of Machine Learning Applications Using WebAssembly Across Different Programming Languages,Sallar Khan; Tania Malik; Khalid Hasanov,,permavost2025.txt
-5,2025,paper,Factors Impacting I/O Time Proportion in AI Workloads,Zoya Masih; Radita Liem; Julian M. Kunkel,,permavost2025.txt
-5,2025,paper,Thicket Workflow for Classifying Parallel Sorting Algorithms,Michael McKinsey; Stephanie Brink; Stephanie Lam; Dewi Yokelson; Olga Pearce,,permavost2025.txt
-6,2026,paper,Performance Analysis of Conveyors: Memory Dominates?,Shubhendra Pal Singhal; Aaron Welch; Oscar R. Hernandez; Steve Poole; Akihiro Hayashi; Vivek Sarkar,,permavost2026.txt
-6,2026,paper,A Lock-Free Work-Stealing Algorithm for Bulk Operations,Raja Sai Nandhan Yadav Kataru; Danial Davarnia; Ali Jannesari,,permavost2026.txt
-6,2026,paper,Accelerating high-accuracy runtime estimation in adaptive sample selection for parallel scalability analysis with reiforcement learning,Pedro Rici; Elisa Gabriela Lucena; Samuel Xavier-de-Souza,,permavost2026.txt
-6,2026,keynote,Workflow Performance Is Not the Sum of Its Parts,Glenn K. Lockwood,,permavost2026.txt
-6,2026,invited,"Performance Analysis for LLM Inference: Key Metrics, Patterns, and Opportunities",Bogdan Nicolae,,permavost2026.txt
+edition,year,kind,title,people,session,track,programme
+1,2021,keynote,JUWELS Booster - Early User Experiences,Andreas Herten,,,permavost2021.txt
+1,2021,paper,TALP: A Lightweight Tool to Unveil Parallel Efficiency of Large-scale Executions,Víctor López; Guillem Ramirez-Miranda; Marta Garcia-Gasulla,,,permavost2021.txt
+1,2021,paper,Predicting How CNN Training Time Changes on Various Mini-Batch Sizes by Considering Convolution Algorithms and Non-GPU Time,Peter Bryzgalov; Toshiyuki Maeda; Yutaro Shigeto,,,permavost2021.txt
+1,2021,paper,On the Exploration and Optimization of High-Dimensional Architectural Design Space,Vincent Bode; Fariz Huseynli; Martin Schreiber; Carsten Trinitis; Martin Schulz,,,permavost2021.txt
+1,2021,paper,Panel Discussion on the Future of Performance Analysis and Engineering,Connor Francis Scully-Allison; Radita Liem; Ana Veroneze Solorzano; Jesús Labarta; Guido Juckeland; Lucas Mello Schnorr; Max P. Katz; Olga Pearce,,,permavost2021.txt
+2,2022,keynote,Performance Evaluation Through Simulation with SimGrid,Frédéric Suter,,,permavost2022.txt
+2,2022,keynote,Integrating Visualization (and Visualization Experts) with Performance Analysis,Katherine E. Isaacs,,,permavost2022.txt
+2,2022,paper,An Overhead Analysis of MPI Profiling and Tracing Tools,Sascha Hunold; Jordy I. Ajanohoun; Ioannis Vardas; Jesper Larsson Träff,,,permavost2022.txt
+2,2022,paper,Server-Side Workload Identification for HPC I/O Requests,Lu Pang; Krishna Kant,,,permavost2022.txt
+2,2022,paper,PERMAVOST'22 Discussion Panel: Domain Scientists vs. Performance Analysis Tools: Advancing in HPC,Radita Liem; Connor Francis Scully-Allison; Ana Veroneze Solorzano; Kristopher Keipert; Rafael Ferreira da Silva; Suraj P. Kesavan; Tirthak Patel,,,permavost2022.txt
+3,2023,paper,HPC Application Performance Prediction with Machine Learning on New Architectures,Dewi Yokelson; Marc Robert Joseph Charest; Ying Wai Li,,,permavost2023.txt
+4,2024,paper,Cost-Efficient Construction of Performance Models,Larissa Schmid; Timur Saglam; Michael Selzer; Anne Koziolek,,,permavost2024.txt
+4,2024,paper,Using Benchmarking and Regression Models for Predicting CNN Training Time on a GPU,Peter Bryzgalov; Toshiyuki Maeda,,,permavost2024.txt
+4,2024,paper,Benchmarking Machine Learning Applications on Heterogeneous Architecture using Reframe,Christopher Rae; Joseph K. L. Lee; James Richings; Michèle Weiland,,,permavost2024.txt
+5,2025,paper,Assigning Cartesian grid area to processes,Candice Astier; Devan Sohier; Antoine Capra,,,permavost2025.txt
+5,2025,paper,Performance Evaluation of Machine Learning Applications Using WebAssembly Across Different Programming Languages,Sallar Khan; Tania Malik; Khalid Hasanov,,,permavost2025.txt
+5,2025,paper,Factors Impacting I/O Time Proportion in AI Workloads,Zoya Masih; Radita Liem; Julian M. Kunkel,,,permavost2025.txt
+5,2025,paper,Thicket Workflow for Classifying Parallel Sorting Algorithms,Michael McKinsey; Stephanie Brink; Stephanie Lam; Dewi Yokelson; Olga Pearce,,,permavost2025.txt
+6,2026,paper,Performance Analysis of Conveyors: Memory Dominates?,Shubhendra Pal Singhal; Aaron Welch; Oscar R. Hernandez; Steve Poole; Akihiro Hayashi; Vivek Sarkar,,,permavost2026.txt
+6,2026,paper,A Lock-Free Work-Stealing Algorithm for Bulk Operations,Raja Sai Nandhan Yadav Kataru; Danial Davarnia; Ali Jannesari,,,permavost2026.txt
+6,2026,paper,Accelerating high-accuracy runtime estimation in adaptive sample selection for parallel scalability analysis with reiforcement learning,Pedro Rici; Elisa Gabriela Lucena; Samuel Xavier-de-Souza,,,permavost2026.txt
+6,2026,keynote,Workflow Performance Is Not the Sum of Its Parts,Glenn K. Lockwood,,,permavost2026.txt
+6,2026,invited,"Performance Analysis for LLM Inference: Key Metrics, Patterns, and Opportunities",Bogdan Nicolae,,,permavost2026.txt

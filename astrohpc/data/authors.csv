@@ -1,33 +1,33 @@
-person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:rob-v-van-nieuwpoort-dblpnxrvnieuwpoort,Rob V. van Nieuwpoort,Rob van Nieuwpoort,3,0,0,0,2012,2012,2012,15,0,high,one spelling of the name
-name:p-chris-broekema-dblpbhxfgbd,P. Chris Broekema,,2,0,0,0,2012,2012,2012,12,0,high,one spelling of the name
-name:albert-jan-boonstra-dblpfjxbaiff,Albert-Jan Boonstra,,1,0,0,0,2012,2012,2012,11,0,high,one spelling of the name
-name:ana-lucia-varbanescu-dblpgcxddba,Ana Lucia Varbanescu,,1,0,0,0,2012,2012,2012,3,0,high,one spelling of the name
-name:andreas-wicenec-dblpbbjxfaac,Andreas Wicenec,,1,0,0,0,2012,2012,2012,4,1,high,one spelling of the name
-name:andrew-d-cannon-dblpbbjxehif,Andrew D. Cannon,,1,0,0,0,2012,2012,2012,4,1,high,one spelling of the name
-name:andre-leon-sampaio-gradvohl,André Leon Sampaio Gradvohl,,1,0,0,0,2012,2012,2012,1,4,high,one spelling of the name
-name:bert-jan-offrein-dblpacxccdj,Bert Jan Offrein,,1,0,0,0,2012,2012,2012,11,0,high,one spelling of the name
-name:bin-fu-dblpgbxdccj,Bin Fu,,1,0,0,0,2012,2012,2012,3,2,high,one spelling of the name
-name:chen-wu-dblphixdcbd,Chen Wu,,1,0,0,0,2012,2012,2012,4,1,high,one spelling of the name
-name:chris-jesshope,Chris Jesshope,,1,0,0,0,2012,2012,2012,3,0,high,one spelling of the name
-name:eugene-fink-dblpfxeugenefink,Eugene Fink,,1,0,0,0,2012,2012,2012,3,2,high,one spelling of the name
-name:fabio-andrijauskas-dblpbfxhhig,Fabio Andrijauskas,,1,0,0,0,2012,2012,2012,1,4,high,one spelling of the name
-name:garth-gibson-dblpgxgarthagibson,Garth Gibson,,1,0,0,0,2012,2012,2012,3,2,high,one spelling of the name
-name:hanno-holties-dblpefaxigfe,Hanno Holties,,1,0,0,0,2012,2012,2012,11,0,high,one spelling of the name
-name:henri-e-bal-dblpbxhenriebal,Henri E. Bal,,1,0,0,0,2012,2012,2012,2,0,high,one spelling of the name
-name:jaime-carbonell-dblpdacxbfea,Jaime Carbonell,,1,0,0,0,2012,2012,2012,3,2,high,one spelling of the name
-name:jens-jelitto-dblphhxdfi,Jens Jelitto,,1,0,0,0,2012,2012,2012,11,0,high,one spelling of the name
-name:jeroen-bedorf,Jeroen Bédorf,,1,0,0,0,2012,2012,2012,1,5,high,one spelling of the name
-name:john-w-romein-dblpcixceid,John W. Romein,,1,0,0,0,2012,2012,2012,11,0,high,one spelling of the name
-name:karel-van-der-veldt-dblphcxbahgj,Karel van der Veldt,,1,0,0,0,2012,2012,2012,3,0,high,one spelling of the name
-name:kevin-vinsen-dblpjaxgggd,Kevin Vinsen,,1,0,0,0,2012,2012,2012,4,1,high,one spelling of the name
-name:peter-maat-dblpcgfxghce,Peter Maat,,1,0,0,0,2012,2012,2012,11,0,high,one spelling of the name
-name:rama-malladi-dblpbeexeieg,Rama Malladi,,1,0,0,0,2012,2012,2012,2,3,high,one spelling of the name
-name:richard-dodson-dblpbfhxicad,Richard Dodson,,1,0,0,0,2012,2012,2012,2,3,high,one spelling of the name
-name:ronald-nijboer-dblpbfbxeihc,Ronald Nijboer,,1,0,0,0,2012,2012,2012,11,0,high,one spelling of the name
-name:ronald-p-luijten-dblpadxcedj,Ronald P. Luijten,,1,0,0,0,2012,2012,2012,11,0,high,one spelling of the name
-name:simon-portegies-zwart-dblpefxfcj,Simon Portegies Zwart,,1,0,0,0,2012,2012,2012,1,5,high,one spelling of the name
-name:ton-engbersen-dblphhxfhge,Ton Engbersen,,1,0,0,0,2012,2012,2012,11,0,high,one spelling of the name
-name:victoria-caparros-cabezas,Victoria Caparrós Cabezas,,1,0,0,0,2012,2012,2012,11,0,high,one spelling of the name
-name:vyacheslav-kitaeff,Vyacheslav Kitaeff,,1,0,0,0,2012,2012,2012,2,3,high,one spelling of the name
-name:vyacheslav-v-kitaeff-dblpbbjxeihh,Vyacheslav V. Kitaeff,,1,0,0,0,2012,2012,2012,4,1,high,one spelling of the name
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:rob-v-van-nieuwpoort-dblpnxrvnieuwpoort,Rob V. van Nieuwpoort,Rob van Nieuwpoort,3,0,0,0,0,0,0,2012,2012,2012,15,0,high,one spelling of the name
+name:p-chris-broekema-dblpbhxfgbd,P. Chris Broekema,,2,0,0,0,0,0,0,2012,2012,2012,12,0,high,one spelling of the name
+name:albert-jan-boonstra-dblpfjxbaiff,Albert-Jan Boonstra,,1,0,0,0,0,0,0,2012,2012,2012,11,0,high,one spelling of the name
+name:ana-lucia-varbanescu-dblpgcxddba,Ana Lucia Varbanescu,,1,0,0,0,0,0,0,2012,2012,2012,3,0,high,one spelling of the name
+name:andreas-wicenec-dblpbbjxfaac,Andreas Wicenec,,1,0,0,0,0,0,0,2012,2012,2012,4,1,high,one spelling of the name
+name:andrew-d-cannon-dblpbbjxehif,Andrew D. Cannon,,1,0,0,0,0,0,0,2012,2012,2012,4,1,high,one spelling of the name
+name:andre-leon-sampaio-gradvohl,André Leon Sampaio Gradvohl,,1,0,0,0,0,0,0,2012,2012,2012,1,4,high,one spelling of the name
+name:bert-jan-offrein-dblpacxccdj,Bert Jan Offrein,,1,0,0,0,0,0,0,2012,2012,2012,11,0,high,one spelling of the name
+name:bin-fu-dblpgbxdccj,Bin Fu,,1,0,0,0,0,0,0,2012,2012,2012,3,2,high,one spelling of the name
+name:chen-wu-dblphixdcbd,Chen Wu,,1,0,0,0,0,0,0,2012,2012,2012,4,1,high,one spelling of the name
+name:chris-jesshope,Chris Jesshope,,1,0,0,0,0,0,0,2012,2012,2012,3,0,high,one spelling of the name
+name:eugene-fink-dblpfxeugenefink,Eugene Fink,,1,0,0,0,0,0,0,2012,2012,2012,3,2,high,one spelling of the name
+name:fabio-andrijauskas-dblpbfxhhig,Fabio Andrijauskas,,1,0,0,0,0,0,0,2012,2012,2012,1,4,high,one spelling of the name
+name:garth-gibson-dblpgxgarthagibson,Garth Gibson,,1,0,0,0,0,0,0,2012,2012,2012,3,2,high,one spelling of the name
+name:hanno-holties-dblpefaxigfe,Hanno Holties,,1,0,0,0,0,0,0,2012,2012,2012,11,0,high,one spelling of the name
+name:henri-e-bal-dblpbxhenriebal,Henri E. Bal,,1,0,0,0,0,0,0,2012,2012,2012,2,0,high,one spelling of the name
+name:jaime-carbonell-dblpdacxbfea,Jaime Carbonell,,1,0,0,0,0,0,0,2012,2012,2012,3,2,high,one spelling of the name
+name:jens-jelitto-dblphhxdfi,Jens Jelitto,,1,0,0,0,0,0,0,2012,2012,2012,11,0,high,one spelling of the name
+name:jeroen-bedorf,Jeroen Bédorf,,1,0,0,0,0,0,0,2012,2012,2012,1,5,high,one spelling of the name
+name:john-w-romein-dblpcixceid,John W. Romein,,1,0,0,0,0,0,0,2012,2012,2012,11,0,high,one spelling of the name
+name:karel-van-der-veldt-dblphcxbahgj,Karel van der Veldt,,1,0,0,0,0,0,0,2012,2012,2012,3,0,high,one spelling of the name
+name:kevin-vinsen-dblpjaxgggd,Kevin Vinsen,,1,0,0,0,0,0,0,2012,2012,2012,4,1,high,one spelling of the name
+name:peter-maat-dblpcgfxghce,Peter Maat,,1,0,0,0,0,0,0,2012,2012,2012,11,0,high,one spelling of the name
+name:rama-malladi-dblpbeexeieg,Rama Malladi,,1,0,0,0,0,0,0,2012,2012,2012,2,3,high,one spelling of the name
+name:richard-dodson-dblpbfhxicad,Richard Dodson,,1,0,0,0,0,0,0,2012,2012,2012,2,3,high,one spelling of the name
+name:ronald-nijboer-dblpbfbxeihc,Ronald Nijboer,,1,0,0,0,0,0,0,2012,2012,2012,11,0,high,one spelling of the name
+name:ronald-p-luijten-dblpadxcedj,Ronald P. Luijten,,1,0,0,0,0,0,0,2012,2012,2012,11,0,high,one spelling of the name
+name:simon-portegies-zwart-dblpefxfcj,Simon Portegies Zwart,,1,0,0,0,0,0,0,2012,2012,2012,1,5,high,one spelling of the name
+name:ton-engbersen-dblphhxfhge,Ton Engbersen,,1,0,0,0,0,0,0,2012,2012,2012,11,0,high,one spelling of the name
+name:victoria-caparros-cabezas,Victoria Caparrós Cabezas,,1,0,0,0,0,0,0,2012,2012,2012,11,0,high,one spelling of the name
+name:vyacheslav-kitaeff,Vyacheslav Kitaeff,,1,0,0,0,0,0,0,2012,2012,2012,2,3,high,one spelling of the name
+name:vyacheslav-v-kitaeff-dblpbbjxeihh,Vyacheslav V. Kitaeff,,1,0,0,0,0,0,0,2012,2012,2012,4,1,high,one spelling of the name

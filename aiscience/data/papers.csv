@@ -1,8 +1,8 @@
-edition,year,kind,title,people,session,programme
-1,2018,paper,High-Throughput Neuroanatomy and Trigger-Action Programming: A Case Study in Research Automation,Ryan Chard; Rafael Vescovi; Ming Du; Hanyu Li; Kyle Chard; Steven Tuecke; Narayanan Kasthuri; Ian T. Foster,,aiscience2018.txt
-1,2018,paper,"Towards Autonomic Science Infrastructure: Architecture, Limitations, and Open Issues",Rajkumar Kettimuthu; Zhengchun Liu; Ian T. Foster; Peter H. Beckman; Alex Sim; Kesheng Wu; Wei-keng Liao; Qiao Kang; Ankit Agrawal; Alok N. Choudhary,,aiscience2018.txt
-1,2018,paper,Virtual Environment for Testing Software-Defined Networking Solutions for Scientific Workflows,Qiang Liu; Nageswara S. V. Rao; Satyabrata Sen; Bradley W. Settlemyer; Hsing-Bung Chen; Joshua M. Boley; Rajkumar Kettimuthu; Dimitrios Katramatos,,aiscience2018.txt
-1,2018,paper,Towards a control-theory approach for minimizing unused grid resources,Emmanuel Stahl; Agustín Gabriel Yabo; Olivier Richard; Bruno Bzeznik; Bogdan Robu; Éric Rutten,,aiscience2018.txt
-1,2018,paper,A Model Driven Intelligent Orchestration Approach to Service Automation in Large Distributed Infrastructures,Xi Yang; Tom Lehman; Rajkumar Kettimuthu; Linda Winkler; Eun-Sung Jung,,aiscience2018.txt
-1,2018,paper,In-Operando Tracking and Prediction of Transition in Material System using LSTM,Pranjal Sahu; Dantong Yu; Kevin G. Yager; Mallesham Dasari; Hong Qin,,aiscience2018.txt
-1,2018,paper,Identifying Anomalous File Transfer Events in LCLS Workflow,Mengying Yang; Xinyu Liu; Wilko Kroeger; Alex Sim; Kesheng Wu,,aiscience2018.txt
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,High-Throughput Neuroanatomy and Trigger-Action Programming: A Case Study in Research Automation,Ryan Chard; Rafael Vescovi; Ming Du; Hanyu Li; Kyle Chard; Steven Tuecke; Narayanan Kasthuri; Ian T. Foster,,,aiscience2018.txt
+1,2018,paper,"Towards Autonomic Science Infrastructure: Architecture, Limitations, and Open Issues",Rajkumar Kettimuthu; Zhengchun Liu; Ian T. Foster; Peter H. Beckman; Alex Sim; Kesheng Wu; Wei-keng Liao; Qiao Kang; Ankit Agrawal; Alok N. Choudhary,,,aiscience2018.txt
+1,2018,paper,Virtual Environment for Testing Software-Defined Networking Solutions for Scientific Workflows,Qiang Liu; Nageswara S. V. Rao; Satyabrata Sen; Bradley W. Settlemyer; Hsing-Bung Chen; Joshua M. Boley; Rajkumar Kettimuthu; Dimitrios Katramatos,,,aiscience2018.txt
+1,2018,paper,Towards a control-theory approach for minimizing unused grid resources,Emmanuel Stahl; Agustín Gabriel Yabo; Olivier Richard; Bruno Bzeznik; Bogdan Robu; Éric Rutten,,,aiscience2018.txt
+1,2018,paper,A Model Driven Intelligent Orchestration Approach to Service Automation in Large Distributed Infrastructures,Xi Yang; Tom Lehman; Rajkumar Kettimuthu; Linda Winkler; Eun-Sung Jung,,,aiscience2018.txt
+1,2018,paper,In-Operando Tracking and Prediction of Transition in Material System using LSTM,Pranjal Sahu; Dantong Yu; Kevin G. Yager; Mallesham Dasari; Hong Qin,,,aiscience2018.txt
+1,2018,paper,Identifying Anomalous File Transfer Events in LCLS Workflow,Mengying Yang; Xinyu Liu; Wilko Kroeger; Alex Sim; Kesheng Wu,,,aiscience2018.txt

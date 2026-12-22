@@ -1,11 +1,11 @@
-edition,year,kind,title,people,session,programme
-1,2007,paper,A QoS-based selection approach of autonomic grid services,Jonatha Anselmi; Danilo Ardagna; Paolo Cremonesi,,socp2007.txt
-1,2007,paper,McGrid: framework for optimizing grid middleware on multi-core processors,Rajdeep Bhowmik; Chaitali Gupta; Madhusudhan Govindaraju; Aneesh Aggarwal,,socp2007.txt
-1,2007,paper,Approaching a parallelized XML parser optimized for multi-coreprocessors,Michael R. Head; Madhusudhan Govindaraju,,socp2007.txt
-1,2007,paper,Benefits of alternate XML serialization formats in scientific computing,Jaakko Kangasharju; Sasu Tarkoma,,socp2007.txt
-1,2007,paper,Parallel XML processing by work stealing,Wei Lu; Dennis Gannon,,socp2007.txt
-1,2007,paper,Comparing semantic registries: OWLJessKB and InstanceStore,Simone A. Ludwig; Omer F. Rana,,socp2007.txt
-1,2007,paper,SISC: providing efficient XML-based service-orientation for core OS functionality,Hermann Schloss; Ingo Scholtes; Peter Sturm,,socp2007.txt
-1,2007,paper,Empowering distributed workflow with the data capacitor: maximizing lustre performance across the wide area network,Stephen C. Simms; Gregory G. Pike; Scott Teige; Bret Hammond; Yu Ma; Larry L. Simms; C. Westneat; Douglas A. Balog,,socp2007.txt
-1,2007,paper,Data transfer performance issues for a web services interface to synchrotron experiments,Donglai Zhang; Paul D. Coddington; Andrew L. Wendelborn,,socp2007.txt
-1,2007,paper,Comparing the use of bayesian networks and neural networks in response time modeling for service-oriented systems,Rui Zhang; Alan J. Bivens,,socp2007.txt
+edition,year,kind,title,people,session,track,programme
+1,2007,paper,A QoS-based selection approach of autonomic grid services,Jonatha Anselmi; Danilo Ardagna; Paolo Cremonesi,,,socp2007.txt
+1,2007,paper,McGrid: framework for optimizing grid middleware on multi-core processors,Rajdeep Bhowmik; Chaitali Gupta; Madhusudhan Govindaraju; Aneesh Aggarwal,,,socp2007.txt
+1,2007,paper,Approaching a parallelized XML parser optimized for multi-coreprocessors,Michael R. Head; Madhusudhan Govindaraju,,,socp2007.txt
+1,2007,paper,Benefits of alternate XML serialization formats in scientific computing,Jaakko Kangasharju; Sasu Tarkoma,,,socp2007.txt
+1,2007,paper,Parallel XML processing by work stealing,Wei Lu; Dennis Gannon,,,socp2007.txt
+1,2007,paper,Comparing semantic registries: OWLJessKB and InstanceStore,Simone A. Ludwig; Omer F. Rana,,,socp2007.txt
+1,2007,paper,SISC: providing efficient XML-based service-orientation for core OS functionality,Hermann Schloss; Ingo Scholtes; Peter Sturm,,,socp2007.txt
+1,2007,paper,Empowering distributed workflow with the data capacitor: maximizing lustre performance across the wide area network,Stephen C. Simms; Gregory G. Pike; Scott Teige; Bret Hammond; Yu Ma; Larry L. Simms; C. Westneat; Douglas A. Balog,,,socp2007.txt
+1,2007,paper,Data transfer performance issues for a web services interface to synchrotron experiments,Donglai Zhang; Paul D. Coddington; Andrew L. Wendelborn,,,socp2007.txt
+1,2007,paper,Comparing the use of bayesian networks and neural networks in response time modeling for service-oriented systems,Rui Zhang; Alan J. Bivens,,,socp2007.txt

@@ -1,6 +1,6 @@
-edition,year,kind,title,people,session,programme
-1,2018,paper,Recurrent Neural Network Attention Mechanisms for Interpretable System Log Anomaly Detection,Andy Brown; Aaron Tuor; Brian Hutchinson; Nicole Nichols,,mlcs2018.txt
-1,2018,paper,Diagnosing NFS errors: Preliminary Findings from a Syslog Analysis of Bridges,Paridhi Choudhary; Raja Sooriamurthi; J. Ray Scott; Ed Hanna; Jason Sommerfield; Anjana Kar,,mlcs2018.txt
-1,2018,paper,Work in Progress: Topic Modeling for HPC Job State Prediction,Alexandra DeLucia; Elisabeth Baseman,,mlcs2018.txt
-1,2018,paper,Causal Relationships amongst Sensors in the Trinity Supercomputer: work in progress,Ian Goetting; Elisabeth Baseman; Huiping Cao,,mlcs2018.txt
-1,2018,paper,RACC: Resource-Aware Container Consolidation using a Deep Learning Approach,Saurav Nanda; Thomas J. Hacker,,mlcs2018.txt
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,Recurrent Neural Network Attention Mechanisms for Interpretable System Log Anomaly Detection,Andy Brown; Aaron Tuor; Brian Hutchinson; Nicole Nichols,,,mlcs2018.txt
+1,2018,paper,Diagnosing NFS errors: Preliminary Findings from a Syslog Analysis of Bridges,Paridhi Choudhary; Raja Sooriamurthi; J. Ray Scott; Ed Hanna; Jason Sommerfield; Anjana Kar,,,mlcs2018.txt
+1,2018,paper,Work in Progress: Topic Modeling for HPC Job State Prediction,Alexandra DeLucia; Elisabeth Baseman,,,mlcs2018.txt
+1,2018,paper,Causal Relationships amongst Sensors in the Trinity Supercomputer: work in progress,Ian Goetting; Elisabeth Baseman; Huiping Cao,,,mlcs2018.txt
+1,2018,paper,RACC: Resource-Aware Container Consolidation using a Deep Learning Approach,Saurav Nanda; Thomas J. Hacker,,,mlcs2018.txt

@@ -1,9 +1,9 @@
-edition,year,kind,title,people,session,programme
-1,2012,paper,DOME: towards the ASTRON & IBM center for exascale technology,P. Chris Broekema; Albert-Jan Boonstra; Victoria Caparrós Cabezas; Ton Engbersen; Hanno Holties; Jens Jelitto; Ronald P. Luijten; Peter Maat; Rob V. van Nieuwpoort; Ronald Nijboer; John W. Romein; Bert Jan Offrein,,astrohpc2012.txt
-1,2012,paper,Intel® many integrated core (MIC) architecture: portability and performance efficiency study of radio astronomy algorithms,Rama Malladi; Richard Dodson; Vyacheslav Kitaeff,,astrohpc2012.txt
-1,2012,paper,Parallel gravity: from embarrassingly parallel to hierarchical,Jeroen Bédorf; Simon Portegies Zwart,,astrohpc2012.txt
-1,2012,paper,ExaScale high performance computing in the square kilometer array,P. Chris Broekema; Rob V. van Nieuwpoort; Henri E. Bal,,astrohpc2012.txt
-1,2012,paper,Exact and approximate computation of a histogram of pairwise distances between astronomical objects,Bin Fu; Eugene Fink; Garth Gibson; Jaime Carbonell,,astrohpc2012.txt
-1,2012,paper,SkuareView: client-server framework for accessing extremely large radio astronomy image data,Vyacheslav V. Kitaeff; Chen Wu; Andreas Wicenec; Andrew D. Cannon; Kevin Vinsen,,astrohpc2012.txt
-1,2012,paper,A polyphase filter for GPUs and multi-core processors,Karel van der Veldt; Rob V. van Nieuwpoort; Ana Lucia Varbanescu; Chris Jesshope,,astrohpc2012.txt
-1,2012,paper,Solar filaments detection using parallel programming in hybrid architectures,Fabio Andrijauskas; André Leon Sampaio Gradvohl,,astrohpc2012.txt
+edition,year,kind,title,people,session,track,programme
+1,2012,paper,DOME: towards the ASTRON & IBM center for exascale technology,P. Chris Broekema; Albert-Jan Boonstra; Victoria Caparrós Cabezas; Ton Engbersen; Hanno Holties; Jens Jelitto; Ronald P. Luijten; Peter Maat; Rob V. van Nieuwpoort; Ronald Nijboer; John W. Romein; Bert Jan Offrein,,,astrohpc2012.txt
+1,2012,paper,Intel® many integrated core (MIC) architecture: portability and performance efficiency study of radio astronomy algorithms,Rama Malladi; Richard Dodson; Vyacheslav Kitaeff,,,astrohpc2012.txt
+1,2012,paper,Parallel gravity: from embarrassingly parallel to hierarchical,Jeroen Bédorf; Simon Portegies Zwart,,,astrohpc2012.txt
+1,2012,paper,ExaScale high performance computing in the square kilometer array,P. Chris Broekema; Rob V. van Nieuwpoort; Henri E. Bal,,,astrohpc2012.txt
+1,2012,paper,Exact and approximate computation of a histogram of pairwise distances between astronomical objects,Bin Fu; Eugene Fink; Garth Gibson; Jaime Carbonell,,,astrohpc2012.txt
+1,2012,paper,SkuareView: client-server framework for accessing extremely large radio astronomy image data,Vyacheslav V. Kitaeff; Chen Wu; Andreas Wicenec; Andrew D. Cannon; Kevin Vinsen,,,astrohpc2012.txt
+1,2012,paper,A polyphase filter for GPUs and multi-core processors,Karel van der Veldt; Rob V. van Nieuwpoort; Ana Lucia Varbanescu; Chris Jesshope,,,astrohpc2012.txt
+1,2012,paper,Solar filaments detection using parallel programming in hybrid architectures,Fabio Andrijauskas; André Leon Sampaio Gradvohl,,,astrohpc2012.txt

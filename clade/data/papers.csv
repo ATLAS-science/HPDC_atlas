@@ -1,81 +1,81 @@
-edition,year,kind,title,people,session,programme
-1,2003,paper,Autonomic Optimization of an Oil Reservoir using Decentralized Services,Vincent Matossian; Manish Parashar,,clade2003.txt
-1,2003,paper,G-Monitor: A Web Portal for Monitoring and Steering Application Execution on Global Grids,Martin Placek; Rajkumar Buyya,,clade2003.txt
-1,2003,paper,vGrid: A Framework For Building Autonomic Applications,Bithika Khargharia; Salim Hariri; Manish Parashar; Lewis Ntaimo; Byoung Uk Kim,,clade2003.txt
-1,2003,paper,ADViCE over Grid Services: Initial Deployment,Yoonhee Kim; Ilkyeun Ra; Sung-Yong Park; Byoung Uk Kim; Salim Hariri; Bithika Khargharia; Sangsan Lee,,clade2003.txt
-1,2003,paper,Distributed Parallel Computing Using Windows Desktop Systems,David Hart; Douglas Grover; Matt Liggett; Richard Repasky; Corey Shields; Stephen C. Simms; Adam Sweeny; Peng Wang,,clade2003.txt
-1,2003,paper,A Load Balancing Tool for Distributed Parallel Loops,Ricolindo Cariño; Ioana Banicescu,,clade2003.txt
-1,2003,paper,A Diskless Checkpointing Algorithm for Super-scale Architectures Applied to the Fast Fourier Transform,Christian Engelmann; Al Geist,,clade2003.txt
-1,2003,paper,Dynamic Replication to Improve Input/Output Scalability of Genomic Alignment,Preethy Vaidyanathan; Tara M. Madhyastha,,clade2003.txt
-1,2003,paper,Towards a Grid-Based Architecture for Traditional Chinese Medicine,Huajun Chen; Zhaohui Wu; Chang Huang; Jiefeng Xu,,clade2003.txt
-1,2003,paper,KB-Grid: Enabling Knowledge Sharing on the Semantic Web,Huajun Chen; Zhaohui Wu; Jiefeng Xu,,clade2003.txt
-1,2003,paper,Issues in Runtime Algorithm Selection for Grid Environments,Prachi Bora; Calvin J. Ribbens; Sandeep Prabhakar; Gautam Swaminathan; Malarvizhi Chinnusamy; Ashwin Jeyakumar; Beatriz Diaz-Acosta,,clade2003.txt
-1,2003,paper,Resource Co-allocation for Parallel Tasks in Computational Grids,Lizhe Wang; Wentong Cai; Bu-Sung Lee; Simon See; Wei Jie,,clade2003.txt
-1,2003,paper,Scalable State Replication with Weak Consistency,Svend Frølund; Vana Kalogeraki; Fernando Pedone; Jim Pruyne,,clade2003.txt
-1,2003,paper,Runtime support for changing communication model in large scale applications,Victor Budau; Guy Bernard,,clade2003.txt
-1,2003,paper,mpact of Admission and Cache Replacement Policies on Response Times of Jobs on Data Grids,Ekow J. Otoo; Doron Rotem; Arie Shoshani,,clade2003.txt
-1,2003,paper,Distributing Simulation Work Based on Component Activity: A New Approach to Partitioning Hierarchical DEVS Models,Sunwoo Park; Bernard P. Zeigler,,clade2003.txt
-2,2004,paper,A Grid Based Diagnostics and Prognosis System for Rolls Royce Aero Engines: The DAME Project,Jim Austin,,clade2004.txt
-2,2004,paper,Grids for Experimental Science: The Virtual Control Room,Katarzyna Keahey; Michael E. Papka; Qian Peng; David P. Schissel; Gheni Abla; Takuya Araki; Justin Burruss; Eliot Feibush; Peter Lane; Scott Klasky; Ti Leggett; Douglas McCune; Lewis E. Randerson,,clade2004.txt
-2,2004,paper,"Support for Data-Intensive, Variable-Granularity Grid Applications via Distributed File System Virtualization - A Case Study of Light Scattering Spectroscopy",Jithendar Paladugula; Ming Zhao; Renato J. O. Figueiredo,,clade2004.txt
-2,2004,paper,A Collaborative Informatics Infrastructure for Multi-scale Science,James D. Myers; Thomas C. Allison; Sandra Bittner; Brett T. Didier; Michael Frenklach; William H. Green Jr.; Yen-Ling Ho; John C. Hewson; Wendy S. Koegler; Carina Lansing; David Leahy; Michael Lee; Renata McCoy; Michael Minkoff; Sandeep Nijsure; Gregor von Laszewski; David Montoya; Carmen M. Pancerella; Reinhardt Pinzon; William Pitz; Larry A. Rahn; Branko Ruscic; Karen Schuchardt; Eric G. Stephan; Al Wagner; Theresa L. Windus; Christine L. Yang,,clade2004.txt
-2,2004,paper,Grid Service for Visualization and Analysis of Remote Fusion Data,Svetlana G. Shasharina; Nanbor Wang; John R. Cary,,clade2004.txt
-2,2004,paper,On Building Parallel & Grid Applications: Component Technology and Distributed Services,Dennis Gannon; Sriram Krishnan; Liang Fang; Gopi Kandaswamy; Yogesh L. Simmhan; Aleksander Slominski,,clade2004.txt
-2,2004,paper,The MicroGrid: Using Online Simulation to Predict Application Performance in Diverse Grid Network Environments,Huaxia Xia; Holly Dail; Henri Casanova; Andrew A. Chien,,clade2004.txt
-2,2004,paper,Engineering a Peer-to-Peer Collaboratory for Tissue Microarray Research,Cristina Schmidt; Manish Parashar; Wenjin Chen; David J. Foran,,clade2004.txt
-2,2004,paper,SIBIOS: A System for the Integration of Bioinformatics Services,Zina Ben-Miled; Ning Gao; Omran A. Bukhres; Lingma Lu; Nianhua Li; Yue He; Malika Mahoui; Jessica Chen,,clade2004.txt
-2,2004,paper,Morphable Messaging: Efficient Support for Evolution in Distributed Applications,Sandip Agarwala; Greg Eisenhauer; Karsten Schwan,,clade2004.txt
-2,2004,paper,Application-Controllable Policies in the NSM Distributed Mass Storage System,Zeyad Ali; Qutaibah M. Malluhi,,clade2004.txt
-2,2004,paper,Performance Optimization of a De-centralized Task Allocation Protocol via Bandwidth and Buffer Management,Bo Hong; Viktor K. Prasanna,,clade2004.txt
-2,2004,paper,FastMap: A Distributed Scheme for Mapping Large Scale Applications onto Computational Grids,Amit Jain; Soumya Sanyal; Sajal K. Das; Rupak Biswas,,clade2004.txt
-2,2004,paper,An on Demand Path Marking and Capacity Reservation Method using Split Agent,Constandinos X. Mavromoustakis; Helen D. Karatza,,clade2004.txt
-3,2005,paper,GISolve: a grid-based problem solving environment for computationally intensive geographic information analysis,Shaowen Wang; Marc P. Armstrong; Jun Ni; Yan Liu,,clade2005.txt
-3,2005,paper,Collaborative e-science architecture for Reaction Kinetics research community,Tran Vu Pham; Lydia M. S. Lau; Peter M. Dew; Michael J. Pilling,,clade2005.txt
-3,2005,paper,Coordination of data movement with computation scheduling on a cluster,John Bent; Doron Rotem; Alexandru Romosan; Arie Shoshani,,clade2005.txt
-3,2005,paper,A composable data management architecture for scientific applications,Yu Ma; Randall Bramley,,clade2005.txt
-3,2005,paper,A user-transparent recoverable file system for distributed computing environment,Hyeong Seog Kim; Heon Young Yeom,,clade2005.txt
-3,2005,paper,Challenges in large scale distributed computing: bioinformatics,Terry Disz; Michael Kubal; Robert Olson; Ross A. Overbeek; Rick L. Stevens,,clade2005.txt
-3,2005,paper,Simultaneous scheduling of replication and computation for bioinformatics applications on the grid,Frédéric Desprez; Antoine Vernois,,clade2005.txt
-3,2005,paper,Reverb: middleware for distributed application forensics,Patrick M. Widener,,clade2005.txt
-3,2005,paper,Automatic selection of loop scheduling algorithms using reinforcement learning,S. Dhandayuthapani; Ioana Banicescu; Ricolindo Cariño; E. Hansen; Jaderick P. Pabico; Mahbubur Rashid,,clade2005.txt
-3,2005,paper,Simplifying FusionGrid security,Justin Burruss; Thomas W. Fredian; Mary R. Thompson,,clade2005.txt
-3,2005,paper,"Structure, sharing and preservation of scientific experiment data",Sangmi Lee Pallickara; Beth Plale; Scott Jensen; Yiming Sun,,clade2005.txt
-3,2005,paper,FSML: Fusion Simulation Markup Language for interoperability of data and analysis tools,Svetlana G. Shasharina; Chuang Li,,clade2005.txt
-3,2005,paper,Searching against distributed data using a Web service architecture,Thomas W. Jackson; Mark Jessop; Andy Pasley; Jim Austin,,clade2005.txt
-4,2006,paper,Gridcast - A next generation broadcasting infrastructure?,Terence J. Harmer,,clade2006.txt
-4,2006,paper,A new paradigm in data intensive computing: Stork and the data-aware schedulers,Tevfik Kosar,,clade2006.txt
-4,2006,paper,Implementation of a distributed rendering environment for the TeraGrid,S. Lee Gooding; Laura L. Arns; Preston M. Smith; Jenett Tillotson,,clade2006.txt
-4,2006,paper,CyberInfrastructure for the analysis of ecological acoustic sensor data: a use case study in grid deployment,Randy Butler; Mark Servilla; Stuart Gage; Jim Basney; Von Welch; Bill Baker; Terry Fleury; Patrick Duda; David Gehrig; Michael Bletzinger; Jing Tao; D. Michael Freemon,,clade2006.txt
-4,2006,paper,"NEKTAR, SPICE and Vortonics: using federated grids for large scale scientific applications",Bruce M. Boghosian; Peter V. Coveney; Suchuan Dong; Lucas Finn; Shantenu Jha; George E. Karniadakis; Nicholas T. Karonis,,clade2006.txt
-4,2006,paper,Exploring the hyper-grid idea with grand challenge applications: the DEISA-TeraGrid interoperability demonstration,Phil Andrews; Maarten Büchli; Robert Harkness; Roman Hatzky; Chris Jordan; Hermann Lederer; Ralph Niederberger; Tony Rimovsky; Andreas Schott; Thomas Soddemann; Volker Springel,,clade2006.txt
-4,2006,paper,Enabling parallel scientific applications with workflow tools,Adam Lathers; Mei-Hui Su; A. W. Kulungowski; Abel W. Lin; Gaurang Mehta; Steven Peltier; Ewa Deelman; Mark H. Ellisman,,clade2006.txt
-4,2006,paper,Distributed dynamic event tree generation for reliability and risk assessment,Benjamin Rutt; Ümit V. Çatalyürek; Aram Hakobyan; Kyle Metzroth; Tunc Aldemir; Richard Denning; Sean Dunagan; David Kunsman,,clade2006.txt
-4,2006,paper,Distribution and partitioning techniques for NVEs: the case of EVE,Christos Bouras; Eri Giannaka; Alexandros Panagopoulos; Thrasyvoulos Tsiatsos,,clade2006.txt
-4,2006,paper,Managing grid messaging middleware,Harshawardhan Gadgil; Geoffrey C. Fox; Shrideep Pallickara; Marlon E. Pierce,,clade2006.txt
-4,2006,paper,Creating personal adaptive clusters for managing scientific jobs in a distributed computing environment,Edward Walker; Jeffrey P. Gardner; Vladimir Litvin; Evan L. Turner,,clade2006.txt
-5,2007,paper,Enabling rapid development of parallel tree search applications,Jeffrey P. Gardner; Andrew J. Connolly; Cameron McBride,,clade2007.txt
-5,2007,paper,Challenges in executing large parameter sweep studies across widely distributed computing environments,Edward Walker; Chona Guiang,,clade2007.txt
-5,2007,paper,Hyperscaling of plasma turbulence simulations in DEISA,Hermann Lederer; Roman Hatzky; Reinhard Tisma; Alberto Bottino; Frank Jenko,,clade2007.txt
-5,2007,paper,WISDOM-II: a large in silico docking effort for finding novel hits against malaria using computational grid infrastructure,Vinod Kasam; Jean Salzemann; Vincent Breton; Nicolas Jacq,,clade2007.txt
-5,2007,paper,Efficient processing of pathological images using the grid: computer-aided prognosis of neuroblastoma,Berkant Barla Cambazoglu; Olcay Sertel; Jun Kong; Joel H. Saltz; Metin N. Gurcan; Ümit V. Çatalyürek,,clade2007.txt
-6,2008,paper,Physics aware programming paradigm: approach and evaluation,Salim Hariri; Yaser Jararweh; Yeliang Zhang; Talal Moukabary,,clade2008.txt
-6,2008,paper,Use of e-AIRS computing service on CFD education and research,Jin-Ho Kim; Soon-Heum Ko; Chongam Kim; Yoonhee Kim; Kum Won Cho,,clade2008.txt
-6,2008,paper,Flexible IO and integration for scientific codes through the adaptable IO system (ADIOS),Jay F. Lofstead; Scott Klasky; Karsten Schwan; Norbert Podhorszki; Chen Jin,,clade2008.txt
-6,2008,paper,SWARM: a scientific workflow for supporting bayesian approaches to improve metabolic models,Xinghua Shi; Rick L. Stevens,,clade2008.txt
-6,2008,paper,An efficient and transparent transaction management based on the data workflow of HVEM DataGrid,Im Young Jung; Heon Young Yeom,,clade2008.txt
-6,2008,paper,A grid-enabled workflow system for reservoir uncertainty analysis,Emrah Ceyhan; Gabrielle Allen; Christopher D. White; Tevfik Kosar,,clade2008.txt
-6,2008,paper,Usable computing on open distributed systems,Jon B. Weissman,,clade2008.txt
-6,2008,paper,Clade survey: 2003-2008,Nancy Wilkins-Diehr,,clade2008.txt
-6,2008,paper,From the heroic to the logistical: programming model implications of new supercomputing applications,Ian T. Foster,,clade2008.txt
-6,2008,paper,Multicore programming in pMatlab using distributed arrays,Jeremy Kepner,,clade2008.txt
-6,2008,paper,Autonomic computing engines for internet scale applications,Manish Parashar,,clade2008.txt
-6,2008,paper,Efficient scheduling of scientific workflows in a high performance computing cluster,Roger S. Barga; Dan Fay; Dean Guo; Steven J. Newhouse; Yogesh L. Simmhan; Alexander S. Szalay,,clade2008.txt
-7,2009,paper,The benefits of service choreography for data-intensive computing,Adam Barker; Paolo Besana; David Robertson; Jon B. Weissman,,clade2009.txt
-7,2009,paper,Rebuilding debian using distributed computing,Lucas Nussbaum,,clade2009.txt
-7,2009,paper,Deployment and management of large planar reflectarray antennas simulation on grid,Rémi Sharrock; Fadi Khalil; Thierry Monteil; Hervé Aubert; Fabio Coccetti; Patricia Stolf; Laurent Broto; Robert Plana,,clade2009.txt
-8,2010,paper,Efficient querying of distributed provenance stores,Ashish Gehani; Minyoung Kim; Tanu Malik,,clade2010.txt
-8,2010,paper,SAGA-based file access application over multi-filesystem middleware,Yutaka Kawai; Go Iwai; Takashi Sasaki; Yoshiyuki Watase,,clade2010.txt
-8,2010,paper,Toward high performance computing in unconventional computing environments,Brent Rood; Nathan Gnanasambandam; Michael J. Lewis; Naveen Sharma,,clade2010.txt
-8,2010,paper,Weaver: integrating distributed computing abstractions into scientific workflows using Python,Peter Bui; Li Yu; Douglas Thain,,clade2010.txt
-8,2010,paper,A distributed workflow for an astrophysical OpenMP application: using the data capacitor over WAN to enhance productivity,Robert Henschel; Scott Michael; Stephen C. Simms,,clade2010.txt
-8,2010,paper,"Design, implementation and use of a simulation data archive for coastal science",Harsha Bhagawaty; Lei Jiang; Sreekanth Pothanis; Gabrielle Allen; Nathan Brener; Tevfik Kosar,,clade2010.txt
+edition,year,kind,title,people,session,track,programme
+1,2003,paper,Autonomic Optimization of an Oil Reservoir using Decentralized Services,Vincent Matossian; Manish Parashar,,,clade2003.txt
+1,2003,paper,G-Monitor: A Web Portal for Monitoring and Steering Application Execution on Global Grids,Martin Placek; Rajkumar Buyya,,,clade2003.txt
+1,2003,paper,vGrid: A Framework For Building Autonomic Applications,Bithika Khargharia; Salim Hariri; Manish Parashar; Lewis Ntaimo; Byoung Uk Kim,,,clade2003.txt
+1,2003,paper,ADViCE over Grid Services: Initial Deployment,Yoonhee Kim; Ilkyeun Ra; Sung-Yong Park; Byoung Uk Kim; Salim Hariri; Bithika Khargharia; Sangsan Lee,,,clade2003.txt
+1,2003,paper,Distributed Parallel Computing Using Windows Desktop Systems,David Hart; Douglas Grover; Matt Liggett; Richard Repasky; Corey Shields; Stephen C. Simms; Adam Sweeny; Peng Wang,,,clade2003.txt
+1,2003,paper,A Load Balancing Tool for Distributed Parallel Loops,Ricolindo Cariño; Ioana Banicescu,,,clade2003.txt
+1,2003,paper,A Diskless Checkpointing Algorithm for Super-scale Architectures Applied to the Fast Fourier Transform,Christian Engelmann; Al Geist,,,clade2003.txt
+1,2003,paper,Dynamic Replication to Improve Input/Output Scalability of Genomic Alignment,Preethy Vaidyanathan; Tara M. Madhyastha,,,clade2003.txt
+1,2003,paper,Towards a Grid-Based Architecture for Traditional Chinese Medicine,Huajun Chen; Zhaohui Wu; Chang Huang; Jiefeng Xu,,,clade2003.txt
+1,2003,paper,KB-Grid: Enabling Knowledge Sharing on the Semantic Web,Huajun Chen; Zhaohui Wu; Jiefeng Xu,,,clade2003.txt
+1,2003,paper,Issues in Runtime Algorithm Selection for Grid Environments,Prachi Bora; Calvin J. Ribbens; Sandeep Prabhakar; Gautam Swaminathan; Malarvizhi Chinnusamy; Ashwin Jeyakumar; Beatriz Diaz-Acosta,,,clade2003.txt
+1,2003,paper,Resource Co-allocation for Parallel Tasks in Computational Grids,Lizhe Wang; Wentong Cai; Bu-Sung Lee; Simon See; Wei Jie,,,clade2003.txt
+1,2003,paper,Scalable State Replication with Weak Consistency,Svend Frølund; Vana Kalogeraki; Fernando Pedone; Jim Pruyne,,,clade2003.txt
+1,2003,paper,Runtime support for changing communication model in large scale applications,Victor Budau; Guy Bernard,,,clade2003.txt
+1,2003,paper,mpact of Admission and Cache Replacement Policies on Response Times of Jobs on Data Grids,Ekow J. Otoo; Doron Rotem; Arie Shoshani,,,clade2003.txt
+1,2003,paper,Distributing Simulation Work Based on Component Activity: A New Approach to Partitioning Hierarchical DEVS Models,Sunwoo Park; Bernard P. Zeigler,,,clade2003.txt
+2,2004,paper,A Grid Based Diagnostics and Prognosis System for Rolls Royce Aero Engines: The DAME Project,Jim Austin,,,clade2004.txt
+2,2004,paper,Grids for Experimental Science: The Virtual Control Room,Katarzyna Keahey; Michael E. Papka; Qian Peng; David P. Schissel; Gheni Abla; Takuya Araki; Justin Burruss; Eliot Feibush; Peter Lane; Scott Klasky; Ti Leggett; Douglas McCune; Lewis E. Randerson,,,clade2004.txt
+2,2004,paper,"Support for Data-Intensive, Variable-Granularity Grid Applications via Distributed File System Virtualization - A Case Study of Light Scattering Spectroscopy",Jithendar Paladugula; Ming Zhao; Renato J. O. Figueiredo,,,clade2004.txt
+2,2004,paper,A Collaborative Informatics Infrastructure for Multi-scale Science,James D. Myers; Thomas C. Allison; Sandra Bittner; Brett T. Didier; Michael Frenklach; William H. Green Jr.; Yen-Ling Ho; John C. Hewson; Wendy S. Koegler; Carina Lansing; David Leahy; Michael Lee; Renata McCoy; Michael Minkoff; Sandeep Nijsure; Gregor von Laszewski; David Montoya; Carmen M. Pancerella; Reinhardt Pinzon; William Pitz; Larry A. Rahn; Branko Ruscic; Karen Schuchardt; Eric G. Stephan; Al Wagner; Theresa L. Windus; Christine L. Yang,,,clade2004.txt
+2,2004,paper,Grid Service for Visualization and Analysis of Remote Fusion Data,Svetlana G. Shasharina; Nanbor Wang; John R. Cary,,,clade2004.txt
+2,2004,paper,On Building Parallel & Grid Applications: Component Technology and Distributed Services,Dennis Gannon; Sriram Krishnan; Liang Fang; Gopi Kandaswamy; Yogesh L. Simmhan; Aleksander Slominski,,,clade2004.txt
+2,2004,paper,The MicroGrid: Using Online Simulation to Predict Application Performance in Diverse Grid Network Environments,Huaxia Xia; Holly Dail; Henri Casanova; Andrew A. Chien,,,clade2004.txt
+2,2004,paper,Engineering a Peer-to-Peer Collaboratory for Tissue Microarray Research,Cristina Schmidt; Manish Parashar; Wenjin Chen; David J. Foran,,,clade2004.txt
+2,2004,paper,SIBIOS: A System for the Integration of Bioinformatics Services,Zina Ben-Miled; Ning Gao; Omran A. Bukhres; Lingma Lu; Nianhua Li; Yue He; Malika Mahoui; Jessica Chen,,,clade2004.txt
+2,2004,paper,Morphable Messaging: Efficient Support for Evolution in Distributed Applications,Sandip Agarwala; Greg Eisenhauer; Karsten Schwan,,,clade2004.txt
+2,2004,paper,Application-Controllable Policies in the NSM Distributed Mass Storage System,Zeyad Ali; Qutaibah M. Malluhi,,,clade2004.txt
+2,2004,paper,Performance Optimization of a De-centralized Task Allocation Protocol via Bandwidth and Buffer Management,Bo Hong; Viktor K. Prasanna,,,clade2004.txt
+2,2004,paper,FastMap: A Distributed Scheme for Mapping Large Scale Applications onto Computational Grids,Amit Jain; Soumya Sanyal; Sajal K. Das; Rupak Biswas,,,clade2004.txt
+2,2004,paper,An on Demand Path Marking and Capacity Reservation Method using Split Agent,Constandinos X. Mavromoustakis; Helen D. Karatza,,,clade2004.txt
+3,2005,paper,GISolve: a grid-based problem solving environment for computationally intensive geographic information analysis,Shaowen Wang; Marc P. Armstrong; Jun Ni; Yan Liu,,,clade2005.txt
+3,2005,paper,Collaborative e-science architecture for Reaction Kinetics research community,Tran Vu Pham; Lydia M. S. Lau; Peter M. Dew; Michael J. Pilling,,,clade2005.txt
+3,2005,paper,Coordination of data movement with computation scheduling on a cluster,John Bent; Doron Rotem; Alexandru Romosan; Arie Shoshani,,,clade2005.txt
+3,2005,paper,A composable data management architecture for scientific applications,Yu Ma; Randall Bramley,,,clade2005.txt
+3,2005,paper,A user-transparent recoverable file system for distributed computing environment,Hyeong Seog Kim; Heon Young Yeom,,,clade2005.txt
+3,2005,paper,Challenges in large scale distributed computing: bioinformatics,Terry Disz; Michael Kubal; Robert Olson; Ross A. Overbeek; Rick L. Stevens,,,clade2005.txt
+3,2005,paper,Simultaneous scheduling of replication and computation for bioinformatics applications on the grid,Frédéric Desprez; Antoine Vernois,,,clade2005.txt
+3,2005,paper,Reverb: middleware for distributed application forensics,Patrick M. Widener,,,clade2005.txt
+3,2005,paper,Automatic selection of loop scheduling algorithms using reinforcement learning,S. Dhandayuthapani; Ioana Banicescu; Ricolindo Cariño; E. Hansen; Jaderick P. Pabico; Mahbubur Rashid,,,clade2005.txt
+3,2005,paper,Simplifying FusionGrid security,Justin Burruss; Thomas W. Fredian; Mary R. Thompson,,,clade2005.txt
+3,2005,paper,"Structure, sharing and preservation of scientific experiment data",Sangmi Lee Pallickara; Beth Plale; Scott Jensen; Yiming Sun,,,clade2005.txt
+3,2005,paper,FSML: Fusion Simulation Markup Language for interoperability of data and analysis tools,Svetlana G. Shasharina; Chuang Li,,,clade2005.txt
+3,2005,paper,Searching against distributed data using a Web service architecture,Thomas W. Jackson; Mark Jessop; Andy Pasley; Jim Austin,,,clade2005.txt
+4,2006,paper,Gridcast - A next generation broadcasting infrastructure?,Terence J. Harmer,,,clade2006.txt
+4,2006,paper,A new paradigm in data intensive computing: Stork and the data-aware schedulers,Tevfik Kosar,,,clade2006.txt
+4,2006,paper,Implementation of a distributed rendering environment for the TeraGrid,S. Lee Gooding; Laura L. Arns; Preston M. Smith; Jenett Tillotson,,,clade2006.txt
+4,2006,paper,CyberInfrastructure for the analysis of ecological acoustic sensor data: a use case study in grid deployment,Randy Butler; Mark Servilla; Stuart Gage; Jim Basney; Von Welch; Bill Baker; Terry Fleury; Patrick Duda; David Gehrig; Michael Bletzinger; Jing Tao; D. Michael Freemon,,,clade2006.txt
+4,2006,paper,"NEKTAR, SPICE and Vortonics: using federated grids for large scale scientific applications",Bruce M. Boghosian; Peter V. Coveney; Suchuan Dong; Lucas Finn; Shantenu Jha; George E. Karniadakis; Nicholas T. Karonis,,,clade2006.txt
+4,2006,paper,Exploring the hyper-grid idea with grand challenge applications: the DEISA-TeraGrid interoperability demonstration,Phil Andrews; Maarten Büchli; Robert Harkness; Roman Hatzky; Chris Jordan; Hermann Lederer; Ralph Niederberger; Tony Rimovsky; Andreas Schott; Thomas Soddemann; Volker Springel,,,clade2006.txt
+4,2006,paper,Enabling parallel scientific applications with workflow tools,Adam Lathers; Mei-Hui Su; A. W. Kulungowski; Abel W. Lin; Gaurang Mehta; Steven Peltier; Ewa Deelman; Mark H. Ellisman,,,clade2006.txt
+4,2006,paper,Distributed dynamic event tree generation for reliability and risk assessment,Benjamin Rutt; Ümit V. Çatalyürek; Aram Hakobyan; Kyle Metzroth; Tunc Aldemir; Richard Denning; Sean Dunagan; David Kunsman,,,clade2006.txt
+4,2006,paper,Distribution and partitioning techniques for NVEs: the case of EVE,Christos Bouras; Eri Giannaka; Alexandros Panagopoulos; Thrasyvoulos Tsiatsos,,,clade2006.txt
+4,2006,paper,Managing grid messaging middleware,Harshawardhan Gadgil; Geoffrey C. Fox; Shrideep Pallickara; Marlon E. Pierce,,,clade2006.txt
+4,2006,paper,Creating personal adaptive clusters for managing scientific jobs in a distributed computing environment,Edward Walker; Jeffrey P. Gardner; Vladimir Litvin; Evan L. Turner,,,clade2006.txt
+5,2007,paper,Enabling rapid development of parallel tree search applications,Jeffrey P. Gardner; Andrew J. Connolly; Cameron McBride,,,clade2007.txt
+5,2007,paper,Challenges in executing large parameter sweep studies across widely distributed computing environments,Edward Walker; Chona Guiang,,,clade2007.txt
+5,2007,paper,Hyperscaling of plasma turbulence simulations in DEISA,Hermann Lederer; Roman Hatzky; Reinhard Tisma; Alberto Bottino; Frank Jenko,,,clade2007.txt
+5,2007,paper,WISDOM-II: a large in silico docking effort for finding novel hits against malaria using computational grid infrastructure,Vinod Kasam; Jean Salzemann; Vincent Breton; Nicolas Jacq,,,clade2007.txt
+5,2007,paper,Efficient processing of pathological images using the grid: computer-aided prognosis of neuroblastoma,Berkant Barla Cambazoglu; Olcay Sertel; Jun Kong; Joel H. Saltz; Metin N. Gurcan; Ümit V. Çatalyürek,,,clade2007.txt
+6,2008,paper,Physics aware programming paradigm: approach and evaluation,Salim Hariri; Yaser Jararweh; Yeliang Zhang; Talal Moukabary,,,clade2008.txt
+6,2008,paper,Use of e-AIRS computing service on CFD education and research,Jin-Ho Kim; Soon-Heum Ko; Chongam Kim; Yoonhee Kim; Kum Won Cho,,,clade2008.txt
+6,2008,paper,Flexible IO and integration for scientific codes through the adaptable IO system (ADIOS),Jay F. Lofstead; Scott Klasky; Karsten Schwan; Norbert Podhorszki; Chen Jin,,,clade2008.txt
+6,2008,paper,SWARM: a scientific workflow for supporting bayesian approaches to improve metabolic models,Xinghua Shi; Rick L. Stevens,,,clade2008.txt
+6,2008,paper,An efficient and transparent transaction management based on the data workflow of HVEM DataGrid,Im Young Jung; Heon Young Yeom,,,clade2008.txt
+6,2008,paper,A grid-enabled workflow system for reservoir uncertainty analysis,Emrah Ceyhan; Gabrielle Allen; Christopher D. White; Tevfik Kosar,,,clade2008.txt
+6,2008,paper,Usable computing on open distributed systems,Jon B. Weissman,,,clade2008.txt
+6,2008,paper,Clade survey: 2003-2008,Nancy Wilkins-Diehr,,,clade2008.txt
+6,2008,paper,From the heroic to the logistical: programming model implications of new supercomputing applications,Ian T. Foster,,,clade2008.txt
+6,2008,paper,Multicore programming in pMatlab using distributed arrays,Jeremy Kepner,,,clade2008.txt
+6,2008,paper,Autonomic computing engines for internet scale applications,Manish Parashar,,,clade2008.txt
+6,2008,paper,Efficient scheduling of scientific workflows in a high performance computing cluster,Roger S. Barga; Dan Fay; Dean Guo; Steven J. Newhouse; Yogesh L. Simmhan; Alexander S. Szalay,,,clade2008.txt
+7,2009,paper,The benefits of service choreography for data-intensive computing,Adam Barker; Paolo Besana; David Robertson; Jon B. Weissman,,,clade2009.txt
+7,2009,paper,Rebuilding debian using distributed computing,Lucas Nussbaum,,,clade2009.txt
+7,2009,paper,Deployment and management of large planar reflectarray antennas simulation on grid,Rémi Sharrock; Fadi Khalil; Thierry Monteil; Hervé Aubert; Fabio Coccetti; Patricia Stolf; Laurent Broto; Robert Plana,,,clade2009.txt
+8,2010,paper,Efficient querying of distributed provenance stores,Ashish Gehani; Minyoung Kim; Tanu Malik,,,clade2010.txt
+8,2010,paper,SAGA-based file access application over multi-filesystem middleware,Yutaka Kawai; Go Iwai; Takashi Sasaki; Yoshiyuki Watase,,,clade2010.txt
+8,2010,paper,Toward high performance computing in unconventional computing environments,Brent Rood; Nathan Gnanasambandam; Michael J. Lewis; Naveen Sharma,,,clade2010.txt
+8,2010,paper,Weaver: integrating distributed computing abstractions into scientific workflows using Python,Peter Bui; Li Yu; Douglas Thain,,,clade2010.txt
+8,2010,paper,A distributed workflow for an astrophysical OpenMP application: using the data capacitor over WAN to enhance productivity,Robert Henschel; Scott Michael; Stephen C. Simms,,,clade2010.txt
+8,2010,paper,"Design, implementation and use of a simulation data archive for coastal science",Harsha Bhagawaty; Lei Jiang; Sreekanth Pothanis; Gabrielle Allen; Nathan Brener; Tevfik Kosar,,,clade2010.txt

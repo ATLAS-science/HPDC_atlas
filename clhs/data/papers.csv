@@ -1,5 +1,5 @@
-edition,year,kind,title,people,session,programme
-1,2015,paper,An Autonomic Cloud Management System for Enforcing Security and Assurance Properties,Laurent Bobelin; Aline Bousquet; Jérémy Briffaut,,clhs2015.txt
-1,2015,paper,Toward a Data Spillage Prevention Process in Hadoop using Data Provenance,Oluwatosin O. Alabi; Joe Beckman; Melissa Dark; John A. Springer,,clhs2015.txt
-1,2015,paper,Facilitating Scientific Collaborations by Delegating Identity Management: Reducing Barriers & Roadmap for Incremental Implementation,Robert Cowles; Craig Jackson; Von Welch,,clhs2015.txt
-1,2015,keynote,Recent Non-technical Forces in Security at the National Center for Atmospheric Research,Steven J. Beaty; Robert Williams; Susan Ramsey,,clhs2015.txt
+edition,year,kind,title,people,session,track,programme
+1,2015,paper,An Autonomic Cloud Management System for Enforcing Security and Assurance Properties,Laurent Bobelin; Aline Bousquet; Jérémy Briffaut,,,clhs2015.txt
+1,2015,paper,Toward a Data Spillage Prevention Process in Hadoop using Data Provenance,Oluwatosin O. Alabi; Joe Beckman; Melissa Dark; John A. Springer,,,clhs2015.txt
+1,2015,paper,Facilitating Scientific Collaborations by Delegating Identity Management: Reducing Barriers & Roadmap for Incremental Implementation,Robert Cowles; Craig Jackson; Von Welch,,,clhs2015.txt
+1,2015,keynote,Recent Non-technical Forces in Security at the National Center for Atmospheric Research,Steven J. Beaty; Robert Williams; Susan Ramsey,,,clhs2015.txt
